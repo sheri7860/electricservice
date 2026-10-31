@@ -7,6 +7,7 @@ import { subservices } from "@/content/subservices";
 import { stateServicePages, subCityPages, subStatePages } from "./coverage";
 import { cityGate, cityServiceGate } from "./quality";
 import { routes } from "./routes";
+import { isIndexable } from "./indexing";
 
 export const CONTENT_DATE = "2026-10-21";
 
@@ -50,6 +51,6 @@ export function indexableUrls() {
 
 export function sitemapResponse(kind: keyof ReturnType<typeof indexableUrls>) {
   const base = (process.env.NEXT_PUBLIC_SITE_URL || "https://brightlaneelectric.com").replace(/\/$/, "");
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexableUrls()[kind].map((u) => `  <url><loc>${base}${u}</loc><lastmod>${CONTENT_DATE}</lastmod></url>`).join("\n")}\n</urlset>`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexableUrls()[kind].filter(isIndexable).map((u) => `  <url><loc>${base}${u}</loc><lastmod>${CONTENT_DATE}</lastmod></url>`).join("\n")}\n</urlset>`;
   return new Response(xml, { headers: { "content-type": "application/xml" } });
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
+import { isIndexable } from "./indexing";
 
 const OG_IMAGE = { url: "/og.jpg", width: 1200, height: 630, alt: "Brightlane Electric: licensed electricians, one call away" };
 
@@ -17,6 +18,7 @@ function clampDescription(d: string, max = 155) {
 
 export function pageMeta({ title, description: raw, path, noindex, canonical }: Opts): Metadata {
   const description = clampDescription(raw);
+  if (!isIndexable(path)) noindex = true;
   const full = title.length + site.name.length + 3 <= 60 ? `${title} | ${site.name}` : title;
   const url = site.url + (canonical ?? path);
   return {
