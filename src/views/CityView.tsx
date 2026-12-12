@@ -19,6 +19,7 @@ import { pageGraph } from "@/lib/schema";
 import { cityPages, cityServicesFor } from "@/lib/sitemap";
 import { citySeasons } from "@/content/citySeasons";
 import { cityUtility } from "@/content/cityUtility";
+import { cityDeep } from "@/content/cityDeep";
 
 const find = (st: string, c: string) => cityPages().find((p) => p.state.slug === st && p.city.slug === c);
 
@@ -52,10 +53,12 @@ export default async function Page({ params }: { params: Promise<{ state: string
   const cityGuides = [...articles.filter((a) => a.services.some((x) => localSlugs.has(x))), ...articles].filter((a, i, arr) => arr.indexOf(a) === i).slice(0, 4);
   const citySubs = subCityFor(s.code, c.slug);
   const nearby = citiesIn(s.code).filter((x) => x.slug !== c.slug && x.county === c.county).slice(0, 12);
+  const deep = cityDeep[`${s.code}/${c.slug}`];
   const faqs = [
     { q: `Who issues electrical permits in ${c.name}?`, a: local.permits },
     { q: `Which ${c.name} ZIP codes are covered?`, a: `Electricians in our network cover ${c.zips.length} ZIP codes in ${c.name}, including ${c.zips.slice(0, 8).join(", ")}${c.zips.length > 8 ? " and more" : ""}.` },
     { q: `What are the most common electrical problems in ${c.name}?`, a: local.issues.join("; ") + "." },
+    ...(deep?.faqs ?? []),
   ];
   return (
     <>
@@ -79,6 +82,12 @@ export default async function Page({ params }: { params: Promise<{ state: string
             <h2 className="mb-4 text-2xl font-bold">Local issues electricians see</h2>
             <ul className="grid gap-3 sm:grid-cols-3">{local.issues.map((i) => <li key={i} className="card-top p-4 text-sm font-semibold">{i}</li>)}</ul>
           </section>
+          {deep?.sections.map((sec) => (
+            <section key={sec.heading}>
+              <h2 className="mb-4 text-2xl font-bold">{sec.heading}</h2>
+              <div className="prose-bl">{sec.body.map((para) => <p key={para.slice(0, 40)}>{linkify(para, lc)}</p>)}</div>
+            </section>
+          ))}
           <section>
             <h2 className="mb-4 text-2xl font-bold">Common calls in {c.name}</h2>
             <div className="grid gap-3 sm:grid-cols-2">
