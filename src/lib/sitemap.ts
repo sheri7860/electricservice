@@ -9,7 +9,7 @@ import { cityGate, cityServiceGate } from "./quality";
 import { routes } from "./routes";
 import { isIndexable } from "./indexing";
 
-export const CONTENT_DATE = "2026-12-12";
+export const CONTENT_DATE = "2026-12-13";
 
 /** Indexed city pages: hand-written local content that passes the quality gate AND live coverage. */
 let _cityPages: ReturnType<typeof buildCityPages> | undefined;
