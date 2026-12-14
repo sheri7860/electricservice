@@ -12,6 +12,7 @@ import { Icon } from "@/components/icons";
 import { getService } from "@/content/services";
 import { citySeasons } from "@/content/citySeasons";
 import { cityUtility } from "@/content/cityUtility";
+import { cityServiceDeep } from "@/content/cityServiceDeep";
 import { articles } from "@/content/articles";
 import { availability, site } from "@/content/site";
 import { routes } from "@/lib/routes";
@@ -61,6 +62,7 @@ export default async function Page({ params }: P) {
   ];
   const season = citySeasons[`${s.code}/${c.slug}`];
   const utility = cityUtility[`${s.code}/${c.slug}`];
+  const deep = cityServiceDeep[`${s.code}/${c.slug}/${svc.slug}`];
   const paras = sentences(note);
   const lead = paras.slice(0, 2).join(" ");
   const body = paras.slice(2).join(" ");
@@ -76,6 +78,7 @@ export default async function Page({ params }: P) {
     { q: `Do I need a permit for ${svc.name.toLowerCase()} in ${c.name}?`, a: `${svc.slug === "electrical-inspection" ? "An inspection itself does not need a permit, but any repairs it leads to usually do. " : "In most cases, yes. "}${local.permits} The electrician normally pulls the permit and arranges the inspection.` },
     ...svc.faqs.slice(0, 3),
     { q: `What electrical issues are common in ${c.name} homes?`, a: `Electricians in ${c.name} most often see: ${local.issues.map((i) => i.charAt(0).toLowerCase() + i.slice(1)).join("; ")}.` },
+    ...(deep?.faqs ?? []),
   ];
   return (
     <>
@@ -104,6 +107,13 @@ export default async function Page({ params }: P) {
               {nearbyTowns(s.code, c.slug).length > 0 && <div className="bg-white p-4 sm:col-span-2"><dt className="text-xs font-bold uppercase tracking-wider text-muted">Nearby towns also served</dt><dd className="mt-1 text-sm font-semibold">{svc.name} is also available in {nearbyTowns(s.code, c.slug).join(", ")}</dd></div>}
             </dl>
           </section>
+
+          {deep?.sections.map((sec) => (
+            <section key={sec.heading}>
+              <h2 className="mb-4 text-2xl font-bold">{sec.heading}</h2>
+              <div className="prose-bl">{sec.body.map((para) => <p key={para.slice(0, 40)}>{linkify(para, lc)}</p>)}</div>
+            </section>
+          ))}
 
           <section>
             <h2 className="mb-4 text-2xl font-bold">Signs it&apos;s time to call</h2>
