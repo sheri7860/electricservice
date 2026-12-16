@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-4, 2026-12-14).
+ * Deep local content for indexable city x service money pages (batches 3-5, 2026-12-14 to 2026-12-16).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -682,6 +682,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "Is overnight charging better in the Raleigh area?",
         a: "Usually. Overnight the heat pump, range and dryer are mostly idle, so more capacity is free for the car, and time-of-use rates may reward off-peak charging. Check Duke Energy's current rate options before setting your charging schedule.",
+      },
+    ],
+  },
+  "TX/fort-worth/panel-upgrade": {
+    sections: [
+      {
+        heading: "Why Fort Worth panels run out of room in summer first",
+        body: [
+          "Fort Worth's electrical strain shows up on the hottest afternoons, not the coldest mornings. In older neighborhoods like Fairmount, Ryan Place and the near Southside, many bungalows and foursquares from the 1920s through the 1940s still run on 100-amp services that were sized before central air conditioning existed. Add a 3- or 4-ton condenser, a pool pump, a tankless water heater and a garage freezer, and the main breaker starts tripping exactly when the house needs cooling most. Newer subdivisions on the west and far north sides usually start at 200 amps, so their upgrade conversation is more often about adding a second panel or freeing breaker spaces than about the service size itself.",
+          "Because Fort Worth sits in ERCOT territory with Oncor as the delivery utility, a panel upgrade here is coordinated in two parts: the electrician's work inside the house, and Oncor's disconnect and reconnect at the meter. If the meter base or service mast is corroded, undersized or damaged by storm debris, that hardware has to be replaced at the same time, which is one of the main reasons two quotes for the 'same' 200-amp upgrade can differ so much.",
+        ],
+      },
+      {
+        heading: "What a load calculation actually decides in a Texas house",
+        body: [
+          "Sizing is not guesswork. A proper load calculation adds up the home's square footage, kitchen and laundry circuits, heating and cooling equipment, and any large fixed loads like a hot tub, workshop tools or an EV charger, then applies the demand factors in the electrical code. In Fort Worth the cooling load dominates that math, and electric heat strips in a heat pump or air handler can be the single largest line item on the rare freezing nights. The result tells you whether 200 amps is genuinely needed, or whether a 150-amp service or a smart load-management device would pass inspection at lower cost.",
+          "Expect a City of Fort Worth permit and inspection for a service change, and plan for the power to be off for a good part of the day while the old panel is swapped. The practical questions to ask before signing are whether the quote includes the meter base and mast, who schedules the Oncor disconnect, how long the house will be without power, and whether surge protection is included, since North Texas storms make whole-home surge protection a sensible add-on while the panel is open.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long will my power be off during a panel upgrade in Fort Worth?",
+        a: "For a straightforward like-for-like swap, most homes are without power for roughly four to eight hours on the day of the work. The timing depends on coordinating the Oncor disconnect and reconnect with the city inspection, so ask the electrician who books each step and what happens if the inspection runs late in the day. Fridge and freezer contents usually survive a planned outage of that length if the doors stay closed.",
+      },
+      {
+        q: "Do I need 200 amps to add an EV charger and a pool pump?",
+        a: "Not automatically, but in Fort Worth the combination is exactly what pushes many 100-amp homes over the limit, because the air conditioner, pool equipment and a Level 2 charger can all run on the same summer evening. A load calculation settles it with numbers instead of opinions, and load-management equipment that pauses charging when the house peaks is sometimes a cheaper code-compliant alternative to a full service upgrade.",
+      },
+    ],
+  },
+  "DC/washington/panel-upgrade": {
+    sections: [
+      {
+        heading: "Rowhouse panels: the service is often the real limit",
+        body: [
+          "Washington's classic housing stock, the brick rowhouses of Capitol Hill, Petworth, Columbia Heights and Bloomingdale, was wired for lights, a refrigerator and little else. Many still have 100-amp services, and some older ones are smaller, with the panel tucked in a basement corner and the service cable coming underground from the alley. When a homeowner adds central air, an induction range, a heat pump or a basement apartment, the panel fills up fast, but the harder constraint is often the underground service lateral itself, which Pepco owns and which may not support 200 amps without replacement work in the alley or street.",
+          "That is why a DC panel quote should always state what is assumed about the existing service. If the lateral has to be upsized, timelines stretch because utility scheduling and District permits enter the picture, and historic-district rules can govern where new meter equipment may be placed on the building. Getting that answer before work begins prevents the common surprise of a new 200-amp panel still fed by a 100-amp service.",
+        ],
+      },
+      {
+        heading: "Knob-and-tube, permits and condo boards",
+        body: [
+          "Pre-1940 DC homes frequently still have some knob-and-tube wiring in walls and ceilings. It is not automatically dangerous, but it has no ground wire, its insulation is now very old, and many insurers ask about it directly. A panel upgrade is the natural moment to at least identify which circuits are still knob-and-tube and price replacing the worst of them, because new breakers on deteriorated conductors solve only half the problem. The District's Department of Buildings requires a permit and inspection for panel work, and the work must be done by a licensed electrician.",
+          "Condo and co-op owners face an extra layer: the unit panel may be theirs, but the building's main service, risers and metering are shared, so board or management approval and a building electrician's review usually come first. In those buildings the realistic upgrade is often a larger unit panel with load management rather than a bigger service. Either way, ask for the load calculation in writing and for a clear statement of what the building, Pepco and the District each need to approve.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I upgrade to 200 amps in a DC rowhouse?",
+        a: "Often yes, but it depends on the underground service lateral Pepco has in your alley and whether it can carry 200 amps. Some blocks can, others need utility work that adds cost and weeks to the schedule. A licensed electrician can check the existing service size and coordinate with Pepco before quoting, so insist on that check rather than a price based only on the indoor panel.",
+      },
+      {
+        q: "Will a new panel fix my knob-and-tube wiring?",
+        a: "No. A new panel gives you modern breakers and room for new circuits, but the old ungrounded conductors in the walls remain until they are replaced. The sensible approach is to map which circuits are knob-and-tube during the panel job, replace the ones serving kitchens, bathrooms and heavy loads first, and keep documentation for your insurer showing what was done and when.",
+      },
+    ],
+  },
+  "IN/indianapolis/panel-upgrade": {
+    sections: [
+      {
+        heading: "Postwar ranches and the panels that came with them",
+        body: [
+          "Much of Indianapolis grew in the postwar decades, and the ranch and split-level homes across the east, south and west sides reflect it: 100-amp panels, sometimes Federal Pacific or Zinsco brands from that era, serving houses that have since gained central air, finished basements, sump pumps and bigger kitchens. Those two panel brands are the ones electricians and home inspectors flag most often, because their breakers have a documented history of failing to trip when they should. Even if everything seems to work, a flagged panel tends to surface at insurance renewal or home sale, which makes replacement a planning decision rather than an emergency one.",
+          "AES Indiana is the delivery utility for most of the city, and service changes are permitted and inspected through the city-county system. If the meter socket and service cable are original to a 1960s house, expect the quote to include replacing them along with the panel; leaving 60-year-old service hardware feeding a new panel is false economy and often will not pass inspection.",
+        ],
+      },
+      {
+        heading: "All-electric homes, heat pumps and winter load",
+        body: [
+          "Indianapolis winters make heating the load that matters. Homes with electric furnaces or heat pumps with auxiliary heat strips can draw very large currents on the coldest nights, precisely when a tripped main breaker is most miserable. A load calculation for an Indianapolis home has to count that auxiliary heat honestly, along with the water heater, range and dryer that often share an all-electric house. That math is what separates a home that truly needs 200 amps from one where a panel replacement at the same size, with more breaker spaces, is enough.",
+          "Two practical details are worth raising before work starts. First, sump pumps and basement freezers argue for scheduling the outage on a dry day and knowing how long power will be off. Second, if a generator inlet or EV charger is even a future possibility, adding the breaker space and conduit path while the panel is open costs far less than reopening finished walls later. Ask for both in the quote as line items so you can decide with real numbers.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My inspector flagged a Federal Pacific panel. How urgent is replacement?",
+        a: "It is rarely a same-day emergency if there are no signs of overheating, but it should not be ignored either. Those breakers may not trip during a fault, which is the panel's whole job, and many insurers now require replacement or charge more until it is done. Get two quotes, confirm whether the meter base and service cable are included, and keep the permit and inspection records for your insurer and any future buyer.",
+      },
+      {
+        q: "Do I need a permit for a panel replacement in Indianapolis?",
+        a: "Yes. A panel or service change requires a permit and inspection, and AES Indiana coordinates the disconnect and reconnect at the meter. The permit is also your paper trail: it proves the work was inspected, which matters for insurance and resale. Be cautious with any quote that treats skipping the permit as a savings, because unpermitted service work usually has to be redone or disclosed later.",
+      },
+    ],
+  },
+  "LA/new-orleans/panel-upgrade": {
+    sections: [
+      {
+        heading: "Humidity, corrosion and raised houses",
+        body: [
+          "New Orleans electrical systems age in a hard environment. Shotgun and camelback houses, many of them raised on piers, combine old wiring with Gulf humidity, salt air and the occasional flood. Panels in damp utility rooms or under raised floors corrode at the bus bars and breaker connections, and corroded connections heat up under load. If breakers feel gritty, show rust, or trip on humid summer afternoons when the air conditioner runs constantly, the panel itself may be the problem rather than any single circuit. A replacement in this climate should be sited and sealed with moisture in mind, not simply swapped in the same damp spot.",
+          "Entergy New Orleans provides service in the city, and panel work needs a city permit and inspection. Where a home has been elevated for flood protection, the service equipment and meter location have to meet current elevation and clearance rules, which can mean relocating equipment rather than replacing it in place. That determination is worth making during the estimate, not on installation day.",
+        ],
+      },
+      {
+        heading: "Generators, storms and planning the upgrade once",
+        body: [
+          "After every major storm season, generator readiness moves up the list for New Orleans homeowners. A panel upgrade is the cheapest moment to add a proper generator interlock or transfer switch and an inlet box, so a portable generator can safely power the refrigerator, lights and a window unit without backfeeding the grid, which is dangerous for line crews and illegal. Whole-home standby generators need their own load calculation and gas supply, but even homeowners who never buy one benefit from a panel with spare capacity and spaces.",
+          "The load calculation here is dominated by cooling: long, humid summers mean the air conditioner is the largest continuous load, joined by dehumidifiers, pool equipment and, in many homes, electric water heating. Ask the electrician to show the calculation, state whether the service and meter base are being replaced or reused, and confirm how the work is coordinated with Entergy so the house is not left without power overnight. In a city where a hot, dark house becomes unlivable quickly, the outage plan matters as much as the hardware.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I add a generator connection during a panel upgrade?",
+        a: "Yes, and it is usually the most economical time to do it. An interlock kit or transfer switch with a generator inlet lets a portable generator run selected circuits safely and legally. Tell the electrician which loads matter most during an outage, typically refrigeration, lighting, fans and one cooling option, so the circuits can be arranged while the panel is open.",
+      },
+      {
+        q: "My panel has rust on it. Does that mean it must be replaced?",
+        a: "Surface rust on the enclosure is a warning sign; corrosion on bus bars, breaker jaws or conductor ends is a genuine hazard because it creates resistance and heat. Only opening the panel and inspecting the interior settles which you have. In New Orleans' humidity, electricians often recommend replacement when internal corrosion is visible, along with relocating or sealing the new panel to slow the same problem from returning.",
+      },
+    ],
+  },
+  "CA/oakland/panel-upgrade": {
+    sections: [
+      {
+        heading: "Craftsman bungalows, hills homes and old wiring",
+        body: [
+          "Oakland's housing runs from flatland Craftsman bungalows and Victorians to mid-century homes in the hills, and a large share of it was wired when 60 or 100 amps was generous. Knob-and-tube circuits, fuse boxes converted piecemeal, and Federal Pacific panels all still turn up in home inspections here. The modern pressure is different from the past: heat pumps replacing gas furnaces, induction cooking, EV charging, and accessory dwelling units all want capacity the original service never contemplated. A panel upgrade in Oakland is therefore usually part of a bigger electrification plan, and it pays to size it for the plan rather than for this year's single project.",
+          "PG&E is the utility, and service upgrades can involve its schedule as well as the city's permit and inspection process. In neighborhoods where PG&E is undergrounding lines, or where the service drop crosses a steep hillside lot, the utility portion can govern the timeline. Ask early whether the existing service drop and meter location can stay, because moving a meter in Oakland can trigger clearance and accessibility requirements that reshape the job.",
+        ],
+      },
+      {
+        heading: "Solar, batteries and busbar limits",
+        body: [
+          "Oakland has plenty of rooftop solar, and solar changes panel math. The panel's busbar rating limits how much solar backfeed it can accept alongside the main breaker, which is why some homeowners are told their existing panel cannot take a larger solar system or a battery without modification. A panel upgrade with a higher busbar rating, or a main-breaker derate where the load calculation allows it, is the standard fix. If a battery for outage backup is in your future, say so before the panel is chosen, because backup panels and critical-load subpanels are far easier to plan than to retrofit.",
+          "Seismic safety is the other local factor. Water heaters get strapped in California for a reason, and electrical equipment should be properly anchored too, with flexible connections where required. When comparing quotes, look for the load calculation, the busbar rating of the proposed panel, whether PG&E coordination and permit fees are included, and how knob-and-tube circuits, if any, are being handled rather than simply reconnected.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why did my solar installer say I need a panel upgrade first?",
+        a: "Usually because of the busbar rule: the panel can only accept a limited amount of combined current from the utility main breaker and the solar backfeed breaker. An older 100-amp panel often leaves no room for a useful solar system. Upgrading the panel, sometimes with a higher-rated busbar, removes that ceiling and leaves space for a battery or EV charger later.",
+      },
+      {
+        q: "Does Oakland require a permit for a panel upgrade?",
+        a: "Yes, panel and service work requires a city permit and inspection, and PG&E must coordinate the service disconnect and reconnect. The inspection record also matters when you sell, because buyers and insurers ask about panel brand, service size and remaining knob-and-tube wiring. Keep the finaled permit with your home documents.",
+      },
+    ],
+  },
+  "WI/milwaukee/panel-upgrade": {
+    sections: [
+      {
+        heading: "Duplexes, bungalows and split services",
+        body: [
+          "Milwaukee's signature housing includes the duplex, upper and lower flats each with their own meter and panel, alongside blocks of early-1900s bungalows and two-stories. In duplexes the electrical question is doubled: each unit may have only 60 or 100 amps, tenants expect modern loads, and shared loads like laundry, exterior lighting and a furnace need a house panel or a clearly assigned unit. Upgrading one side without looking at the whole service arrangement can leave the building with mismatched equipment and arguments about whose breaker tripped. A good estimate treats the building as one system even if the work is phased.",
+          "We Energies provides electric service, and the City of Milwaukee permits and inspects panel work. Older services here often arrive overhead to a mast on the house, with detached garages fed from alley-side poles. If the mast, meter socket or garage feed is deteriorated, replacing it during the panel job avoids a second outage and a second round of utility scheduling later.",
+        ],
+      },
+      {
+        heading: "Winter loads and honest sizing",
+        body: [
+          "Milwaukee sizing has to respect winter. Electric heat is less common than gas furnaces, but space heaters on old circuits, engine-block heaters, garage workshops and holiday loads all show up in January. The chronic problem in older homes is less the service size than too few circuits: one 15-amp circuit serving bedrooms, lights and a space heater will trip no matter how new the panel is. A panel replacement with more spaces lets those loads be split properly, which is often the improvement homeowners actually feel.",
+          "Knob-and-tube wiring remains in many pre-1940 Milwaukee homes, sometimes buried under attic insulation added decades later, which traps heat around conductors never meant to be covered. If your home fits that description, ask the electrician to identify active knob-and-tube during the estimate and discuss priorities. Documentation matters here too: insurers increasingly ask about panel brand, service size and wiring type, and a permitted, inspected upgrade with paperwork is the cleanest answer.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "I own a Milwaukee duplex. Should both panels be upgraded at once?",
+        a: "Not necessarily, but they should be evaluated together. If one unit's panel is a flagged brand or undersized while the other is modern, phasing is reasonable. What you want to avoid is a new service arrangement that makes the second unit harder or more expensive to fix later, or shared loads left on a tenant's panel. Ask for a whole-building assessment with phased pricing.",
+      },
+      {
+        q: "Will a bigger panel stop my breakers from tripping in winter?",
+        a: "Only if the service itself was the bottleneck. More often in older Milwaukee homes, tripping comes from too many loads on one circuit, especially space heaters. A new panel with more breaker spaces allows circuits to be split so bedrooms, bathrooms and kitchen loads are separated. Ask the electrician to identify which circuits trip and why before assuming a larger service is the cure.",
+      },
+    ],
+  },
+  "DC/washington/ev-charger-installation": {
+    sections: [
+      {
+        heading: "Charging a car where the house has no garage",
+        body: [
+          "Washington's rowhouses were built before cars, so home charging here is a logistics problem before it is an electrical one. Homes with a rear parking pad off the alley are the lucky ones: a Level 2 charger can mount on the back wall with a short conduit run from the basement panel. Where parking is on the street, a home charger usually is not practical or permitted to cross the sidewalk, and owners rely on workplace or public charging instead. Condo owners need building approval, a metered or assigned space, and often a shared load-management system so several cars can charge without overwhelming the building service.",
+          "Pepco is the utility, and the District requires a permit and inspection for charger circuits. Because many DC homes have 100-amp services, the load calculation decides whether a full-speed 40- or 48-amp charger fits, or whether a smaller circuit or a load-management device that pauses charging when the house peaks is the right answer. Overnight, even a modest circuit replaces far more range than most DC commutes use.",
+        ],
+      },
+      {
+        heading: "Alleys, historic districts and cable runs",
+        body: [
+          "The physical route matters. Conduit along a brick rear wall, through a basement, or under a parking pad each carry different costs, and in historic districts the visibility of equipment on the front of the house is restricted, another reason rear installations dominate. Weatherproofing is not optional for alley-facing equipment, and the charger should be mounted where car doors and trash bins will not batter it. If trenching under a pad or yard is needed, that excavation, not the charger itself, is often the largest line item.",
+          "Before buying hardware, confirm three things: your panel's spare capacity from an actual load calculation, the exact mounting location and conduit path, and whether any board, landlord or historic review applies. Ask whether Pepco or District incentives currently apply to residential chargers, since programs change, and get the permit included in the quote. A charger installed without inspection can become a problem at resale, when buyers ask for the paperwork.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I install a home EV charger with a 100-amp panel in DC?",
+        a: "Often yes. A load calculation may show room for a 24- or 32-amp circuit, which still adds roughly 20 or more miles of range per hour, or a load-management device can allow a larger charger that slows down when the house is busy. What matters is the calculated load of your actual home, not the panel size alone, so have an electrician run the numbers before assuming a service upgrade is required.",
+      },
+      {
+        q: "I park on the street. Can I still charge at home?",
+        a: "Generally not with a private charger, because running a cable across a public sidewalk is not permitted and creates a trip hazard. Rowhouse owners without rear parking typically use public or workplace charging. If you have even a small rear pad off an alley, a wall-mounted charger is usually feasible, subject to permit and your panel's capacity.",
+      },
+    ],
+  },
+  "ID/boise/ev-charger-installation": {
+    sections: [
+      {
+        heading: "New subdivisions make Boise charging straightforward",
+        body: [
+          "Boise's growth means a large share of its homes are relatively new, with 200-amp services and attached garages in subdivisions across the west and south sides and into Meridian and Eagle. In those homes a Level 2 charger is usually a short conduit run from a panel that already has capacity, and the main decisions are charger placement, circuit size and whether a second EV is coming. Older neighborhoods like the North End and the Bench are the opposite case: smaller panels, detached garages and longer runs, where the load calculation and trenching, if the garage is separate, drive the price.",
+          "Idaho Power serves Boise, and its residential rates and any EV-specific programs are worth checking before choosing charging hours, because overnight charging is both cheaper on time-varying rates and gentler on the grid. The City of Boise or Ada County, depending on location, permits and inspects the circuit. Even in a new home, that permit record is worth having when the house is sold.",
+        ],
+      },
+      {
+        heading: "Cold winters, range and circuit size",
+        body: [
+          "Treasure Valley winters are cold enough to cut EV range noticeably, and preconditioning the car while it is still plugged in is one of the real comforts of home charging. That argues for a circuit that can both warm the cabin and top up the battery before a morning drive toward the foothills or the airport. A 40-amp charger on a 50-amp circuit covers most households comfortably; 48-amp charging is nice for high-mileage drivers or two EVs sharing one plug, but only if the load calculation supports it without a service upgrade.",
+          "Garage layout deserves a minute of thought: mount the charger where the cable reaches the charge port without crossing the walkway to the house door, and consider a second outlet or conduit path if a second EV is likely within a few years. Ask the electrician to confirm panel capacity in writing, include the permit, and explain the charging schedule setup so the car charges in the cheapest hours automatically.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How fast will a Level 2 charger charge my car in Boise?",
+        a: "A typical 40-amp Level 2 charger adds roughly 25 to 35 miles of range per hour depending on the vehicle, so an overnight session easily covers a full battery for most drivers. In winter, some of that energy goes to warming the battery and cabin, which is another reason to precondition while plugged in rather than spending range on heat after you leave.",
+      },
+      {
+        q: "Do I need a permit for a garage EV charger in Boise?",
+        a: "Yes, a new 240-volt circuit for EV charging requires a permit and inspection through the city or county. It is a routine permit, and the inspection confirms wire size, breaker and disconnect requirements are correct. Keep the paperwork; buyers increasingly ask whether home charging was installed properly.",
+      },
+    ],
+  },
+  "CO/colorado-springs/ev-charger-installation": {
+    sections: [
+      {
+        heading: "A municipal utility and a spread-out city",
+        body: [
+          "Colorado Springs is served by Colorado Springs Utilities, a city-owned provider, which shapes everything from rate options to rebate programs for home charging. It is worth checking the utility's current offerings before installation, since municipal programs change on their own schedule. The housing stock ranges from older homes west of downtown and around Old Colorado City, where panels may be 100 amps and garages detached, to large newer subdivisions on the north and east sides with 200-amp services and three-car garages where charging is a simple add.",
+          "Permitting runs through the Pikes Peak Regional Building Department, and a charger circuit needs its inspection like any other new 240-volt work. In older homes the load calculation is the deciding document: air conditioning is less dominant at this altitude than in hotter cities, but electric heat, hot tubs and workshops are common loads that compete with a charger for capacity.",
+        ],
+      },
+      {
+        heading: "Altitude, cold snaps and practical sizing",
+        body: [
+          "At over 6,000 feet, winter mornings are cold and EV range drops, while summer afternoons can still be hot enough for air conditioning. Home charging earns its keep here through preconditioning: warming the battery and cabin from wall power before heading out preserves range for the drive, whether that is across town or up Ute Pass. A 40-amp charger suits most single-EV households; drivers with long commutes toward Denver or two EVs may justify 48 amps if the panel allows it.",
+          "Hail is a Colorado Springs fact of life, and while the charger itself lives in the garage, any exterior conduit or a charger mounted outside should be rated and placed with weather in mind. Ask the electrician to confirm capacity with a load calculation, include the permit, and set up scheduled charging for off-peak hours if your rate plan rewards it. If a panel upgrade is proposed, ask to see the calculation that requires it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does Colorado Springs Utilities offer anything for home EV charging?",
+        a: "Programs and rate options change over time, so check the utility's current residential EV offerings before you install; there may be off-peak rates or charger incentives that affect which equipment you choose. An electrician who works locally should know the current requirements, but verifying on the utility's site takes a few minutes and can save real money.",
+      },
+      {
+        q: "My panel is 100 amps. Can I still charge at home?",
+        a: "Very possibly. Many 100-amp homes can support a 24- or 32-amp charging circuit, which still delivers a full overnight charge for typical driving, and load-management devices can safely allow more. The load calculation, counting your heating, cooling and other large loads, is what decides. Do not accept a panel upgrade quote without seeing that calculation.",
+      },
+    ],
+  },
+  "TX/plano/ev-charger-installation": {
+    sections: [
+      {
+        heading: "1980s and 90s suburbs, built for two cars",
+        body: [
+          "Plano's neighborhoods were largely built in the 1980s and 1990s, which makes home charging comparatively easy: attached two-car garages, 200-amp services in most homes, and panels often located in or near the garage. The typical installation is a short conduit run and a 50-amp circuit. The exceptions are older homes near downtown Plano and houses where the panel is already crowded with pool equipment, a second air conditioner and workshop circuits. In those cases the load calculation, not the garage, decides the charger size.",
+          "Oncor delivers power in Plano's ERCOT territory, and the City of Plano permits and inspects charger circuits. Because summer air conditioning is the dominant load, the calculation has to assume the charger and both AC systems could run on the same August evening, even if you plan to charge overnight. Scheduling charging for the small hours is still smart: it avoids peak demand periods and, on many retail electric plans, costs less.",
+        ],
+      },
+      {
+        heading: "Heat, two EVs and future-proofing",
+        body: [
+          "Garage heat is a real Plano consideration. Chargers and cars both slow charging when hot, and a west-facing garage in August is a harsh environment for electronics. Mounting the charger on an interior wall away from direct sun through the door windows, and charging overnight when the garage has cooled, keeps speeds up and equipment happier. If a second EV is likely, running conduit sized for a second circuit, or choosing a charger pair that shares one circuit intelligently, is far cheaper during the first installation than as a return visit.",
+          "Before signing, confirm the load calculation, whether the quote includes the permit and inspection, and how the charger will be scheduled. Ask about whole-home surge protection while the panel is open, since North Texas storms are hard on electronics, and make sure the installation leaves labeled breaker space for future needs rather than filling the panel to the last slot.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size charger do most Plano homes need?",
+        a: "A 40-amp Level 2 charger on a 50-amp circuit is the common sweet spot, adding roughly 25 to 35 miles of range per hour. Most Plano homes with 200-amp service can support it after a load calculation, even with pool equipment. Higher-mileage drivers or two-EV households may prefer 48-amp charging or a shared-circuit pair, provided the calculation allows it.",
+      },
+      {
+        q: "Is it cheaper to charge overnight in Plano?",
+        a: "Usually, depending on your retail electric plan. Many Texas plans price overnight hours lower, and charging while air conditioning demand falls is easier on your panel and the grid. Check your plan's terms, then set the car's or charger's schedule once so the savings happen automatically.",
+      },
+    ],
+  },
+  "NV/reno/ev-charger-installation": {
+    sections: [
+      {
+        heading: "High-desert homes, from Midtown to the new subdivisions",
+        body: [
+          "Reno's housing splits into older neighborhoods near Midtown and the university, where 100-amp panels and detached garages are common, and large newer subdivisions in the south and Spanish Springs with 200-amp services and attached garages. The installation conversation follows that split: newer homes usually need only a circuit and a permit, while older homes need a load calculation first and sometimes a decision about trenching power to a detached garage. That trench, if required, is often the biggest cost in the project.",
+          "NV Energy serves Reno, and its time-of-use rate options make overnight charging financially attractive for many households; check the current EV rate offerings before setting your schedule. The City of Reno or Washoe County, depending on the property, permits and inspects the work. A permitted installation with paperwork is also what a future buyer will ask about.",
+        ],
+      },
+      {
+        heading: "Cold nights, range and sensible circuit size",
+        body: [
+          "Reno sits at about 4,500 feet with cold winter nights, and EV range shrinks in the cold just as it does everywhere. Preconditioning from wall power on a January morning, before a drive over the hill or across town, is where home charging pays for itself in comfort. A 40-amp charger covers most households; 48-amp charging helps high-mileage drivers and two-EV homes if the panel supports it. In older homes, a 24- or 32-amp circuit with overnight charging still replaces far more range than a typical Reno commute uses.",
+          "Wind and dust argue for keeping exterior equipment minimal and properly rated if the charger must live outside a garage. Ask the electrician for the load calculation in writing, confirmation of permit inclusion, and help setting the charging schedule to the cheapest hours on your rate plan. If a panel upgrade is recommended, the calculation should show exactly which loads force it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does NV Energy have a cheaper rate for charging at night?",
+        a: "NV Energy has offered time-of-use options where overnight electricity costs less, which suits EV charging well. Rates and program details change, so confirm the current residential EV or time-of-use offering before choosing your charging schedule. The savings only materialize if the car is actually set to charge in those hours.",
+      },
+      {
+        q: "Can an older Reno home with 100 amps support a charger?",
+        a: "Often yes, with a right-sized circuit. A load calculation may allow 24 or 32 amps of charging, which overnight adds well over 150 miles of range for most cars, or a load-management device can permit a larger charger that backs off when the house is busy. A panel upgrade is only necessary when the calculation says so.",
+      },
+    ],
+  },
+  "CA/fresno/ev-charger-installation": {
+    sections: [
+      {
+        heading: "Extreme heat shapes every Fresno installation",
+        body: [
+          "Fresno summers regularly push past 100 degrees, and that heat drives the electrical math. Air conditioning is the dominant load in nearly every home, so a load calculation for an EV charger has to assume the AC is running hard on a July evening. Newer subdivisions in the north and southeast usually have 200-amp services with room to spare. Older homes around the Tower District, downtown and the west side often have 100-amp panels, sometimes with solar already backfeeding into them, and there the calculation may point to a smaller charging circuit, load management, or a panel upgrade.",
+          "PG&E serves Fresno, and its time-of-use rates make overnight charging the economical choice for most households, quite apart from the heat. The City of Fresno permits and inspects charger circuits. If rooftop solar is part of the picture, mention it during the estimate, because panel busbar limits affect how solar, battery and charger capacity fit together.",
+        ],
+      },
+      {
+        heading: "Garage heat, charging speed and equipment placement",
+        body: [
+          "A Fresno garage in August can be far hotter than the air outside, and both chargers and vehicle batteries reduce charging speed to protect themselves in extreme heat. Charging overnight, when the garage has cooled and rates are lower, solves most of this. Mount the charger on a shaded interior wall away from the sun-baked garage door, keep ventilation around it, and choose equipment rated for high ambient temperatures. These small placement decisions matter more in the Central Valley than almost anywhere else in California.",
+          "For most households a 40-amp charger is plenty, delivering a full overnight charge; high-mileage drivers commuting to Clovis, Visalia or the Bay Area may justify 48 amps if the panel allows. Ask for the load calculation in writing, the permit included in the quote, and the charging schedule set up before the electrician leaves. If a panel upgrade is proposed, the calculation should show whether air conditioning, solar backfeed or the charger itself is the binding constraint.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will Fresno heat slow down my home charging?",
+        a: "It can. Chargers and batteries protect themselves by reducing speed in extreme heat, and a closed garage on a 105-degree day is a tough environment. Charging overnight avoids the worst heat, costs less on time-of-use rates, and still leaves the car full by morning for nearly every driving pattern.",
+      },
+      {
+        q: "I have solar and a 100-amp panel. Can I add a charger?",
+        a: "Possibly, but the panel's busbar limit and the load calculation both have to work. Solar backfeed already uses part of the panel's capacity, and summer air conditioning uses much of the rest. Options include a smaller charging circuit, load management, or a panel upgrade with a higher busbar rating. An electrician should show you the numbers for each path rather than quoting only the most expensive one.",
       },
     ],
   },
