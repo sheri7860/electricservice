@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-5, 2026-12-14 to 2026-12-16).
+ * Deep local content for indexable city x service money pages (batches 3-6, 2026-12-14 to 2026-12-18).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -1018,6 +1018,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "I have solar and a 100-amp panel. Can I add a charger?",
         a: "Possibly, but the panel's busbar limit and the load calculation both have to work. Solar backfeed already uses part of the panel's capacity, and summer air conditioning uses much of the rest. Options include a smaller charging circuit, load management, or a panel upgrade with a higher busbar rating. An electrician should show you the numbers for each path rather than quoting only the most expensive one.",
+      },
+    ],
+  },
+  "NM/albuquerque/panel-upgrade": {
+    sections: [
+      {
+        heading: "The swamp-cooler-to-AC conversion is Albuquerque's panel trigger",
+        body: [
+          "A large share of Albuquerque panel upgrades start with one decision: replacing an evaporative cooler with refrigerated air conditioning or a heat pump. A swamp cooler draws relatively little power, so homes in Nob Hill, the Northeast Heights and older Westside subdivisions were often built around 100-amp services that coped fine for decades. A central AC condenser and air handler are a different load entirely, and once that equipment is added alongside a kitchen remodel, a hot tub or an EV charger, the old panel runs out of both capacity and breaker spaces at the same time.",
+          "Housing style matters here. Adobe and Territorial-style homes with flat roofs and thick walls can make running new circuits slower than in a framed house, because there is often no attic to fish wire through and the panel may sit on an exterior wall far from where new loads are wanted. An electrician who has worked on these houses will plan conduit routes and panel placement with that in mind, rather than discovering it after the quote is signed.",
+        ],
+      },
+      {
+        heading: "PNM coordination, solar and what to ask before you sign",
+        body: [
+          "PNM is the electric utility for Albuquerque, so a service change is coordinated around its disconnect and reconnect at the meter, with a city permit and inspection in between. If the meter base is rusted, the mast is bent, or the service conductors are undersized for the new panel, that hardware is replaced as part of the job, which is one reason quotes for a nominal 200-amp upgrade vary. Ask whether the price includes the meter base, the permit, and scheduling the utility outage, and how long the house will be without power.",
+          "Rooftop solar changes the math in a way that surprises people. The panel busbar has a limit on how much solar backfeed it can accept, so a homeowner adding panels, a battery or a charger to a 100-amp service may be told the panel itself is the bottleneck even when the house load is modest. A load calculation, done in writing, separates those questions: what the house draws, what the solar feeds back, and whether 200 amps, a higher-rated busbar or load management is the honest answer.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a panel upgrade to replace my swamp cooler with AC?",
+        a: "Often, but not always. A swamp cooler uses far less electricity than refrigerated air, so the new condenser and air handler can push a 100-amp service past its calculated limit, especially with other large loads running. A load calculation before the HVAC equipment is ordered tells you whether the panel work belongs in the budget.",
+      },
+      {
+        q: "Can I add solar and an EV charger to a 100-amp panel in Albuquerque?",
+        a: "Sometimes, with load management or a smaller charging circuit, but the panel busbar limit for solar backfeed is frequently the binding constraint. Ask the electrician to show the load calculation and the busbar calculation separately, so you can see which limit you are actually hitting before paying for a full service upgrade.",
+      },
+    ],
+  },
+  "KY/louisville/panel-upgrade": {
+    sections: [
+      {
+        heading: "Shotgun houses, Victorians and panels that were never sized for AC",
+        body: [
+          "Louisville's oldest housing, the shotgun and camelback houses of Germantown, Schnitzelburg and Portland, and the big Victorians of Old Louisville and the Highlands, was wired long before central air conditioning, electric ranges and home offices existed. Many of these homes still run on 100-amp services, and some panels sit in damp basements where decades of Ohio River humidity have corroded breaker connections. Summer is when it shows: the air conditioner, a dehumidifier and a kitchen full of appliances trip the main breaker on the hottest afternoons.",
+          "Newer subdivisions in the East End and toward Oldham County usually start at 200 amps, so their upgrade conversation is different, more about adding a generator interlock, a workshop subpanel or an EV charger than about the service size. Knowing which situation you are in, an undersized historic service or a modern panel that is simply full, is the first thing a good estimate establishes.",
+        ],
+      },
+      {
+        heading: "LG&E, permits and the basement-panel problem",
+        body: [
+          "LG&E provides electric service in Louisville, and a panel or service change is coordinated with its disconnect and reconnect, alongside a local permit and inspection. If the panel is in a basement that takes on water during heavy rain, relocating it higher or to a drier wall during the upgrade is worth discussing, because a new panel in a wet location will corrode the same way the old one did. The same goes for a meter base with rust streaks or a service mast pulled loose by storm debris, both common after Louisville's spring and summer storms.",
+          "Before calling, photograph the panel with the door open, note the main breaker rating and any brand name on the label, and list what you want to add. Older panels from certain brands have a documented history of breakers failing to trip, and insurers increasingly ask about them during home sales. That photograph lets an electrician tell you quickly whether you need a like-for-like panel replacement, a full 200-amp service upgrade, or simply a few dedicated circuits.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My Louisville panel is in a damp basement. Should it move during an upgrade?",
+        a: "It is worth asking. Persistent moisture corrodes breaker connections and bus bars, and a new panel installed in the same wet spot will age the same way. Relocating adds cost for extending circuits, but if the basement floods or stays humid, moving the panel to a higher, drier location protects the investment.",
+      },
+      {
+        q: "How long will power be off during a panel upgrade in Louisville?",
+        a: "For a straightforward swap, typically most of one working day, coordinated between the electrician, the inspection and LG&E's disconnect and reconnect. Ask who schedules each step and what the plan is if inspection runs late, and keep fridge and freezer doors closed during the outage.",
+      },
+    ],
+  },
+  "TN/memphis/panel-upgrade": {
+    sections: [
+      {
+        heading: "Memphis heat makes the air conditioner the whole argument",
+        body: [
+          "In Memphis, the panel question is almost always a cooling question. Summers are long, hot and humid, and the air conditioner runs for months without much rest. Midtown bungalows, Cooper-Young cottages and the postwar ranches of East Memphis were often built with 100-amp services and window units in mind. Add central air, a second system for an addition, or a pool pump, and the main breaker starts tripping in July and August, exactly when losing cooling is hardest on the household.",
+          "Ice storms are the other Memphis trigger. When ice brings down limbs and service lines, homeowners discover corroded meter bases, damaged masts and panels that an insurer or a repair crew flags on the spot. If your service entrance was damaged in a storm, the panel upgrade conversation often happens at the same time as the repair, and combining them can avoid paying for two separate utility disconnects.",
+        ],
+      },
+      {
+        heading: "MLGW coordination and overhead service lines",
+        body: [
+          "Memphis Light, Gas and Water is the municipal utility, so disconnect and reconnect scheduling runs through MLGW alongside the permit and inspection. Many Memphis homes have overhead service drops running through mature trees, and the condition of that drop, the mast and the meter base decides how much of the service entrance gets rebuilt with the panel. Ask whether the quote includes that hardware or assumes it can be reused.",
+          "A written load calculation matters in Memphis because the cooling load dominates everything else. It should account for the air conditioning, any electric heat strips, the water heater, range, dryer and anything you plan to add, like an EV charger or a workshop. The calculation tells you whether 200 amps is genuinely needed, or whether your 100-amp panel is simply full of breaker spaces while the service itself is adequate, two very different jobs at very different prices.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my main breaker trip only on the hottest Memphis afternoons?",
+        a: "Because that is when the air conditioner draws its highest load for the longest stretch, on top of everything else in the house. If the service is undersized for the cooling equipment, the main breaker trips at peak demand. A load calculation confirms whether the service, the panel or a single overloaded circuit is the problem.",
+      },
+      {
+        q: "My service line was damaged by ice. Should I upgrade the panel at the same time?",
+        a: "Often it makes sense, since the utility disconnect, permit and inspection are already happening for the repair. If the panel is old, full or undersized for your cooling load, combining the work avoids a second outage and a second round of scheduling later.",
+      },
+    ],
+  },
+  "NE/omaha/panel-upgrade": {
+    sections: [
+      {
+        heading: "Old Omaha neighborhoods and the winter-summer double load",
+        body: [
+          "Omaha asks a lot of an electrical service in both directions. Summers are hot and humid enough to run air conditioning hard, and winters bring furnace blowers, space heaters in cold corners, heat tape on pipes and engine block heaters in driveways. The older housing of Dundee, Benson, Field Club and South Omaha, much of it built in the first half of the last century, often still has 100-amp services, and sometimes fuse panels or early breaker boxes with no spare spaces. Split-levels and ranches from the postwar building boom sit in between, frequently at 100 or 150 amps with panels that filled up as basements were finished.",
+          "Finishing a basement is the classic Omaha trigger. A family room, a bathroom, a wet bar and a workshop can add several circuits at once, and homeowners discover the panel has neither the spaces nor the calculated capacity. The same happens with a hot tub, a detached garage or an EV charger. A load calculation, rather than a guess, decides whether a subpanel, a panel replacement or a full service upgrade is the right scope.",
+        ],
+      },
+      {
+        heading: "OPPD, storm damage and what the quote should include",
+        body: [
+          "The Omaha Public Power District is the electric utility, and service work is coordinated around its disconnect and reconnect, with a city permit and inspection. Nebraska storms are hard on service entrances: wind, ice and falling limbs bend masts and tear meter bases loose, and that hardware has to be sound before a new panel goes in. Ask whether the quote includes the meter base and mast, who schedules OPPD, and how long the house will be without power, which matters more in January than in May.",
+          "Whole-home surge protection is worth discussing while the panel is open, given how much storm activity the area sees and how much of a modern home, furnace controls, appliances, networking gear, is sensitive electronics. It is far easier to add during a panel change than as a separate visit. Also ask about a generator interlock if winter outages worry you, since the panel work is the natural moment to prepare for a portable generator safely.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "I am finishing my Omaha basement. Do I need a bigger panel?",
+        a: "Not automatically, but a finished basement adds lighting, receptacle, bathroom and often heating circuits, and many older Omaha panels have no spare spaces. An electrician should run a load calculation and count available spaces before quoting, because a subpanel sometimes solves a space problem without a full service upgrade.",
+      },
+      {
+        q: "Is surge protection worth adding during a panel upgrade?",
+        a: "In storm-prone Nebraska, generally yes. A whole-home surge protector installed at the panel helps protect furnace controls, appliances and electronics from utility-side surges, and adding it while the panel is already being replaced costs far less than a separate trip later.",
+      },
+    ],
+  },
+  "NV/reno/panel-upgrade": {
+    sections: [
+      {
+        heading: "High-desert swings: Reno loads a panel in both seasons",
+        body: [
+          "Reno sits in the high desert, where summer afternoons are hot enough to run air conditioning and winter nights are cold enough that heating equipment works hard. Older homes in Midtown, the Old Southwest and around the university were built with 100-amp services in an era of gas heat and evaporative cooling. The modern version of that house may have a heat pump with electric backup strips, central air, a hot tub for cold evenings and an EV in the garage, a combination the original service was never calculated for.",
+          "Heat pumps deserve special attention in the load calculation. The backup heat strips that carry the house through the coldest nights can be the single largest electrical load in the home, and they run exactly when a winter storm is stressing the grid. An electrician sizing a Reno panel should ask how the house is heated before quoting, because a home converting from gas heat to a heat pump may need service work that a like-for-like furnace swap would not.",
+        ],
+      },
+      {
+        heading: "NV Energy, wildfire-season outages and planning ahead",
+        body: [
+          "NV Energy is the electric utility for Reno, and a service change is coordinated with its disconnect and reconnect plus a local permit and inspection. Smoke season and storm outages have made many Reno homeowners think about backup power, and a panel upgrade is the natural moment to add a generator interlock or transfer equipment so a portable generator can run the furnace blower, fridge and a few circuits safely and legally, instead of through extension cords.",
+          "Before you call, photograph the panel label and main breaker, and list planned additions honestly: EV charger, hot tub, workshop, heat pump, solar. Solar and battery systems interact with panel busbar limits, so mentioning them up front prevents a quote that has to be redone. Ask for the load calculation in writing and whether the meter base and service conductors are included, since older Reno service entrances sometimes need rebuilding alongside the panel.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will switching to a heat pump force a panel upgrade in Reno?",
+        a: "It can. A heat pump's electric backup heat strips are a large load on cold nights, and a 100-amp service that handled a gas furnace may not pass a load calculation with them added. Have the calculation done before the HVAC equipment is ordered so the electrical work is in the budget from the start.",
+      },
+      {
+        q: "Can I add a generator connection during a panel upgrade?",
+        a: "Yes, and it is the economical time to do it. An interlock kit or transfer switch installed with the new panel lets a portable generator power selected circuits safely, with no risk of backfeeding the utility lines. Tell the electrician which circuits matter most, usually heat, refrigeration and lighting.",
+      },
+    ],
+  },
+  "WA/tacoma/panel-upgrade": {
+    sections: [
+      {
+        heading: "Craftsman houses, heat pumps and aging Pacific Northwest panels",
+        body: [
+          "Tacoma's North End, Proctor and Hilltop neighborhoods are full of Craftsman and early twentieth-century houses whose electrical systems have been patched through a century of remodels. Many still have 100-amp services, and panels from certain brands installed in the postwar decades have a well-documented record of breakers failing to trip when they should. Insurers and home buyers in Washington increasingly flag those panels, so a panel replacement often enters the conversation during a sale, a refinance or an insurance renewal, not just during a remodel.",
+          "The other Tacoma trigger is the heat pump or ductless mini-split. As homeowners move away from oil furnaces and baseboard heat, or add cooling for hotter summers, the new equipment lands on services that were sized for lights and a refrigerator. A load calculation that includes the heat pump, its backup heat if any, the water heater, range and dryer tells you whether 200 amps is needed or whether the existing service can carry the new system with a modern panel.",
+        ],
+      },
+      {
+        heading: "Tacoma Power and rain-country service entrances",
+        body: [
+          "Tacoma Power is the municipal utility, so disconnect and reconnect scheduling runs through it alongside the city permit and inspection. In a climate with months of rain, meter bases and service masts corrode, water finds its way into outdoor panels, and connections loosen. If the meter base shows rust streaks or the panel interior shows moisture or corrosion, replacing that hardware during the upgrade is not upselling, it is preventing the new panel from inheriting the old problem.",
+          "Ask for the load calculation in writing, whether the meter base is included, and how long power will be off. If you are planning an EV charger, a hot tub or a future addition, say so now, because panel size and spare spaces are cheap to add during the upgrade and expensive to retrofit. Photographing the panel label and main breaker before you call helps an electrician identify problem brands and service size in one step.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My Tacoma panel is an older brand an insurer flagged. Must it be replaced?",
+        a: "If it is one of the brands with a documented failure-to-trip history, replacement is the standard recommendation, and some insurers require it for coverage. An electrician can identify the panel from a photo of the label and tell you whether a like-for-like replacement or a full service upgrade makes sense.",
+      },
+      {
+        q: "Can my 100-amp service handle a ductless heat pump?",
+        a: "Sometimes. Ductless systems are efficient, but backup heat, water heating, cooking and laundry loads all count in the calculation. A written load calculation gives a definite answer and shows whether load management or a service upgrade is the better path.",
+      },
+    ],
+  },
+  "MN/minneapolis/generator-installation": {
+    sections: [
+      {
+        heading: "In Minneapolis, a generator is really about keeping the furnace alive",
+        body: [
+          "Minneapolis homeowners rarely buy a generator for convenience. They buy it because a winter outage in below-zero weather turns into frozen and burst pipes within hours if the furnace stops. The critical loads are the furnace blower and controls, a sump pump where basements take on spring meltwater, refrigeration, and enough lighting and outlets to live in the house. Sizing starts from that list, not from the square footage, and a system that carries the essential circuits well is often a smarter purchase than one strained to run everything at once.",
+          "Older Minneapolis housing, the bungalows and two-stories of the south side, Northeast and Powderhorn, often has 100-amp panels with little spare room, which shapes how transfer equipment is installed. Newer suburbs usually have 200-amp services and more panel space. Either way, the transfer switch or interlock, the equipment that keeps generator power from backfeeding utility lines and endangering line crews, is not optional, and it belongs in every quote.",
+        ],
+      },
+      {
+        heading: "Natural gas, propane, permits and cold-weather placement",
+        body: [
+          "Most Minneapolis standby generators run on natural gas, which means the gas line and meter capacity have to be checked against the generator plus the furnace and water heater running together. Where gas is unavailable or undersized, propane with a properly sized tank is the alternative, and fuel runtime during a multi-day ice storm becomes part of the planning. Xcel Energy is the electric utility, and the installation requires permits and inspection for the electrical and gas work.",
+          "Placement matters in a Minnesota winter. The generator needs clearances from windows and doors for exhaust safety, a pad that stays above snow accumulation, and an exhaust path that drifting snow cannot block, since a blocked exhaust can shut the unit down or worse. Ask who sizes the gas line, whether the transfer equipment covers the furnace and sump circuits, how the system is exercised and maintained, and what the plan is for a cold start during the coldest week of the year, which is precisely when it will be needed.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator do I need to run my furnace in Minneapolis?",
+        a: "It depends on the furnace blower, whether you also want the sump pump, fridge, well pump if you have one, and selected lights and outlets. A proper estimate adds up those essential loads with starting surges, rather than guessing from house size, and often lands on a smaller, more reliable system than homeowners expect.",
+      },
+      {
+        q: "Can a portable generator work instead of a standby unit?",
+        a: "Yes, with a properly installed interlock or transfer switch and an outdoor inlet box, a portable generator can run the furnace and essential circuits safely. The trade-offs are manual setup in bad weather, gasoline storage and refueling, and less capacity than a standby system that starts automatically.",
+      },
+    ],
+  },
+  "NY/buffalo/generator-installation": {
+    sections: [
+      {
+        heading: "Lake-effect snow is Buffalo's outage pattern",
+        body: [
+          "Buffalo generator buyers are planning for a specific event: lake-effect snow that drops feet of snow, brings down limbs and lines, and can leave neighborhoods without power while roads are barely passable. In that event the loads that matter are the furnace, a sump pump fighting meltwater, refrigeration and basic lighting. A generator that carries those circuits reliably through a multi-day storm is worth more than a larger unit that was never sized, fueled or placed with Buffalo snow in mind.",
+          "Much of Buffalo's housing, the doubles and single-family homes of North Buffalo, South Buffalo and the West Side, is older stock with 100-amp panels and gas furnaces, which actually suits generator planning: gas heat means the electrical load to stay warm is mainly the blower and controls. Suburban homes in Amherst, Clarence and Orchard Park more often have 200-amp services and larger loads like central air that homeowners may or may not choose to back up.",
+        ],
+      },
+      {
+        heading: "Gas sizing, snow placement and National Grid coordination",
+        body: [
+          "Standby generators here typically run on natural gas, so the gas service and line sizing must account for the generator running alongside the furnace and water heater on the coldest night. National Grid is the electric utility, and the work requires permits and inspection. The transfer equipment that prevents backfeeding utility lines is mandatory, and any quote without it is not a complete quote.",
+          "Placement is where Buffalo installations succeed or fail. The unit needs code clearances from windows and doors, an exhaust path that snowdrifts cannot bury, and a location the homeowner can actually reach to clear snow during a storm. A generator installed in a spot where lake-effect snow piles against the house can shut itself down on a blocked intake or exhaust exactly when it is needed. Ask how the installer plans for snow accumulation, who sizes the gas line, and which circuits the transfer switch will carry.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will a generator keep my Buffalo home heated during a lake-effect storm?",
+        a: "Yes, if it is sized for the furnace blower and controls plus your other essential circuits, and placed so snow cannot block its intake or exhaust. Gas furnaces need relatively little electricity to run, which makes heating one of the most practical loads to back up.",
+      },
+      {
+        q: "Where should a standby generator sit so snow does not disable it?",
+        a: "On a pad with required clearances from openings, away from where drifts pile against the house or slide off the roof, and reachable for snow clearing during a storm. The installer should discuss your yard's drifting pattern, not just the shortest gas and electrical runs.",
+      },
+    ],
+  },
+  "MO/kansas-city/generator-installation": {
+    sections: [
+      {
+        heading: "Ice in winter, storms in spring: Kansas City plans for both",
+        body: [
+          "Kansas City homeowners think about generators in two seasons. Winter ice storms coat trees and lines and can leave whole neighborhoods dark for days, with furnaces stopped and pipes at risk. Spring and summer bring severe thunderstorms and tornado risk, where the priority shifts to sump pumps, refrigeration, lighting and a place to charge phones and run a fan. A well-planned system covers the essential circuits for both scenarios instead of chasing whole-house capacity that rarely gets used.",
+          "Housing stock shapes the installation. Older homes in Midtown, Brookside and the Northeast often have 100-amp panels and gas heat, so backing up the furnace blower, sump and fridge is very achievable. Newer suburban homes in Lee's Summit, Overland Park's Missouri-side neighbors and the Northland usually have 200-amp services, larger air conditioners and more circuits competing for generator capacity, which makes load selection and load management more important, not less.",
+        ],
+      },
+      {
+        heading: "Evergy, fuel choice and honest sizing",
+        body: [
+          "Evergy is the electric utility on the Missouri side, and generator installation requires permits and inspection, plus transfer equipment that makes backfeeding utility lines impossible. Most standby units run on natural gas, so the gas line and meter capacity must be checked with the furnace and water heater in mind. Propane is the fallback where gas is unavailable, with tank size deciding how many days of runtime an ice storm allows.",
+          "Ask for the load list in writing: which circuits the generator will carry, which it will not, and how large motor loads like air conditioners or well pumps are handled, whether by load-shedding modules or by leaving them off the system. Also ask about placement clearances, noise, maintenance and exercise cycles, and whether a portable generator with an interlock would meet your actual needs at lower cost. The honest answer depends on how often you lose power and how long you can comfortably be without heat.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a whole-house generator in Kansas City, or will essential circuits do?",
+        a: "For most homes, essential circuits, furnace, sump pump, fridge, lighting and a few outlets, cover what actually matters during ice storms and summer outages. Whole-house systems cost more to buy and fuel, and the extra capacity mostly runs loads you can live without for a few days.",
+      },
+      {
+        q: "Can a portable generator run my furnace safely?",
+        a: "Yes, with an interlock or transfer switch and an outdoor inlet installed by an electrician. That setup prevents dangerous backfeeding and lets you power the furnace and selected circuits, at the cost of manual setup and gasoline refueling during the outage.",
+      },
+    ],
+  },
+  "MI/detroit/home-rewiring": {
+    sections: [
+      {
+        heading: "Detroit's 1920s brick houses and the wiring inside their walls",
+        body: [
+          "Detroit has an enormous stock of houses built in the 1910s through 1940s, the brick colonials, bungalows and duplexes of Rosedale Park, East English Village, Bagley and Grandmont, and many still contain original knob-and-tube wiring, sometimes partly replaced in layers by decades of remodels. Knob-and-tube is not automatically an emergency, but it has no ground wire, its insulation grows brittle with age and heat, and it was never meant to be buried under attic insulation or to carry modern kitchen, bathroom and air-conditioning loads. Insurers increasingly ask about it, and buyers' inspectors flag it.",
+          "Rewiring a Detroit house is usually phased around how the home is lived in. Kitchens, bathrooms and laundry areas, where water and heavy loads meet, come first, along with any circuits showing overheating, repeated tripping or amateur splices hidden in walls. Plaster walls and solid brick construction make fishing new cable slower than in drywall suburbs, so an electrician experienced with these houses will talk honestly about access holes, patching, and whether a full rewire or a targeted partial rewire fits the budget and the risk.",
+        ],
+      },
+      {
+        heading: "DTE service, permits and combining rewiring with a panel",
+        body: [
+          "DTE Energy is the electric utility, and rewiring work in Detroit requires permits and inspection, which also creates the paper trail insurers and future buyers want to see. If the panel is a fuse box, an undersized 100-amp service, or one of the older brands with a failure-to-trip history, replacing it during the rewire is usually the economical sequence, since new circuits need somewhere modern and grounded to land.",
+          "Before calling, note which rooms still have two-prong outlets, where breakers trip, and whether the attic shows knob-and-tube running through insulation, a combination that should be corrected. Ask whether the quote is for a full or partial rewire, how walls will be opened and patched, whether the permit and inspection are included, and how the work is sequenced if you are living in the house. A written scope, room by room, prevents the misunderstandings that plague rewiring jobs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does knob-and-tube wiring have to be replaced to get insurance in Detroit?",
+        a: "Many insurers restrict or price coverage differently when active knob-and-tube is present, and some require its removal. The answer depends on the carrier and the wiring's condition, so ask your insurer directly, and get the electrician's findings in writing either way.",
+      },
+      {
+        q: "Can I rewire part of the house now and the rest later?",
+        a: "Yes, phased rewiring is common, starting with kitchens, bathrooms, laundry and any damaged or overloaded circuits. A good plan maps the whole house first, so the panel size and circuit layout chosen now still make sense when the remaining rooms are done.",
+      },
+    ],
+  },
+  "MD/baltimore/home-rewiring": {
+    sections: [
+      {
+        heading: "Baltimore rowhouses: shared walls, old wiring, modern loads",
+        body: [
+          "Baltimore's rowhouses, from Federal Hill and Canton to Hampden, Charles Village and Waverly, were built in an era when a house needed a few lights and perhaps a radio. Many still contain knob-and-tube or early cloth-insulated cable, two-prong outlets throughout, and panels that have been extended with subpanels and creative splices over the decades. Modern life, central air, a renovated kitchen, a finished basement, home offices on every floor, lands on that wiring all at once, and the symptoms are tripping breakers, warm outlets and lights that dim when the air conditioner starts.",
+          "Rowhouse construction shapes the work. Shared masonry walls limit where cable can run, finished basements and Formstone fronts complicate access, and the service often enters from the alley at the rear. Electricians who rewire Baltimore rowhouses regularly know how to fish cable through these buildings with minimal damage to plaster, trim and the historic details owners are trying to preserve, and they can say honestly where access holes will be unavoidable.",
+        ],
+      },
+      {
+        heading: "BGE, historic districts and sequencing the job",
+        body: [
+          "BGE is the electric utility, and rewiring requires city permits and inspection. In historic districts, exterior work like a new service entrance or meter location may need additional approval, which is worth checking before the schedule is set. If the panel is undersized or an older problem brand, replacing it as part of the rewire gives the new grounded circuits a proper home and often satisfies insurer and buyer concerns in one project.",
+          "A sensible Baltimore rewire is scoped room by room: kitchen and bathroom circuits with modern protection first, then bedrooms and living areas, then the basement and any knob-and-tube buried in attic insulation. Ask whether the quote covers patching, how long power will be off in each phase if you are living there, and whether the permit and inspection are included. Photographing the panel and noting two-prong outlets and tripping circuits before you call makes the first visit far more productive.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How disruptive is rewiring an occupied Baltimore rowhouse?",
+        a: "It is manageable with a phased plan. Electricians fish cable through walls and ceilings where possible, open small access holes where necessary, and restore power to essential circuits each day. Expect dust, some plaster patching, and a room-by-room schedule agreed in advance.",
+      },
+      {
+        q: "Should the panel be replaced during a rowhouse rewire?",
+        a: "Usually yes if it is undersized, full, or an older brand with reliability concerns, because the new grounded circuits need breaker spaces and modern protection. Combining the work also means one permit process and one utility coordination instead of two.",
+      },
+    ],
+  },
+  "CA/san-francisco/home-rewiring": {
+    sections: [
+      {
+        heading: "Victorians, Edwardians and a century of layered wiring",
+        body: [
+          "San Francisco's Victorians in the Mission, Noe Valley and the Haight, and the Edwardian flats of the Richmond and Sunset, contain some of the oldest residential wiring still in daily use in California. Knob-and-tube, cloth-insulated cable, fuse panels and generations of remodel splices often coexist in the same building, sometimes with the original service sized for a house that had neither a modern kitchen nor laundry. The modern loads, induction ranges, heat pumps, EV charging in the garage, home offices, arrive all at once during a remodel and expose every weak point.",
+          "Multi-unit buildings add a layer of complexity. In flats and TIC or condo conversions, the question is not only the wiring inside one unit but the building service, meter bank and shared circuits, and who is responsible for what. Establishing that boundary early, with the building's other owners or HOA involved, prevents a rewire that stalls halfway. Fog-belt corrosion on outdoor meter equipment is another local factor an experienced electrician will check.",
+        ],
+      },
+      {
+        heading: "Permits, PG&E and planning a rewire around a remodel",
+        body: [
+          "Electrical work in San Francisco is permitted and inspected through the Department of Building Inspection, and PG&E coordinates the utility side of any service change. Older buildings may also trigger requirements around panel location, working clearances and bringing specific circuits up to current code when walls are opened, which is why rewiring is best planned together with a kitchen or bathroom remodel rather than after the tile is up.",
+          "Ask for a room-by-room scope that separates life-safety items, damaged insulation, ungrounded kitchen and bathroom circuits, knob-and-tube in insulation, from convenience upgrades, so the budget can be phased honestly. Confirm whether the quote includes permits, patching and the panel, and how power will be maintained if you are living in the unit. Photographs of the panel, meter bank and any visible knob-and-tube in the attic or basement help an electrician scope the first visit accurately.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is knob-and-tube wiring in a San Francisco Victorian an emergency?",
+        a: "Not automatically, but it has no ground, its insulation ages and grows brittle, and it must not be buried in attic insulation. Kitchens, bathrooms and laundry areas should be rewired first, and an electrician can assess condition and prioritize the rest in phases.",
+      },
+      {
+        q: "Who is responsible for rewiring in a condo or TIC building?",
+        a: "Typically the unit owner handles wiring inside the unit, while the building service and shared systems are an HOA or co-owner responsibility, but the documents govern. Clarify that boundary before work begins, especially if a panel or service upgrade is involved.",
       },
     ],
   },
