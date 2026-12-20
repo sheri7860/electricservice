@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-6, 2026-12-14 to 2026-12-18).
+ * Deep local content for indexable city x service money pages (batches 3-7, 2026-12-14 to 2026-12-20).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -1354,6 +1354,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "Who is responsible for rewiring in a condo or TIC building?",
         a: "Typically the unit owner handles wiring inside the unit, while the building service and shared systems are an HOA or co-owner responsibility, but the documents govern. Clarify that boundary before work begins, especially if a panel or service upgrade is involved.",
+      },
+    ],
+  },
+  "TX/houston/generator-installation": {
+    sections: [
+      {
+        heading: "Hurricane season and Uri changed what Houston asks a generator to do",
+        body: [
+          "Houston homeowners buy standby generators for two different disasters. The first is hurricane season, when a storm like Harvey or Beryl can leave neighborhoods without power for days in dangerous heat, with refrigerators warming and medical devices running down. The second is the February 2021 freeze, when Uri knocked out power across Texas in below-freezing weather and burst pipes followed. A generator sized only for lights and a fridge may keep food cold in August, but it will not run central air conditioning, and in a Houston summer that is the load most families actually care about.",
+          "Sizing starts with the air conditioner. A typical Houston home with a three- or four-ton central system, an electric range and a pool pump needs a whole-home unit with a managed transfer switch, or a smaller unit paired with load shedding that drops the pool equipment and water heater while the AC runs. An electrician should do a load calculation from your actual equipment nameplates, not a rule of thumb, and tell you plainly which circuits will and will not work during an outage.",
+        ],
+      },
+      {
+        heading: "Natural gas, elevation and CenterPoint territory",
+        body: [
+          "Most Houston standby generators run on natural gas, which avoids storing fuel but depends on the gas line being sized for the generator on top of the furnace, water heater and range. Undersized gas piping is a common reason a new generator stumbles under load, so ask whether the quote includes a gas load calculation and any meter or line upgrade the gas utility requires. Propane is the alternative where gas service is unavailable, but then tank size and refill access during a storm become part of the planning.",
+          "Placement matters in a flood-prone city. The generator pad should sit above expected standing water, with the clearances from windows and doors that carbon monoxide safety requires, and not tucked under a low eave where exhaust can collect. CenterPoint Energy delivers electricity in Houston, and the transfer equipment has to be permitted and inspected so the generator can never backfeed the grid and endanger line crews. Before calling, photograph your panel and meter, note whether your home has gas service, and list the loads you refuse to lose: AC, fridge, medical equipment, sump or pool pumps.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will a generator run my whole Houston home, including air conditioning?",
+        a: "Only if it is sized for it. Central air is usually the largest load, and starting current is higher than running current. A load calculation tells you whether a whole-home unit, a managed system that sheds pool and water-heating loads, or an essentials-only setup matches your budget and expectations.",
+      },
+      {
+        q: "Is natural gas or propane better for a Houston standby generator?",
+        a: "Natural gas is convenient because there is no tank to refill during a long outage, provided the gas line and meter can supply the generator plus your other gas appliances. Propane suits homes without gas service, but you must plan tank size around how many days of runtime you want.",
+      },
+    ],
+  },
+  "FL/miami/generator-installation": {
+    sections: [
+      {
+        heading: "In Miami the generator is really about air conditioning and humidity",
+        body: [
+          "A Miami outage after a hurricane is not just an inconvenience. Without air conditioning, indoor temperatures and humidity climb fast, food spoils, and mold can start in walls that took on water. That is why Miami generator conversations begin with the AC system: how many tons, whether there are two systems, and whether a pool pump, electric water heater and range also need to run. A unit that powers lights and outlets but not cooling leaves the main problem unsolved, so insist on a written load calculation before comparing quotes.",
+          "Many Miami homes are concrete block with tile roofs and small side yards, which shapes where a generator can sit. Setbacks from property lines, windows and doors, plus noise rules in some municipalities, can rule out the obvious spot beside the panel. An installer who works in Miami-Dade should raise placement, pad and permitting early, not after the equipment is ordered.",
+        ],
+      },
+      {
+        heading: "Salt air, FPL and hurricane-rated installation",
+        body: [
+          "Coastal air corrodes generator enclosures, fasteners and electrical connections faster than inland air. Aluminum enclosures and regular maintenance matter more in Miami than in most cities, and the transfer switch and conduit fittings should be rated for the environment. Ask what the enclosure is made of and what the maintenance schedule looks like, because a generator that fails to start after two idle hurricane seasons is money wasted.",
+          "Florida Power and Light is the electric utility, and the transfer switch installation is permitted and inspected so the generator cannot energize FPL lines during restoration. If your home has a well pump, septic lift station or medical equipment, say so up front, since those loads change the sizing. Also ask how the system behaves in a short outage versus a multi-day one: automatic start, exercise cycles and fuel supply all matter more when the whole county is dark.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a standby generator run my Miami home's central AC?",
+        a: "Yes, if it is sized for the AC starting and running load along with everything else you want powered. Two-system homes and pool equipment push the size up quickly. Load management can shed nonessential loads so a smaller unit can still carry cooling.",
+      },
+      {
+        q: "Where can a generator go on a small Miami lot?",
+        a: "It needs code clearances from windows, doors and property lines, a level pad, and room for exhaust to disperse safely. On tight lots the best location is often not beside the panel, which affects trenching and wiring cost, so placement should be settled during the estimate.",
+      },
+    ],
+  },
+  "FL/tampa/generator-installation": {
+    sections: [
+      {
+        heading: "Tampa Bay outages come with water as well as wind",
+        body: [
+          "Tampa homeowners think about generators in terms of storm surge, flooding rain and long restoration times after a hurricane crosses the bay. Losing power here means losing air conditioning in extreme humidity, and for homes with sump pumps, well equipment or a pool that overflows, it can also mean water where it should not be. The practical question is which loads keep the house safe and livable for several days: cooling, refrigeration, lights, internet for information, and any medical devices.",
+          "Housing ranges from older bungalows in Seminole Heights and Tampa Heights to newer subdivisions toward Wesley Chapel and Riverview. Older homes may have smaller panels that need work before a transfer switch goes in, while newer two-story homes with two AC systems need either a larger generator or load management that stages the systems instead of starting both at once.",
+        ],
+      },
+      {
+        heading: "TECO service, gas availability and placement above floodwater",
+        body: [
+          "Tampa Electric provides power in Tampa, and permitted transfer equipment keeps your generator from backfeeding its lines. Natural gas is available in many but not all neighborhoods, so some homes run propane with a buried or above-ground tank. If you are on propane, tank capacity is your runtime, and delivery trucks may not reach you immediately after a major storm, so size the tank for days, not hours.",
+          "Pad elevation deserves real attention in low-lying areas near the bay and the Hillsborough River. A generator sitting in standing water is both ruined and dangerous. Ask the installer how high the pad will be, how the enclosure handles salt air, and who handles permits and inspection. Before calling, note your panel size, whether you have gas service, and the exact loads you want backed up.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long can a Tampa standby generator run during a hurricane outage?",
+        a: "On natural gas, as long as gas service continues and the unit is maintained. On propane, runtime depends on tank size and load; air conditioning consumes fuel quickly. Your installer should estimate runtime at your expected load, not at an empty-house load.",
+      },
+      {
+        q: "Do I need a panel upgrade before adding a generator in Tampa?",
+        a: "Not always, but older or full panels sometimes cannot accept a transfer switch or the managed loads. The estimate should include inspecting the panel and meter equipment so surprises surface before installation day.",
+      },
+    ],
+  },
+  "LA/new-orleans/generator-installation": {
+    sections: [
+      {
+        heading: "After Ida, New Orleans treats backup power as a necessity",
+        body: [
+          "Hurricane Ida left much of New Orleans without power for days to weeks in punishing late-summer heat, and that experience reshaped how homeowners here think about generators. The goal is usually to keep at least one air conditioner running, along with refrigeration, lights and phone charging, for as long as restoration takes. That means sizing for cooling first, then deciding what else the budget allows, rather than buying the smallest unit on the shelf.",
+          "The housing stock adds its own wrinkles. Shotgun houses, camelbacks and raised homes in neighborhoods like Bywater, Mid-City and Uptown often have panels and meters in awkward spots, and some older services are undersized for modern loads even before a generator is added. A good estimate looks at the whole service entrance, not just the generator pad.",
+        ],
+      },
+      {
+        heading: "Entergy, gas lines and keeping the unit above water",
+        body: [
+          "Entergy New Orleans is the electric utility, and transfer equipment must be permitted and inspected so a home generator never energizes street lines while crews work. Many New Orleans homes have natural gas, which makes whole-home standby units practical, but the gas line and meter must be checked against the combined load of generator, furnace, water heater and range. Skipping that calculation is how generators end up starved for fuel exactly when the AC kicks on.",
+          "Placement has to respect both carbon monoxide clearances and the city's relationship with water. Pads should sit high enough to stay out of street flooding, with exhaust directed away from windows and neighboring homes on narrow lots. Ask about maintenance plans too: in a city where the generator may sit idle for months and then run for a week, batteries, oil and exercise cycles decide whether it starts when it counts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator do I need to run AC in a New Orleans home?",
+        a: "It depends on the AC tonnage, whether there are one or two systems, and what else runs at the same time. A load calculation based on your equipment gives a defensible size; load management can let a mid-size unit carry cooling by shedding other loads.",
+      },
+      {
+        q: "Can my generator run for a week after a hurricane?",
+        a: "A natural gas standby unit can, provided gas service holds and the generator is maintained, with oil checks during long runs. Propane runtime is limited by tank size. Ask the installer what servicing a multi-day run requires.",
+      },
+    ],
+  },
+  "TX/dallas/generator-installation": {
+    sections: [
+      {
+        heading: "Dallas learned about winter outages the hard way",
+        body: [
+          "The February 2021 freeze changed generator demand across Dallas. Homes that lost power also lost heat, and burst pipes turned a cold week into months of repairs. Since then, Dallas homeowners ask a different question: not just whether the generator runs lights, but whether it can carry a furnace blower or heat pump, keep pipes from freezing, and still handle summer air conditioning when a thunderstorm knocks out power in August. Those are very different loads, and the sizing conversation should cover both seasons.",
+          "Much of Dallas housing is slab-on-grade brick from the postwar decades through newer subdivisions, often with the panel in the garage and the meter on a side wall. That layout usually makes transfer switch installation straightforward, but gas line routing and pad placement near fences and windows still need planning.",
+        ],
+      },
+      {
+        heading: "Oncor territory, gas sizing and transfer switch choices",
+        body: [
+          "Oncor delivers electricity across Dallas, and permitted transfer equipment protects its crews from backfeed. The choice between a whole-home automatic transfer switch, a managed system that sheds loads like the pool pump and second AC, or a manual inlet for a portable generator is really a budget and convenience decision. Whole-home automatic is the set-and-forget option; managed systems cost less; portable inlets are cheapest but require you to be home, haul the unit out and manage fuel in the dark.",
+          "If the generator runs on natural gas, the gas meter and piping must support it alongside the furnace and water heater, which matters most during the exact cold snap you bought it for. Ask whether the quote includes that check. Before calling, list your must-run loads for winter and summer separately, photograph the panel, and note whether you have a pool, well or medical equipment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will a generator keep my Dallas home heated during a winter outage?",
+        a: "If it is sized for the heating load, yes. A gas furnace needs electricity for its blower and controls, which is modest; electric heat strips in a heat pump draw far more. Tell the installer your heating type so the load calculation reflects a January night, not just a summer afternoon.",
+      },
+      {
+        q: "Whole-home or portable generator for a Dallas house?",
+        a: "Whole-home standby starts automatically and can carry AC, but costs the most. A portable with a proper inlet and interlock costs far less and covers essentials, but you must be home to set it up and refuel it. Never run a portable in a garage or backfeed through a dryer outlet.",
+      },
+    ],
+  },
+  "MA/boston/home-rewiring": {
+    sections: [
+      {
+        heading: "Triple-deckers, brownstones and a century of layered wiring",
+        body: [
+          "Boston's housing was wired in layers. Triple-deckers in Dorchester, Jamaica Plain and Roslindale, brownstones in the South End and Back Bay, and Victorians across the city may contain knob-and-tube wiring from the early 1900s, cloth-insulated cable from the middle of the century, and modern additions spliced in during kitchen and bath remodels. Rewiring here is rarely about one bad circuit; it is about removing the oldest, least safe layers while keeping historic plaster, trim and built-ins intact.",
+          "Knob-and-tube deserves special attention because insurers increasingly ask about it during home sales, and covering it with blown-in insulation can create a heat problem the original design never anticipated. A rewire plan should identify where knob-and-tube remains, which circuits are ungrounded, and whether the panel and service can support modern loads like induction ranges, heat pumps and EV charging.",
+        ],
+      },
+      {
+        heading: "Permits, Eversource and living in the house during the work",
+        body: [
+          "Eversource provides electric service in Boston, and rewiring is permitted and inspected, with the scope spelled out so the inspector and the homeowner agree on what was replaced. In multi-unit buildings, coordination matters: common-area circuits, separate meters and who pays for what should be settled before walls open. Ask how the electrician will fish new cable through finished walls with minimal plaster damage, and how patching is handled, because that decision drives much of the final cost.",
+          "Most homeowners stay in the house during a rewire, with power restored to key areas each evening, but a full rewire of an occupied triple-decker still means dust, noise and rooms out of service in rotation. Before calling, gather any home inspection report, note where two-prong outlets remain, and list the additions you want, such as grounded kitchen circuits or a charger, so they can be roughed in while walls are open.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does knob-and-tube wiring have to be removed in a Boston home?",
+        a: "Not always by law, but insurers may require removal or charge more, and it cannot safely be buried in insulation or extended. Many buyers and lenders treat active knob-and-tube as a defect to cure, so removal during a rewire is usually the practical answer.",
+      },
+      {
+        q: "How much plaster damage does a rewire cause?",
+        a: "A careful electrician fishes cable through wall cavities and uses small access holes, especially in historic homes, but some openings are unavoidable around panels, switches and ceilings. Ask upfront how holes are made, who patches them, and whether trim and built-ins are protected.",
+      },
+    ],
+  },
+  "WA/seattle/home-rewiring": {
+    sections: [
+      {
+        heading: "Craftsman bungalows and the knob-and-tube question",
+        body: [
+          "Seattle's Craftsman bungalows in Ballard, Wallingford, Greenwood and West Seattle were built in the 1900s through 1930s, and many still have knob-and-tube wiring in walls and attics, sometimes alongside newer circuits added over the decades. The wiring itself is only part of the issue: it has no ground, its insulation grows brittle with age, and it was never meant to be covered by the attic insulation Seattle homes now have. Rewiring replaces that system with grounded circuits sized for how people actually live, with home offices, heat pumps and induction cooking.",
+          "Mid-century ramblers and split-levels present a different version of the same problem: aluminum branch wiring in some homes of that era, undersized panels, and too few circuits for a modern kitchen. The right scope depends on what is actually in the walls, which is why an in-person assessment beats a phone quote.",
+        ],
+      },
+      {
+        heading: "Seattle City Light, permits and planning around occupancy",
+        body: [
+          "Seattle City Light is the municipal utility, and service or panel work is coordinated with its requirements alongside city permits and inspection. If you are adding a heat pump, EV charger or accessory dwelling unit, the rewire is the moment to size the service for all of it at once, rather than opening walls twice. Ask whether the quote includes grounding and bonding updates, smoke and carbon monoxide alarm circuits where required, and labeling the new panel properly.",
+          "Seattle's tight lots and finished basements can complicate routing, but they also reward planning: basement ceilings, closets and chases become pathways that limit damage to original woodwork and plaster. Before calling, note where two-prong outlets remain, whether breakers trip under normal loads, and any insurer or inspection comments about wiring type. Those details let an electrician scope the job honestly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will my insurer care about knob-and-tube in a Seattle home?",
+        a: "Often, yes. Many insurers ask about knob-and-tube and may limit coverage or require removal, particularly where it is covered by insulation. If you are buying or selling, expect the question and budget accordingly.",
+      },
+      {
+        q: "Can I live in the house during a rewire?",
+        a: "Usually yes. Electricians typically work room by room and restore power to essential areas daily, though kitchens and bathrooms may be out of service in rotation. A full rewire still involves dust and noise, so ask for the sequence before work starts.",
+      },
+    ],
+  },
+  "OR/portland/home-rewiring": {
+    sections: [
+      {
+        heading: "Old Portland houses and wiring that predates the appliances",
+        body: [
+          "Portland's older neighborhoods, Alberta, Irvington, Sellwood, St. Johns and the bungalow streets of the east side, are full of homes built between 1900 and 1940. Many still contain knob-and-tube wiring, fuse panels or early breaker boxes, and ungrounded outlets throughout. The houses are solidly built, which is exactly why owners rewire rather than move: the structure has another century in it, but the electrical system was designed for lights and a radio, not heat pumps, induction ranges and home offices.",
+          "A rewire in these homes is as much carpentry awareness as electrical work. Original fir floors, picture rails and built-in hutches are worth protecting, and a good electrician plans cable routes through basements, attics and closets to keep plaster openings small and patchable.",
+        ],
+      },
+      {
+        heading: "PGE and Pacific Power, permits and future loads",
+        body: [
+          "Depending on the neighborhood, Portland homes are served by Portland General Electric or Pacific Power, and service changes are coordinated with the utility alongside city permits and inspection. Portland homeowners frequently combine a rewire with a panel upgrade, a heat pump conversion or an EV charger, and doing them together avoids paying for the same wall openings and inspections twice. Ask whether the service size being installed accounts for the loads you plan in the next decade, not just today's.",
+          "Before calling, check whether your panel uses fuses or breakers, look for two-prong outlets, and note any rooms where lights dim when appliances start. If a home inspection mentioned knob-and-tube or aluminum wiring, have that report ready. It helps the electrician distinguish a targeted repair from a full rewire, and gives you a scope you can compare across quotes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I know if my Portland home still has knob-and-tube?",
+        a: "Look in the attic or basement for pairs of single wires running through ceramic knobs and tubes, and check for ungrounded two-prong outlets. An electrician can confirm quickly and tell you whether it is active or abandoned.",
+      },
+      {
+        q: "Should I upgrade the panel during a rewire?",
+        a: "If the panel is a fuse box, undersized, or a brand with a poor safety record, yes. Combining panel and rewire work shares permit, inspection and wall-opening costs, and leaves capacity for heat pumps and EV charging later.",
+      },
+    ],
+  },
+  "GA/atlanta/home-rewiring": {
+    sections: [
+      {
+        heading: "From Grant Park Victorians to postwar ranches",
+        body: [
+          "Atlanta rewiring jobs split into two families. In Grant Park, Inman Park, Virginia-Highland and West End, Victorian and Craftsman homes may still carry knob-and-tube or cloth-insulated wiring layered with decades of additions. In the postwar ranches and split-levels of Decatur, East Atlanta and the inner suburbs, the issue is more often aluminum branch wiring from the late 1960s and early 1970s, undersized panels, and kitchens with far too few circuits. Both end at the same place: a system that cannot safely carry modern loads.",
+          "Atlanta summers make the stakes concrete. Air conditioning runs hard for months, and marginal connections heat up under sustained load. Flickering lights when the AC starts, warm outlet covers, or breakers that trip on hot afternoons are symptoms worth taking seriously rather than resetting and forgetting.",
+        ],
+      },
+      {
+        heading: "Georgia Power, permits and combining projects",
+        body: [
+          "Georgia Power provides electric service in Atlanta, and rewiring is permitted and inspected, with utility coordination when the service or meter equipment changes. Many homeowners pair a rewire with a panel upgrade, a dedicated EV charger circuit, or wiring for a finished basement or accessory unit. Planning those together is cheaper than reopening walls, and the load calculation done for the rewire tells you whether the existing service can carry the additions.",
+          "Before calling, note the age of the home, whether outlets are two-prong, and any inspection or insurer comments about wiring type. Photograph the panel label as well. That information separates a full rewire from a partial one, for example replacing only the aluminum branch circuits or only the knob-and-tube sections, which can be the honest scope for some Atlanta homes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is aluminum wiring in an Atlanta ranch house dangerous?",
+        a: "Aluminum branch wiring from that era can loosen at connections and overheat if it was not terminated with rated devices. Options range from approved connector retrofits to full rewiring. An electrician should inspect the actual terminations before recommending.",
+      },
+      {
+        q: "Do I need a full rewire or a partial one?",
+        a: "It depends on what is in the walls. If only some circuits are knob-and-tube or aluminum, a partial rewire may be sufficient and far less disruptive. The assessment should map wiring types room by room so the scope is evidence-based.",
+      },
+    ],
+  },
+  "NY/albany/ev-charger-installation": {
+    sections: [
+      {
+        heading: "Cold winters make home charging matter more in Albany",
+        body: [
+          "Albany winters are hard on electric vehicles: cold batteries accept charge more slowly and range drops, which makes reliable overnight home charging more valuable than public top-ups in a snowy parking lot. A Level 2 charger in the garage means leaving each morning with a full, preconditioned car, warming the cabin while still plugged in instead of spending battery on heat. For commuters driving to state offices, hospitals and campuses around the Capital District, that routine is the main reason to install at home.",
+          "Housing shapes the job. Older homes in Center Square, Pine Hills and the South End may have smaller panels and detached garages, while suburban homes in Colonie, Bethlehem and Guilderland usually have attached garages close to the panel. Distance from panel to parking spot is the single biggest cost driver, so measure it before comparing quotes.",
+        ],
+      },
+      {
+        heading: "National Grid, panel capacity and load management",
+        body: [
+          "National Grid provides electric service in Albany, and charger installation is permitted and inspected. The first question is panel capacity: a 100-amp service in an older home may still support charging with a load-management device that pauses the charger when the house load peaks, avoiding a full service upgrade. Ask the electrician to show the load calculation either way, rather than accepting a blanket yes or no.",
+          "Also ask about current utility and state incentive programs for chargers and panel work, since offerings change and paperwork usually has to start before installation. Before calling, photograph your panel with the door open, note where the car parks, and decide whether one charger now or a second later is the plan, because running conduit sized for two chargers during the first install is far cheaper than redoing it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can my older Albany home support a Level 2 charger?",
+        a: "Often yes, sometimes with load management. A load calculation based on your panel size and existing loads decides whether a standard circuit, a managed charger or a panel upgrade is the right path.",
+      },
+      {
+        q: "Should the charger go inside or outside the garage?",
+        a: "Inside is more convenient in Albany winters and protects the equipment, but a properly rated outdoor installation is fine where the car parks outside. Either way, the circuit needs GFCI protection and a permitted installation.",
+      },
+    ],
+  },
+  "AL/huntsville/ev-charger-installation": {
+    sections: [
+      {
+        heading: "A tech workforce and long suburban drives",
+        body: [
+          "Huntsville's economy runs on engineering, defense and space work around Redstone Arsenal and Cummings Research Park, and EV adoption among that workforce is visibly ahead of much of Alabama. Commutes from Madison, Harvest, Meridianville and Hampton Cove are long enough that home Level 2 charging is the difference between an EV that fits daily life and one that needs constant public charging. Overnight charging also suits the climate: the car preconditions in the garage instead of baking or freezing in a lot.",
+          "Most Huntsville-area homes are newer suburban construction with attached garages, which usually makes installation straightforward. The variables are panel location, often on an exterior wall or in a utility area far from the garage, and whether the panel has spare capacity alongside two air conditioning systems running through a long cooling season.",
+        ],
+      },
+      {
+        heading: "Huntsville Utilities, TVA power and planning for a second EV",
+        body: [
+          "Huntsville Utilities delivers electricity locally, sourced through TVA, and charger circuits are permitted and inspected. Ask about any current utility programs for EV charging or off-peak rates, since charging overnight can cost noticeably less than charging at peak hours, and program rules change. A charger with scheduling built in makes that automatic.",
+          "Before calling, photograph the panel, note the distance to where the car parks, and think about whether a second EV is likely. Running a larger conduit or a subpanel in the garage during the first installation is a modest extra that saves a second project later, especially in three-car garages common in newer subdivisions. Also confirm the charger connector matches your vehicle and whether a hardwired unit or a plug-in outlet suits your plans.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How fast will a Level 2 charger charge my car at home?",
+        a: "Typically enough to refill a day's commuting overnight with room to spare. Exact speed depends on the circuit size and what the vehicle can accept; your electrician can match the circuit to the car rather than oversizing by default.",
+      },
+      {
+        q: "Do I need a panel upgrade for an EV charger in Huntsville?",
+        a: "Not usually in newer homes, but two AC systems plus electric heat can fill a panel's calculated capacity. A load calculation settles it, and load management is an option if capacity is tight.",
+      },
+    ],
+  },
+  "OR/salem/ev-charger-installation": {
+    sections: [
+      {
+        heading: "State workers, commuters and Oregon's EV habits",
+        body: [
+          "Salem sits on the I-5 corridor between Portland and Eugene, with a large state-government workforce and plenty of commuters who drive real miles every day. Oregon has long had above-average EV adoption, and home Level 2 charging is what makes that practical through wet winters: plug in at night, leave with a full battery and a preconditioned cabin, and skip public chargers in the rain. For households driving to Portland or Corvallis regularly, overnight charging is the core of the ownership experience.",
+          "Salem housing ranges from older homes near downtown and South Salem to newer subdivisions in West Salem and Keizer. Older homes may have 100-amp panels and detached garages, while newer ones usually have attached garages and spare capacity. The distance from panel to parking spot and the panel's calculated load decide the scope.",
+        ],
+      },
+      {
+        heading: "PGE service, permits and incentives worth checking",
+        body: [
+          "Portland General Electric serves most of Salem, and charger installation is permitted and inspected. Oregon and utility incentive programs for chargers and panel upgrades have changed over time, so ask the installer what is currently available and whether applications must be filed before work begins. Missing a paperwork deadline is an avoidable way to lose money.",
+          "Before calling, photograph your panel, measure the run to the garage, and decide whether you want a hardwired charger or a receptacle for a plug-in unit. Hardwired is cleaner and suits outdoor or carport parking; a receptacle offers flexibility if you move. If a second EV is plausible, say so, since conduit and capacity planned now are far cheaper than a second installation later.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a 100-amp panel in an older Salem home handle EV charging?",
+        a: "Sometimes, especially with a load-management device that pauses charging when household demand peaks. A load calculation will show whether that works or whether a panel upgrade is the better investment.",
+      },
+      {
+        q: "Are there incentives for home chargers in Salem?",
+        a: "Programs from the state and utilities change periodically and often require pre-approval. Ask your installer to confirm current offerings before signing, and keep the permit and inspection records the programs require.",
       },
     ],
   },
