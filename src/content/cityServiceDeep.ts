@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-7, 2026-12-14 to 2026-12-20).
+ * Deep local content for indexable city x service money pages (batches 3-8, 2026-12-14 to 2026-12-22).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -1690,6 +1690,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "Are there incentives for home chargers in Salem?",
         a: "Programs from the state and utilities change periodically and often require pre-approval. Ask your installer to confirm current offerings before signing, and keep the permit and inspection records the programs require.",
+      },
+    ],
+  },
+  "GA/atlanta/generator-installation": {
+    sections: [
+      {
+        heading: "Ice storms, summer thunderstorms and Atlanta's tree canopy",
+        body: [
+          "Atlanta loses power in two distinct ways. Winter ice storms coat the city's dense tree canopy until limbs come down on lines, and a single street in Buckhead or Decatur can sit dark for days while the next street over never flickers. Summer brings the opposite problem: fast afternoon thunderstorms that drop trees and knock out feeders just when air conditioning is working hardest. In both cases the outage is local and unpredictable, which is exactly the situation a standby generator handles well — it starts on its own whether you are home or not.",
+          "What the generator has to carry differs by season. In January the critical loads are the furnace blower or heat pump, refrigerator and lights; in July it is central air conditioning, which is the single biggest draw in most Atlanta homes. An electrician sizing a system here should ask which season worries you more, because a unit chosen only for winter essentials will disappoint in a humid August outage, while a whole-home unit with load management can run the AC and shed the dryer or oven until utility power returns.",
+        ],
+      },
+      {
+        heading: "Gas service, panel capacity and Georgia Power territory",
+        body: [
+          "Most in-town Atlanta homes have natural gas, and a gas standby generator avoids the refuelling problem during a multi-day ice event. The catch is supply: the existing gas line and meter were sized for a furnace, water heater and range, and adding a generator can exceed that capacity. Ask whether the quote includes a gas load calculation and coordination with the gas utility if a larger meter is needed — discovering the shortfall after installation means a generator that falters exactly when the AC kicks on.",
+          "Georgia Power delivers electricity across most of the metro, and the transfer switch has to be permitted and inspected so your generator can never feed power back into lines crews are repairing. Placement needs clearance from windows and doors for carbon monoxide safety, and on Atlanta's sloped, wooded lots that sometimes means a level pad and a longer trench run than expected. Before calling, photograph your panel and gas meter, note your AC tonnage from the outdoor unit's label, and decide which rooms truly need cooling during an outage.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long can an Atlanta standby generator run during an ice-storm outage?",
+        a: "A natural-gas unit runs as long as gas service continues, which is usually unaffected by ice. Propane units depend on tank size, so runtime planning matters more. Either way, the generator should be exercised regularly and serviced so it starts after months of sitting idle.",
+      },
+      {
+        q: "Will a generator keep my Atlanta home cool in a summer outage?",
+        a: "Only if it is sized for the air conditioner, including its higher starting current. Many homeowners choose load management that runs the AC while temporarily shedding the dryer, oven or pool equipment. A load calculation from your equipment nameplates settles what is realistic.",
+      },
+    ],
+  },
+  "NC/charlotte/generator-installation": {
+    sections: [
+      {
+        heading: "Hurricane remnants and ice: Charlotte's two outage seasons",
+        body: [
+          "Charlotte sits far enough inland that hurricanes arrive weakened, but weakened is not harmless — storms tracking up through the Carolinas have repeatedly left Mecklenburg County neighborhoods without power for days, with saturated soil letting tall pines and oaks topple onto lines. Winter adds ice storms that do the same damage more slowly. For many Charlotte homeowners the trigger to buy a generator is not a single dramatic event but the second or third multi-day outage in a few years, often with a home office, a freezer full of food or a medical device in the house.",
+          "Housing here shapes the electrical work. Much of Charlotte's growth is newer subdivisions in places like Ballantyne, Steele Creek and the northern suburbs, where panels are modern but often already full, while older neighborhoods closer in may have smaller services. A generator project frequently pairs with panel work: making room for the transfer equipment, correcting double-tapped breakers, or upgrading a service that was never sized for today's loads.",
+        ],
+      },
+      {
+        heading: "Duke Energy, natural gas and load management choices",
+        body: [
+          "Duke Energy serves Charlotte, and the interconnection rules are straightforward but not optional: permitted transfer equipment, inspection, and clearances so the generator cannot backfeed the grid. On the fuel side, Piedmont Natural Gas serves much of the area, and the same sizing question applies as anywhere — the gas line must supply the generator on top of the furnace and water heater, or the unit will struggle under load on the coldest night of the year.",
+          "Charlotte's summers are hot and humid, so air conditioning usually tops the must-run list, followed by refrigeration, well pumps in outlying areas, and sump pumps in homes with basements. Load-shedding modules let a mid-size generator carry those priorities while pausing the dryer, oven or second AC system. Before calling, list the loads you refuse to lose, check whether your home has gas service, and photograph the panel — those three things determine most of the quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a whole-home generator worth it in Charlotte, or is an essentials setup enough?",
+        a: "It depends on what an outage costs you. If losing air conditioning in July or heat in January is merely uncomfortable, an essentials setup covering refrigeration, lights and one heating or cooling zone costs less. If someone depends on powered medical equipment or you work from home, whole-home coverage with load management is usually the better fit.",
+      },
+      {
+        q: "Does my Charlotte generator need a permit?",
+        a: "Yes — the electrical work, transfer switch and usually the gas connection are permitted and inspected. That process protects line crews from backfeed and confirms clearances for carbon monoxide safety. A reputable installer handles the paperwork as part of the job.",
+      },
+    ],
+  },
+  "FL/jacksonville/generator-installation": {
+    sections: [
+      {
+        heading: "River city storms: why Jacksonville plans around the St. Johns",
+        body: [
+          "Jacksonville's geography drives its outage risk. The St. Johns River splits the city, miles of waterfront and low-lying neighborhoods sit close to sea level, and tropical systems pushing in from the Atlantic bring flooding rain and wind that drops limbs across Duval County's extensive tree cover. Even storms that make landfall elsewhere in Florida can leave Jacksonville feeders down for days. For homeowners here, a generator is less about comfort and more about keeping a hot, humid house habitable and food safe while repairs crawl through a very large city.",
+          "Air conditioning is non-negotiable in a Jacksonville outage — indoor temperatures climb fast, and humidity follows. That makes the AC the sizing anchor, with refrigeration, lighting and any medical equipment behind it. Homes with pools face an extra decision: the pump is a meaningful load, and most owners either shed it during outages or accept a larger generator. An honest load calculation, done from nameplates rather than square footage, prevents the common disappointment of a generator that runs everything except the one thing you bought it for.",
+        ],
+      },
+      {
+        heading: "JEA territory, gas availability and salt-air placement",
+        body: [
+          "JEA provides electric service in Jacksonville, and its requirements for transfer equipment and inspection exist to keep your generator from energizing lines that crews believe are dead. Fuel choice needs local checking: natural gas is available in many but not all Jacksonville neighborhoods, so some homes use propane with a buried or above-ground tank sized for several days of runtime. If propane is the route, ask how refills are handled when roads are flooded and every customer calls at once.",
+          "Placement deserves thought near the coast and river. The pad should sit above expected standing water, exhaust must clear windows and doors, and enclosures rated for coastal conditions resist the salt air that corrodes ordinary steel. Before calling, confirm whether your street has gas service, photograph your panel and meter, and note the tonnage on your outdoor AC unit — those details decide most of the design.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How big a generator does a Jacksonville home need to run air conditioning?",
+        a: "It depends on the AC tonnage and what else must run at the same time. Starting current for the compressor is the hard part. Many homes use a mid-size unit with load management that pauses the pool pump, dryer or water heater while the AC runs; a load calculation gives the real answer for your house.",
+      },
+      {
+        q: "Natural gas or propane for a Jacksonville standby generator?",
+        a: "Where gas service exists, it removes refuelling worries during a long storm recovery, provided the line and meter can supply the generator plus your other gas appliances. Where it does not, propane works well if the tank is sized for the runtime you want and refill access is planned in advance.",
+      },
+    ],
+  },
+  "FL/orlando/generator-installation": {
+    sections: [
+      {
+        heading: "Inland hurricanes still leave Orlando dark",
+        body: [
+          "Orlando's distance from the coast softens hurricane winds but does not spare the city: storms crossing the peninsula have repeatedly knocked out power across Orange and Seminole counties, and Central Florida's near-daily summer thunderstorms cause shorter outages all season. The pattern homeowners describe is a few long, miserable days after a major storm, then a steady drip of brief interruptions. A standby generator answers both — automatic start for the long event, and no scrambling with extension cords and a portable unit in the rain for the short ones.",
+          "Heat is the real enemy in an Orlando outage. Without air conditioning, indoor temperatures and humidity become a health issue for older residents and small children within hours, which is why most generator conversations here start with the AC. Newer subdivisions around Lake Nona, Horizon West and Winter Garden often have large homes with two AC systems; running both at once demands a substantially bigger generator, so many owners choose to cool one zone and shed the rest.",
+        ],
+      },
+      {
+        heading: "OUC and Duke Energy, HOA rules and placement",
+        body: [
+          "Electric service in Orlando is split mainly between OUC in the city and Duke Energy in surrounding areas, and either way the transfer equipment must be permitted and inspected so the generator can never backfeed the grid. Many Orlando neighborhoods also have HOA rules about generator placement, screening and noise, so check your covenants before choosing a spot — moving a pad after installation is expensive.",
+          "Natural gas availability varies by neighborhood; where it is absent, propane tanks are common and must be sized for multi-day runtime. Placement needs carbon-monoxide clearances from windows and doors, a pad above standing water in a region famous for afternoon downpours, and enough airflow that the unit does not overheat. Before calling, photograph your panel, note how many AC systems you have and their tonnage, and confirm whether your street has gas service.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a generator run both of my Orlando home's air conditioners?",
+        a: "It can, but the generator must be sized for both compressors' starting current plus your other loads, which pushes cost up significantly. Many homeowners run one system — usually the bedrooms — and use load management to pause the second AC, dryer and oven during an outage.",
+      },
+      {
+        q: "Do I need HOA approval for a generator in Orlando?",
+        a: "In many subdivisions, yes, at least for placement and screening. Check your HOA covenants early, alongside the city or county permit, so the pad location satisfies both before concrete is poured.",
+      },
+    ],
+  },
+  "TN/nashville/home-rewiring": {
+    sections: [
+      {
+        heading: "East Nashville cottages, 1960s ranches and what hides in the walls",
+        body: [
+          "Nashville's housing stock spans more than a century, and each era left different wiring behind. The Victorian and early-1900s homes in East Nashville, Germantown and Edgehill may still contain knob-and-tube circuits or early cloth-insulated cable, sometimes spliced into later additions by generations of handymen. The brick ranches built through the 1950s and 60s in Donelson, Madison and Woodbine often have two-prong outlets, undersized panels and aluminum branch wiring in some subdivisions. A rewiring project starts with identifying which of these you actually have, because the scope — and the price — follows from that, not from the square footage alone.",
+          "Warning signs are usually visible before they are dangerous: outlets that will not hold a plug, lights that dim when the microwave runs, breakers that trip on ordinary loads, or a panel with no room for the circuits a modern kitchen needs. Nashville's growth means many of these houses are being renovated for resale or rental, and insurers and buyers' inspectors increasingly flag knob-and-tube and aluminum wiring. Rewiring during a renovation, while walls are already open, is far cheaper than doing it as a standalone project later.",
+        ],
+      },
+      {
+        heading: "NES service, permits and how a rewire is sequenced",
+        body: [
+          "Nashville Electric Service delivers power across Davidson County, and a rewire that includes a panel or service change involves coordinating the meter disconnect and reconnect with NES alongside the Metro permit and inspection. A good contractor sequences this so the house is without power for hours, not days, and tells you in advance which circuits will be down and when.",
+          "Most Nashville rewires are partial rather than total: replace the hazardous or overloaded circuits, add grounded outlets where they matter most — kitchen, bathrooms, laundry, home office — and bring the panel up to modern capacity, leaving sound newer wiring in place. Full rewires make sense when knob-and-tube runs throughout or the house is gutted anyway. Before calling, photograph your panel with the door open, note any two-prong outlets and flickering circuits, and decide which rooms you cannot live without during the work.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Nashville home need a full rewire or just partial work?",
+        a: "It depends on what is in the walls. Knob-and-tube throughout, widespread aluminum branch wiring or a chronically overloaded panel points toward a full rewire. If the problems are concentrated — one wing, the kitchen, a few ungrounded circuits — a partial rewire with a panel upgrade usually solves them for much less.",
+      },
+      {
+        q: "Will rewiring help with insurance or selling my Nashville home?",
+        a: "Often, yes. Many insurers surcharge or refuse homes with active knob-and-tube or certain aluminum wiring, and buyers' inspectors flag both. Documented rewiring with permits removes that obstacle and is a selling point in Nashville's older neighborhoods.",
+      },
+    ],
+  },
+  "VA/richmond/home-rewiring": {
+    sections: [
+      {
+        heading: "Fan District rowhouses and the wiring of three centuries",
+        body: [
+          "Richmond has some of the oldest housing on the East Coast, and its wiring tells the story. Brick rowhouses in the Fan, Church Hill and Jackson Ward may contain knob-and-tube from the first electrification, cloth-insulated cable from mid-century updates, and modern Romex from the last renovation — sometimes all three spliced together in one wall. Postwar subdivisions in Henrico and Chesterfield bring their own era-specific issues: two-prong outlets, 100-amp panels that are now full, and in some 1960s-70s homes, aluminum branch wiring. Identifying what you have is the first step, because each type carries different risks and different remedies.",
+          "Old-house rewiring in Richmond also means working around plaster walls, brick party walls and historic-district rules that limit what can change on the exterior. Experienced electricians fish cable through existing chases and closets to minimize plaster damage, and plan outlet locations that satisfy modern code without butchering original woodwork. If you are renovating a kitchen or bathroom anyway, that is the moment to rewire those circuits — open walls cut the cost dramatically compared with fishing through finished plaster later.",
+        ],
+      },
+      {
+        heading: "Dominion Energy, inspections and planning the work",
+        body: [
+          "Dominion Energy provides electric service in Richmond, and any service or panel change needs coordination for the meter work plus city or county permits and inspections. In the city, older services sometimes enter through arrangements that no longer meet code, so a rewire estimate should state plainly whether the service entrance itself is included or assumed sound.",
+          "Most Richmond projects are targeted: eliminate active knob-and-tube, ground the kitchen and bathroom circuits, replace a fuse box or undersized panel, and add capacity for modern loads like a heat pump, EV charger or home office. Insurers in Virginia increasingly ask about knob-and-tube and aluminum wiring, so documented, permitted work has value beyond safety. Before calling, photograph your panel, note which outlets are two-prong, and list any circuits that trip, flicker or feel warm — that map helps an electrician scope the job honestly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is knob-and-tube wiring in my Richmond home dangerous?",
+        a: "Knob-and-tube itself was well made for its era, but it has no ground, its insulation is now decades old, and it was never designed for modern loads or for being buried under attic insulation. Where it is active and loaded, replacement is the prudent course, and many insurers require it.",
+      },
+      {
+        q: "Can you rewire a Richmond rowhouse without destroying the plaster?",
+        a: "Usually, yes. Electricians fish cable through wall cavities, closets, and existing chases, and use small access holes that patch cleanly. Some openings are unavoidable, but a contractor experienced with old Richmond houses will plan routes to keep damage minimal and tell you where patches will be needed.",
+      },
+    ],
+  },
+  "MO/saint-louis/home-rewiring": {
+    sections: [
+      {
+        heading: "Brick two-flats, bungalows and St. Louis wiring eras",
+        body: [
+          "St. Louis built heavily in brick, and its neighborhoods preserve each wiring era in turn. The two-flats and four-flats of South City, the bungalows of St. Louis Hills and the older homes of Soulard and Benton Park often started with knob-and-tube, gained fuse boxes and cloth-insulated cable mid-century, and picked up partial updates ever since. County subdivisions from the postwar decades add two-prong outlets, 100-amp panels and, in some 1960s and 70s construction, aluminum branch wiring. A rewire estimate that does not start by identifying which of these your house contains is guessing.",
+          "Brick construction changes the work itself. Running new cable in a masonry house means fishing through joist bays, using closets and chases, and occasionally surface raceway where walls cannot be opened — all slower than framing-era drywall work, which is why old St. Louis houses cost more per circuit to rewire. The offsetting advantage: these houses are solid, and a modern electrical system removes the single biggest objection insurers and buyers raise about them.",
+        ],
+      },
+      {
+        heading: "Ameren Missouri, city versus county permits",
+        body: [
+          "Ameren Missouri delivers power across the metro, and panel or service changes require coordinating the meter disconnect with Ameren plus permits and inspection from the City of St. Louis or St. Louis County, depending on the address. The two jurisdictions have their own processes, and a contractor who works both sides of the city-county line will know which applies to your house and how inspections are scheduled.",
+          "Most projects here are phased: replace the panel and the worst circuits first — kitchen, bathrooms, laundry, any active knob-and-tube — then extend grounded outlets room by room as budget allows. Full rewires make sense during gut renovations, which are common in the city's rehab market. Before calling, photograph your panel or fuse box, note two-prong outlets and problem circuits, and think about future loads like central air, a workshop or an EV charger so the new panel is sized for where the house is going.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My St. Louis home still has a fuse box. Does that mean a full rewire?",
+        a: "Not necessarily. A fuse box signals an older system, but the branch wiring may be serviceable in places. Usually the right scope is a modern panel plus replacement of knob-and-tube, ungrounded or overloaded circuits, keeping sound newer wiring. An inspection of the actual wiring decides.",
+      },
+      {
+        q: "How disruptive is rewiring a brick St. Louis home?",
+        a: "Less than most owners fear. Power is typically off for a day during panel work, then restored circuit by circuit. Fishing cable in masonry houses takes longer and may need small access holes, but a planned route through chases and closets keeps patching modest.",
+      },
+    ],
+  },
+  "OH/columbus/home-rewiring": {
+    sections: [
+      {
+        heading: "German Village brick, Clintonville bungalows, postwar suburbs",
+        body: [
+          "Columbus housing runs from the brick cottages of German Village and the early-1900s homes of Clintonville and Victorian Village to the vast postwar subdivisions of the north and west sides. The oldest homes may still run knob-and-tube or cloth-insulated cable behind plaster; the postwar stock more often has two-prong outlets, 100-amp panels with no spare spaces, and in some late-1960s and 1970s subdivisions, aluminum branch wiring. Each era needs a different remedy, which is why a proper rewire quote begins with opening the panel and sampling the wiring, not with a per-square-foot guess.",
+          "Columbus owners usually call for one of three reasons: an insurer flagged the wiring, a renovation exposed something alarming, or modern loads — a home office, a workshop, a heat pump, an EV charger — have outgrown the system. All three are legitimate triggers, and all three are cheaper to address together: if walls are open for a kitchen remodel, that is the moment to replace the circuits behind them rather than fishing cable through finished rooms a year later.",
+        ],
+      },
+      {
+        heading: "AEP Ohio, permits and phasing the project",
+        body: [
+          "AEP Ohio provides electric service in Columbus, and panel or service changes are coordinated with AEP for the meter work, alongside city permits and inspections. Older services in the urban core sometimes need the service entrance itself rebuilt to current code, so estimates should say explicitly whether that is included.",
+          "Most Columbus rewires are partial and phased: new panel, grounded kitchen and bathroom circuits, elimination of active knob-and-tube or aluminum branch circuits, then additional outlets and capacity where daily life needs them. Full rewires suit gut renovations and houses where old wiring runs throughout. Before calling, photograph your panel with the door open, list two-prong outlets and tripping circuits, and note planned additions — the panel should be sized for the house you are building toward, not just the one you have.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I know if my Columbus home has aluminum wiring?",
+        a: "Homes built or rewired roughly between the mid-1960s and mid-1970s are the candidates. An electrician can confirm by inspecting cable markings at the panel and devices. Where aluminum branch wiring exists, the remedies range from approved connectors at every device to full circuit replacement; the right choice depends on condition and extent.",
+      },
+      {
+        q: "Can rewiring be done in phases to spread the cost?",
+        a: "Yes, and it often is. The panel and the highest-risk circuits come first, then remaining rooms in later phases. Each phase should be permitted and inspected, and planning the whole sequence up front avoids paying twice for the same wall openings.",
+      },
+    ],
+  },
+  "LA/baton-rouge/ev-charger-installation": {
+    sections: [
+      {
+        heading: "Charging at home in Baton Rouge heat and humidity",
+        body: [
+          "Home charging is where most Baton Rouge EV owners actually fuel up — overnight, off-peak, without a detour. The local wrinkle is climate: garages here sit hot and humid much of the year, and both the charger and the car manage heat while charging, so a hardwired wall unit rated for the environment, mounted with airflow around it, outperforms a bargain plug-in unit baking on a sun-struck wall. Placement also has to respect how the house actually parks: many Baton Rouge homes have carports or detached garages, which means a longer cable run, sometimes trenched, from the panel to where the car sleeps.",
+          "The electrical question is capacity. A Level 2 charger is one of the largest continuous loads a home can add, and older panels in neighborhoods like Old Goodwood or Broadmoor may have no room — physically or in load calculation — for a 40- or 50-amp circuit. Newer subdivisions toward Prairieville and Zachary usually have modern 200-amp services but full panels. Either way, a load calculation comes first; sometimes load management that pauses charging when the AC and dryer run avoids a service upgrade entirely.",
+        ],
+      },
+      {
+        heading: "Entergy Louisiana, permits and storm-season thinking",
+        body: [
+          "Entergy Louisiana provides electric service in Baton Rouge, and charger installations are permitted and inspected like other major circuits. If a panel or service upgrade is part of the job, coordination with Entergy for meter work adds scheduling steps your electrician should explain up front.",
+          "Storm season deserves a thought: after a hurricane outage, a charged EV is transportation and, for some models, a power source — but only if it was charged before the storm. Owners here often set charging schedules that keep the battery fuller during hurricane season rather than running it low. Before calling, photograph your panel, measure the distance from panel to parking spot, and note whether the run crosses a driveway or slab — those details drive most of the cost difference between quotes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a panel upgrade to charge an EV in Baton Rouge?",
+        a: "Not always. It depends on your service size, panel space and calculated load. Many homes add a charger with load management that slows or pauses charging when other big loads run. A load calculation gives a definite answer instead of a guess.",
+      },
+      {
+        q: "Is a plug-in or hardwired charger better in Louisiana humidity?",
+        a: "Hardwired units are generally preferred outdoors and in carports: one less connection to corrode or loosen, and they can charge at higher amperage. Plug-in units suit indoor garages where flexibility matters. Either way, the circuit needs a dedicated breaker and proper GFCI protection where code requires it.",
+      },
+    ],
+  },
+  "TX/denton/ev-charger-installation": {
+    sections: [
+      {
+        heading: "A university town's mix of older homes and new subdivisions",
+        body: [
+          "Denton's housing splits into two charging scenarios. Around the university and the older neighborhoods near downtown, homes are smaller, panels are older, and parking may be a carport or a detached garage at the back of the lot — all of which complicate a charger install. In the newer subdivisions spreading toward Argyle and along the I-35 corridor, garages are attached and panels are modern, but they are often completely full of breakers. In both cases the work starts the same way: a load calculation and a look at the physical route from panel to parking spot.",
+          "Texas heat matters for equipment choice. A charger mounted on a west-facing garage wall bakes every afternoon, and both charger and vehicle will throttle charging to manage temperature. A shaded or interior mounting location, a unit rated for outdoor heat, and sensible amperage settings keep overnight charging reliable through a Denton August. Most drivers do not need maximum amperage — a moderate circuit that refills the car overnight is easier on the panel and the equipment alike.",
+        ],
+      },
+      {
+        heading: "Denton Municipal Electric and what the install involves",
+        body: [
+          "Denton is unusual in Texas: the city runs its own utility, Denton Municipal Electric, rather than relying on the ERCOT retail market. That means service work and any meter coordination go through the city, and permits and inspections follow city process. An electrician who works in Denton regularly will know the local sequence; one driving in from Dallas may not.",
+          "If the load calculation shows no headroom, options include a panel upgrade, a service upgrade, or load management that pauses charging while the AC, range or dryer run. Before calling, photograph your panel with the door open, note where the car parks relative to the panel, and check whether your vehicle or charger offers scheduled charging — overnight scheduling suits both your bill and the grid on peak summer days.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How fast will a Level 2 charger refill my car in Denton?",
+        a: "A typical 40-amp circuit adds roughly 25 to 35 miles of range per hour, depending on the vehicle — enough to refill most commutes overnight several times over. Higher amperage helps mainly drivers with very long daily distances.",
+      },
+      {
+        q: "My Denton panel is full. Can I still add a charger?",
+        a: "Usually yes. Options include tandem breakers where the panel allows them, a subpanel, load management, or a panel upgrade. The right choice depends on the panel's condition and calculated load, which an electrician can assess in one visit.",
+      },
+    ],
+  },
+  "TX/waco/ev-charger-installation": {
+    sections: [
+      {
+        heading: "Older Waco homes, new growth and the panel question",
+        body: [
+          "Waco's housing stock includes plenty of mid-century homes in neighborhoods like Castle Heights and Dean Highland, where panels may be 100-amp, full, or old enough that adding a large continuous load deserves real scrutiny. Newer growth toward Woodway, Hewitt and China Spring brings modern services but, again, panels crowded with breakers. A Level 2 EV charger is one of the biggest loads a home adds, so the first step is always a load calculation — not a guess based on the main breaker size — to see whether the service can carry charging on top of air conditioning, range and dryer.",
+          "Central Texas heat shapes the rest of the install. Chargers mounted where afternoon sun hits them, or in unventilated garages, will derate in summer, and the car itself manages battery temperature while charging. A shaded mounting spot, equipment rated for the environment, and moderate amperage settings produce boring, reliable overnight charging — which is the point. Most Waco drivers cover modest daily distances, so a mid-size circuit refills the car well before morning.",
+        ],
+      },
+      {
+        heading: "Oncor territory, permits and planning the run",
+        body: [
+          "Oncor delivers electricity in the Waco area, and charger circuits are permitted and inspected; panel or service upgrades add coordination with Oncor for meter work. The physical run matters as much as the electrical math: a charger on the same wall as the panel is a short, inexpensive job, while a detached garage across a driveway means trenching, conduit and more labor. Quotes vary mostly on this distance, so measure it before comparing prices.",
+          "If capacity is tight, load management that pauses charging when other major loads run can avoid a service upgrade, and scheduled overnight charging keeps the car ready without competing with evening AC demand. Before calling, photograph your panel, note the distance and route to the parking spot, and decide where the connector should hang so the cable reaches the charge port without crossing a walkway.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need 200-amp service to charge an EV at my Waco home?",
+        a: "Not necessarily. Many 100-amp homes charge successfully with load management or a moderate-amperage circuit, provided the load calculation supports it. Others genuinely need a panel or service upgrade. The calculation, not the breaker size alone, decides.",
+      },
+      {
+        q: "What drives the cost difference between EV charger quotes in Waco?",
+        a: "Mainly distance from panel to charger, whether trenching or conduit work is needed, and whether panel or service upgrades are included. Two quotes for the same charger can differ widely because the runs differ — ask each electrician to itemize those parts.",
+      },
+    ],
+  },
+  "OH/cincinnati/panel-upgrade": {
+    sections: [
+      {
+        heading: "Federal Pacific, Zinsco and the panels Cincinnati insurers ask about",
+        body: [
+          "Cincinnati's older neighborhoods — Price Hill, Westwood, Northside, Hyde Park's older streets — are full of homes whose panels date from eras when 100 amps was generous. Some still contain Federal Pacific Stab-Lok or Zinsco panels, brands whose breakers have documented failure-to-trip problems and which many insurers now flag or refuse outright. Even without a notorious brand, a panel with no spare spaces, rust at the bottom, warm breakers or a history of nuisance trips is telling you it has reached the end. A panel upgrade replaces that bottleneck with modern capacity and breaker technology, including the AFCI and GFCI protection current code expects.",
+          "Capacity is the other half of the decision. Cincinnati homes are adding heat pumps, EV chargers, home offices and finished basements to services sized for a furnace, a range and lights. A load calculation determines whether a like-for-like panel swap suffices or whether the service itself should grow from 100 to 200 amps — doing the service now, while the meter is already being coordinated, is far cheaper than returning in three years for the EV charger.",
+        ],
+      },
+      {
+        heading: "Duke Energy Ohio, permits and what the day looks like",
+        body: [
+          "Duke Energy provides electric service in Cincinnati, and a panel upgrade involves a permit, inspection, and coordination with Duke for disconnecting and reconnecting the meter — typically a planned outage of several hours, not days. Older service entrances sometimes need rebuilding to current code at the same time: mast, meter base and grounding brought up to standard. A complete quote states whether those items are included or assumed, because that assumption is where surprise costs hide.",
+          "Grounding deserves explicit attention in older Cincinnati homes, where water-service grounds may have been compromised by plumbing repairs or plastic pipe. Modern panels need proper grounding electrodes, and verifying them is part of a competent upgrade. Before calling, photograph your panel with the door open and the meter outside, note any insurer letters about the panel brand, and list the loads you plan to add — that list sizes the new panel correctly the first time.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My Cincinnati insurer flagged my Federal Pacific panel. How urgent is replacement?",
+        a: "Treat it as a priority. The concern is breakers that may not trip on overload, which is a fire risk, and insurers increasingly surcharge or decline these panels. Replacement also restores your ability to add circuits, so it solves capacity and insurability together.",
+      },
+      {
+        q: "Should I upgrade to 200 amps or just replace the panel?",
+        a: "If your load calculation shows headroom and no major additions are planned, a modern panel at the same service size may suffice. If an EV charger, heat pump or addition is coming, upgrading the service during the same project avoids paying for meter coordination and permits twice.",
       },
     ],
   },
