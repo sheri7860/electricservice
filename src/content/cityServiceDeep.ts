@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-9, 2026-12-14 to 2026-12-23).
+ * Deep local content for indexable city x service money pages (batches 3-10, 2026-12-14 to 2026-12-25).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -2362,6 +2362,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "Can an inspection help with an insurer's panel question?",
         a: "Yes. Insurers typically want documentation of the panel's brand, condition and capacity, and evidence that obsolete or damaged equipment was replaced. A photographed inspection report, plus photos after any corrective work, is usually what satisfies that request.",
+      },
+    ],
+  },
+  "TX/fort-worth/surge-protection": {
+    sections: [
+      {
+        heading: "Spring hail, severe storms and Oncor restoration swings",
+        body: [
+          "Fort Worth homeowners usually start searching for whole-home surge protection the week after a spring storm, not before one. North Texas severe weather — hail, high wind and frequent lightning from roughly March into June — knocks limbs onto lines and trips feeders across neighborhoods from Arlington Heights to Alliance. When Oncor crews re-energize sections after storm damage, voltage can swing as thousands of air conditioners and motors reconnect at once, and those restoration transients are a common way control boards die in houses the storm never touched.",
+          "What is at risk in a Fort Worth home has quietly changed. Variable-speed AC systems, tankless water heaters, pool automation, sprinkler controllers and EV chargers all run on circuit boards far more delicate than the equipment they replaced. In the newer subdivisions west and north of the city, long underground service runs and outdoor pool circuits give surges extra paths into the panel. A plug-in strip guards one outlet; it does nothing for the hardwired equipment that costs the most to replace.",
+        ],
+      },
+      {
+        heading: "Panel protection, grounding in clay soil, and status lights",
+        body: [
+          "A panel-mounted surge protective device clamps excess voltage at the main panel before it spreads through branch circuits. In Fort Worth's expansive clay soils, the grounding electrode system deserves an actual look rather than an assumption — connections loosen as soil shrinks and swells with the seasons, and a weak ground undermines the device protecting everything else. Short, straight leads between device and panel matter for the same reason: every extra foot of wire lets more of a fast-rising surge through.",
+          "Ask for a device with visible status indicators, because surge protection is partly sacrificial and degrades as it absorbs events over the years; you want to know when it has done its job. Homes with a standby generator, solar inverter or pool equipment should say so up front, since placement relative to transfer equipment decides what stays protected during an outage. Before calling, photograph the panel with the door open and list anything you have already lost to a storm — that history helps an electrician size the protection honestly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is whole-home surge protection worth it in Fort Worth?",
+        a: "For most homes with modern HVAC electronics, pool equipment or a home office, yes — one panel device covers every circuit, including hardwired equipment no strip can reach. It reduces risk rather than eliminating it, and it works best layered with point-of-use protection for sensitive electronics.",
+      },
+      {
+        q: "Can a surge protector stop lightning damage completely?",
+        a: "No device can promise that. Panel protection handles the far more common indirect surges from nearby strikes, line switching and restoration. A direct strike on the service can overwhelm residential equipment, which is why unplugging sensitive electronics during a severe storm remains sensible.",
+      },
+    ],
+  },
+  "FL/jacksonville/surge-protection": {
+    sections: [
+      {
+        heading: "Afternoon storms, hurricane season and JEA feeders",
+        body: [
+          "Jacksonville gets both kinds of Florida surge weather: near-daily summer afternoon thunderstorms that pop up over the St. Johns River, and hurricane season from June through November, when tropical systems push wind and water across Duval County. Homeowners here typically search for surge protection after losing a refrigerator board, an AC control or a garage-door opener to one of those patterns — or after JEA restores power section by section following storm damage and the reconnection swings take out equipment in homes that rode out the storm fine.",
+          "Older neighborhoods like Riverside, Avondale and Springfield add their own exposure: mature tree canopy over overhead lines, and panels and grounding that may date back decades. Newer growth areas toward the Beaches and Nocatee have the opposite profile — plenty of electronics, pool automation and irrigation controllers, all board-driven. Either way, the expensive failures are rarely the television; they are the hardwired systems no plug-in strip can reach.",
+        ],
+      },
+      {
+        heading: "What to check before adding panel-level protection",
+        body: [
+          "A whole-home device mounts at the main panel and clamps surges before they spread through the house. In Jacksonville's sandy, often wet soil, grounding connections corrode and loosen over time, so an electrician should inspect the ground rod clamp and bonding rather than assume a decades-old connection still works. Homes on well water should mention the well pump and its control box — long wire runs to a pump are a classic surge entry path, and the pump circuit may deserve its own protection.",
+          "Layered protection is the honest setup: panel device for large incoming surges, quality point-of-use protection for computers and entertainment gear, and attention to cable and antenna lines, which carry surges in through a side door. Ask whether the device shows status lights so you know when protection has been used up. Before calling, photograph your panel and note past storm losses; if your home took water in a past flood event, say that too, because panel condition changes the conversation.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does surge protection help during a Jacksonville hurricane?",
+        a: "It guards against voltage surges, including the swings that occur when power is restored after an outage — a frequent cause of board failures. It cannot protect against flooding or physical damage. Switching off the AC disconnect during restoration and back on once power is stable adds a simple extra layer.",
+      },
+      {
+        q: "My home has a well pump. Does that change anything?",
+        a: "Yes. The long run of wire to a well pump and pressure switch can carry surges into the panel, and pump controls are themselves surge-sensitive. Tell the electrician so protection can cover that circuit properly rather than only the house loads.",
+      },
+    ],
+  },
+  "FL/fort-lauderdale/surge-protection": {
+    sections: [
+      {
+        heading: "Salt air, FPL restoration and canal-side exposure",
+        body: [
+          "Fort Lauderdale combines Florida's lightning with a coastal complication: salt air. Corrosion attacks outdoor electrical connections year-round in Broward County, and a corroded ground clamp or loose neutral quietly raises the damage a surge can do when a summer storm or a hurricane-season outage hits. Homeowners here often search for surge protection after a tropical system, when Florida Power & Light restores feeders in stages and reconnection voltage swings damage AC boards, pool automation and refrigerator controls in homes that never lost a shingle.",
+          "Waterfront and canal homes carry extra entry paths. Dock lighting, boat lifts, pool equipment and irrigation controllers sit at the end of long outdoor wire runs, and a surge arriving through any of them can travel back to the panel and out through the rest of the house. Inside, the modern load is electronic: variable-speed AC, tankless heaters, smart panels and EV chargers, none of which tolerate voltage abuse the way older motors did.",
+        ],
+      },
+      {
+        heading: "Installing protection that survives the coast",
+        body: [
+          "A panel-mounted device is the first layer, but on the coast the installation details decide whether it works in five years. Connections should be inspected for corrosion, grounding verified rather than assumed, and outdoor equipment circuits considered for their own protection. Lead length between the device and the panel should be as short and straight as the panel allows — long, coiled leads blunt how well any device clamps a fast surge.",
+          "Choose a device with status indicators, because protection degrades as it absorbs events and Broward County gives it plenty of work. Pair the panel device with point-of-use protection for sensitive electronics, and do not forget cable and network lines entering the house. Before calling, photograph the panel, note any equipment lost in past storms, and mention dock, pool or generator equipment so the electrician can plan placement around transfer switches and outdoor circuits.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why did my electronics fail after power came back, not during the storm?",
+        a: "Restoration is a surge event of its own. As feeders are re-energized and large loads reconnect, voltage can overshoot briefly, and delicate control boards are often the casualties. Panel-level protection is designed to clamp exactly those transients.",
+      },
+      {
+        q: "Does salt-air corrosion really affect surge protection?",
+        a: "Yes. Surge devices divert excess energy to ground; if the grounding connection is corroded or loose, that path is compromised and protection drops. A coastal installation should include inspecting and, where needed, renewing the grounding connections.",
+      },
+    ],
+  },
+  "FL/saint-petersburg/surge-protection": {
+    sections: [
+      {
+        heading: "A peninsula between the bay and the Gulf",
+        body: [
+          "Saint Petersburg sits on a peninsula with Tampa Bay on one side and the Gulf on the other, and summer storms build over both bodies of water before drifting across neighborhoods from Shore Acres to Jungle Terrace. The result is a long lightning season and a familiar local story: a strike two streets away, a flicker, and an air-conditioner board or refrigerator control that never recovers. Duke Energy Florida restores storm-damaged feeders in sections, and those reconnection swings add a second, quieter surge pattern after every major outage.",
+          "Much of Saint Petersburg's housing stock is older — postwar bungalows and ranch homes, many with panels and grounding that have been patched rather than renewed. Older wiring does not make surges more likely, but weak grounding and loose connections make their consequences worse. At the same time, renovated homes now carry the full modern load of electronics, pool equipment and EV charging, so the value at risk behind an aging panel keeps rising.",
+        ],
+      },
+      {
+        heading: "Layered protection for older St. Pete homes",
+        body: [
+          "Panel-level surge protection is the right first layer, provided the panel itself is sound. An electrician should check the panel's condition, the grounding electrode connection — sandy soil and decades of moisture corrode clamps — and whether there is space or a mounting arrangement for the device with short leads. If the panel is at end of life, combining a panel upgrade with surge protection in one visit is usually the sensible sequence rather than protecting a panel you are about to replace.",
+          "Add point-of-use protection for computers and entertainment equipment, and protect cable and antenna entries, which bypass the panel entirely. Ask for status indicators so you can see when the device has absorbed enough events to need replacement. Before calling, photograph the panel with the door open, note the age of the home and any past storm losses, and mention pool or dock equipment if you have it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My St. Petersburg home is older. Should I upgrade the panel first?",
+        a: "If the panel is deteriorated, overcrowded or a brand insurers dislike, combining the upgrade with surge protection in one project makes sense. If the panel is sound, a surge device can be added on its own. An inspection of the panel's actual condition decides.",
+      },
+      {
+        q: "Do plug-in strips still matter with whole-home protection?",
+        a: "Yes, for sensitive electronics. The panel device handles large surges entering the home; point-of-use protection guards against smaller spikes, including those generated inside the house by motors cycling. The layers complement each other.",
+      },
+    ],
+  },
+  "AZ/tucson/surge-protection": {
+    sections: [
+      {
+        heading: "Monsoon lightning over the Sonoran Desert",
+        body: [
+          "Tucson's surge season arrives with the monsoon. From roughly July into September, afternoon storms build over the Catalinas and Rincons and drop intense lightning across the valley, often with little rain reaching the ground. Homeowners here search for surge protection after a monsoon strike takes out an AC control board, a garage-door opener or the electronics in a rooftop package unit. Tucson Electric Power feeders switching during those storms add smaller transients that accumulate damage quietly over a season.",
+          "Desert homes concentrate risk in cooling equipment. Air conditioners and heat pumps run long hours, many homes have rooftop solar with an inverter, and evaporative coolers, pool pumps and irrigation controllers add outdoor circuits at the end of long wire runs. When the one system that keeps a Tucson house livable in August is board-controlled, a single surge becomes an emergency rather than an inconvenience.",
+        ],
+      },
+      {
+        heading: "Dry soil, grounding and solar-aware placement",
+        body: [
+          "Panel-mounted protection clamps surges at the service, but Tucson's dry, rocky soil makes the grounding system the weak link more often than in wetter climates. Ground rods in arid soil can have high resistance, and connections loosen as soil shifts; an electrician should verify the grounding electrode system rather than assume a rod driven decades ago still performs. Short leads between device and panel matter everywhere, and doubly so when the ground path is already working hard.",
+          "Homes with rooftop solar should say so before the visit: protection placement relative to the inverter and any transfer equipment affects what is covered, and the solar equipment itself is surge-sensitive. Choose a device with status lights, since monsoon season gives it regular work and protection degrades with each event absorbed. Before calling, photograph the panel, note past monsoon losses, and mention solar, pool or well equipment so placement can be planned properly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is surge protection worth it in Tucson if storms are seasonal?",
+        a: "The monsoon concentrates a year's worth of lightning into a few weeks, and cooling equipment here is both electronic and essential. One panel device protecting the AC, solar inverter and household electronics is inexpensive insurance compared with a single board replacement in August.",
+      },
+      {
+        q: "Does my rooftop solar need surge protection too?",
+        a: "Yes. Inverters and monitoring equipment contain sensitive electronics, and the array's long wiring can carry induced surges toward the house. Tell the electrician about the solar system so protection covers both directions of travel.",
+      },
+    ],
+  },
+  "VA/virginia-beach/surge-protection": {
+    sections: [
+      {
+        heading: "Nor'easters, hurricanes and Dominion restoration",
+        body: [
+          "Virginia Beach takes surge weather from two directions: summer thunderstorms rolling off the Chesapeake Bay, and coastal storms — hurricanes in late summer and fall, nor'easters in winter — that bring wind damage and long outages. The calls tend to come after restoration rather than during the storm: Dominion Energy brings feeders back in sections, the returning voltage overshoots briefly, and air-conditioner boards, fridge controls and opener logic boards fail in houses that never lost a shingle.",
+          "The city's housing mix shapes the risk. Older neighborhoods near the Oceanfront and along Shore Drive have mature trees over overhead lines and panels of varying vintage. Inland and toward Pungo, larger lots mean well pumps, septic pumps and outbuildings at the end of long wire runs — classic surge entry paths. Military families rotating through the area also inherit homes whose electrical history they do not know, which makes a known layer of protection more valuable, not less.",
+        ],
+      },
+      {
+        heading: "What a proper installation checks",
+        body: [
+          "Protection starts at the main panel, yet the device is only as good as the ground path behind it. Coastal moisture corrodes ground clamps, and older connections loosen; an electrician should inspect bonding and grounding rather than bolt on a device and leave. Leads between the device and panel should be short and straight, the breaker sized to the device specification, and outdoor circuits — pool, dock, well or septic pumps — may each warrant a dedicated device where the cable run is lengthy.",
+          "Choose a unit with a visible health light: the protective elements wear down as they absorb events, and a Tidewater storm season gives them steady work. Layer point-of-use protection over computers and entertainment gear, and protect cable entries that bypass the panel. A photo of the open panel, a short list of anything past storms have killed, and a note of generator, well or septic gear will let the electrician plan transfer-switch placement in a single trip.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do electronics fail when power is restored after a coastal storm?",
+        a: "Re-energizing feeders and reconnecting large loads produces brief voltage overshoots. Delicate control boards often fail at that moment rather than during the outage. Panel-level protection clamps those restoration transients.",
+      },
+      {
+        q: "We just moved to Virginia Beach and don't know the home's history. Where do we start?",
+        a: "Start with the panel: photograph it, check for a surge device and its status lights, and have grounding and connections inspected. Adding panel protection is a reasonable first upgrade in a coastal home whose past storm losses you cannot know.",
+      },
+    ],
+  },
+  "TX/houston/electrical-inspection": {
+    sections: [
+      {
+        heading: "Flood history, insurance questions and aging panels",
+        body: [
+          "Houston homeowners search for an electrical inspection at three predictable moments: buying or selling a home, answering an insurer's questions about an older panel, and after water has been in the house. The last one matters here more than in most cities. Neighborhoods along the bayous have flooded repeatedly, and a panel or device that took water can corrode internally long after it dries out and appears to work. An inspection that asks about flood history — and looks for waterlines, rust and silt inside enclosures — is worth more than one that only tests outlets.",
+          "The housing stock adds its own patterns. Homes built in the late 1960s and 1970s in subdivisions across Harris County may have aluminum branch wiring, which needs proper terminations and devices rated for it. Panels of that era, and some brands insurers now flag on sight, come up constantly in transactions. CenterPoint Energy's service equipment ends at the meter; everything behind it is the homeowner's, which is exactly what an inspection documents.",
+        ],
+      },
+      {
+        heading: "What a useful Houston inspection report covers",
+        body: [
+          "A thorough inspection examines the main panel for overheating, corrosion, double-tapped breakers and improper breaker brands, checks grounding and bonding, tests GFCI protection where water and electricity meet — kitchens, baths, garages, pool equipment — and samples outlets and switches for reversed polarity, open grounds and heat damage. In Houston it should also address the attic: rodent-chewed cable, buried junction boxes and insulation over recessed lights are common findings in homes of every age.",
+          "The deliverable is a written, ranked report: immediate hazards first, then code and insurance items, then optional improvements. That ranking is what lets a buyer negotiate, a seller price repairs, or an owner plan work without being sold a full rewire on the spot. Before booking, gather any past flood or insurance correspondence, photograph the panel label, and be ready to say what decision the inspection needs to support.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Our Houston home flooded years ago but everything works. Do we still need an inspection?",
+        a: "Yes. Floodwater leaves corrosion inside panels, breakers and devices that can cause overheating or failure later, sometimes years later. An inspection can identify which components were submerged and which need replacement even if they currently function.",
+      },
+      {
+        q: "Will an inspection tell me if my panel will pass insurance?",
+        a: "It will identify the panel brand, age and condition that insurers ask about, and document hazards that affect insurability. Underwriting rules vary by carrier, but a written report with photos is what an agent needs to give you a straight answer.",
+      },
+    ],
+  },
+  "DC/washington/electrical-inspection": {
+    sections: [
+      {
+        heading: "Row houses, knob-and-tube and layered renovations",
+        body: [
+          "Washington's electrical inspection requests come from its housing: century-old row houses in Capitol Hill, Columbia Heights and Petworth, many renovated in layers over decades, plus condo conversions carved out of former single-family homes. A house may show a modern panel in the basement while original knob-and-tube wiring still feeds ceiling lights two floors up, spliced into newer cable in ways no permit ever recorded. Homeowners search for an inspection when buying, when an insurer asks about wiring type, or when a renovation opens walls and reveals wiring nobody expected.",
+          "Pepco delivers power to the meter, but inside these houses the questions are about age and alteration: ungrounded outlets dressed up with three-prong receptacles, fuse-era subpanels still in service, shared neutrals, and junction boxes buried behind drywall during flips. In condo conversions, the panel serving your unit may sit in a common area, and what you are responsible for versus the association is worth establishing before work is needed, not during an emergency.",
+        ],
+      },
+      {
+        heading: "What an inspection should document in the District",
+        body: [
+          "A useful inspection identifies wiring types room by room where accessible, examines the panel for overheating and improper breakers, verifies grounding and bonding, tests GFCI and AFCI protection, and checks for the classic row-house findings: knob-and-tube still energized, open splices in attics and crawlspaces, and outlets with no ground despite three-prong faces. Where a home has a rental or basement unit, the inspection should note how that space is fed and metered.",
+          "The report should rank findings — immediate hazards, insurer and code items, and planned improvements — with photos, so a buyer can negotiate and an owner can sequence work across budget years. Older DC homes rarely need everything at once, but they do need an honest map of what is actually in the walls. Before booking, gather any renovation permits or seller disclosures, photograph the panel, and note which rooms have ungrounded outlets or flickering lights.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does knob-and-tube wiring have to be removed in a DC row house?",
+        a: "Not automatically, but insurers increasingly refuse or surcharge homes where it remains active, and it cannot be safely buried in insulation or extended. An inspection establishes how much is still energized so you can price phased replacement rather than guess.",
+      },
+      {
+        q: "I'm buying a condo conversion. What should an inspection check?",
+        a: "Which panel serves your unit, where it is located, whether the wiring in your walls matches the renovation permits, and what the association owns versus you. Conversions sometimes hide older wiring behind new finishes, which an inspection can sample through outlets and fixtures.",
+      },
+    ],
+  },
+  "MO/kansas-city/electrical-inspection": {
+    sections: [
+      {
+        heading: "Century homes, fuse boxes and detached garages",
+        body: [
+          "Kansas City's inspection demand follows its housing age. Neighborhoods like Hyde Park, Brookside and the older parts of the Northland hold large numbers of homes built between 1900 and 1950, and a steady share still run on fuse panels, knob-and-tube remnants or early breaker panels that have been overloaded by decades of added circuits. Buyers search for an electrical inspection when the home inspection flags the panel, insurers ask about fuses, and owners call after a garage or basement renovation reveals wiring that predates everyone involved.",
+          "Detached garages are a Kansas City signature finding: a feeder buried or strung overhead years ago, often undersized for the workshop, freezer or EV charging now expected of it. Evergy's responsibility ends at the meter; the run to the garage, the panel inside the house and everything downstream belong to the homeowner. Winter adds urgency — space heaters on old circuits are how marginal wiring announces itself, usually at the coldest moment of the year.",
+        ],
+      },
+      {
+        heading: "What the report should rank for you",
+        body: [
+          "A thorough inspection examines the panel for overheating, double taps and improper breakers, identifies wiring types including any active knob-and-tube or aluminum branch circuits, verifies grounding and bonding, and tests GFCI protection in kitchens, baths, basements and garages. It should sample outlets for open grounds and reversed polarity — common where two-prong receptacles were swapped for three-prong without adding a ground — and look in the attic for open splices and chewed cable.",
+          "The written report should separate immediate hazards from insurance items and from improvements you can schedule, with photos for each finding. In an older Kansas City home that ranking is the difference between a planned panel upgrade and an emergency call in January. Before booking, photograph the panel and any fuse box, note rooms with ungrounded outlets, and mention garage or basement plans so the inspector can judge whether existing feeders can support them.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I still get insurance with a fuse box in Kansas City?",
+        a: "Many carriers now decline or surcharge fuse panels, and some require replacement within a set period after purchase. An inspection documenting the panel type and condition lets your agent quote accurately instead of surprising you after closing.",
+      },
+      {
+        q: "Is knob-and-tube wiring dangerous if it has worked for a century?",
+        a: "Age alone is not the issue; condition and alteration are. Knob-and-tube that has been spliced into, buried in insulation or overloaded is a genuine hazard, and insurers treat active knob-and-tube harshly regardless. An inspection shows how much remains and what replacement would involve.",
+      },
+    ],
+  },
+  "FL/tampa/electrical-inspection": {
+    sections: [
+      {
+        heading: "Four-point inspections and Florida insurance reality",
+        body: [
+          "In Tampa, an electrical inspection is often really an insurance inspection. Florida carriers commonly require a four-point inspection on older homes — roof, plumbing, HVAC and electrical — before binding or renewing a policy, and the electrical section is where transactions stall. Homeowners search for an inspector after a carrier asks about panel brand and age, or when a buyer's insurer flags a panel the seller never thought about. Tampa Electric delivers power to the meter; the panel behind it, its brand and its condition, is the homeowner's file to document.",
+          "Certain panel brands from earlier decades draw automatic scrutiny from Florida insurers, and panels showing rust, overheating or improper breakers compound the problem. Tampa's humidity and storm history matter too: panels in garages and exterior walls corrode, and homes that took wind-driven rain or flooding in past hurricanes can hide corrosion inside enclosures that look fine from outside. An inspection that photographs the panel interior and labels answers the carrier's questions the first time.",
+        ],
+      },
+      {
+        heading: "Beyond insurance: what else the inspection should catch",
+        body: [
+          "A good electrical inspection goes past the four-point form. It checks grounding and bonding, GFCI protection in kitchens, baths, garages and pool areas, aluminum branch wiring in homes of the right era, and the attic for open splices and damaged cable. In Tampa it should also look at pool and lanai circuits, where corrosion and improper bonding are common, and at any generator interlock or transfer equipment added after past storms — hurricane-season improvisations have a long half-life here.",
+          "The deliverable is a written report with photos, ranked from immediate hazards to insurance items to optional improvements, so you can hand the carrier exactly what it asked for and still know what your home actually needs. Before booking, have the carrier's letter or the buyer's request in hand, photograph the panel label, and note any past flooding or storm damage so the inspector can look where water has been.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a four-point inspection, and is the electrical part separate?",
+        a: "A four-point inspection covers roof, plumbing, HVAC and electrical systems for insurance on older Florida homes. The electrical portion documents panel brand, age and condition plus visible hazards. A standalone electrical inspection goes deeper than the four-point form when you need more than the carrier's minimum.",
+      },
+      {
+        q: "My panel brand is flagged by insurers. Must it be replaced before I can sell?",
+        a: "Not always before listing, but buyers' carriers may require replacement before closing or shortly after, which affects negotiations. An inspection report with photos lets you price the replacement into the deal instead of discovering it mid-transaction.",
+      },
+    ],
+  },
+  "TN/nashville/electrical-inspection": {
+    sections: [
+      {
+        heading: "Fast growth, flipped homes and older neighborhoods",
+        body: [
+          "Nashville's inspection requests split between two housing stories. In East Nashville, Germantown and other older neighborhoods, century-old homes have been renovated — sometimes carefully, sometimes cosmetically — and buyers want to know whether the wiring behind new finishes matches the permit history. Across the newer growth areas, the questions are different: builder-grade panels at capacity, added EV chargers and hot tubs, and whether the service can support what the household has become. Nashville Electric Service ends at the meter; everything inside is the owner's to verify.",
+          "Flips deserve special attention here. Fresh paint and fixtures can hide ungrounded outlets fitted with three-prong faces, junction boxes buried in walls, and circuits extended without regard to load. Aluminum branch wiring appears in homes from the late 1960s and 1970s in established subdivisions, and it needs correct devices and terminations. An inspection that samples outlets, opens the panel and checks the attic tells a buyer what the listing photos cannot.",
+        ],
+      },
+      {
+        heading: "What a Nashville inspection report should give you",
+        body: [
+          "Expect the panel opened and checked for heat damage, doubled-up breaker wires and mismatched breaker brands; wiring types identified, with any live knob-and-tube or aluminum branch circuits called out; grounding and bonding confirmed; and GFCI/AFCI protection tested where the code expects it. It should note capacity honestly — whether the panel and service can support planned additions like an EV charger, workshop or in-law suite — because that answer shapes renovation budgets across fast-growing Davidson County.",
+          "Findings should arrive ranked in writing with photos: hazards now, insurer and code items next, improvements when convenient. That ranking lets a buyer negotiate from evidence and an owner sequence work instead of approving everything under pressure. Before booking, gather seller disclosures and any renovation permits, photograph the panel, and list the rooms with flickering lights, warm outlets or ungrounded receptacles so the inspector can target the sampling.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How can an inspection tell if a Nashville flip was done properly?",
+        a: "By sampling what cosmetics hide: outlet grounding and polarity, panel condition and breaker types, attic splices, and whether added circuits were run with permits and proper protection. Mismatches between new finishes and old wiring show up quickly under that kind of check.",
+      },
+      {
+        q: "Will an inspection tell me if my panel can handle an EV charger?",
+        a: "Yes. A load assessment of the service and panel, documented in the report, shows whether a charger fits as-is, needs load management, or points toward a panel or service upgrade — before you buy the car or the charger.",
+      },
+    ],
+  },
+  "MN/saint-paul/electrical-inspection": {
+    sections: [
+      {
+        heading: "Summit Avenue age, winter loads and heat cables",
+        body: [
+          "Saint Paul holds some of the oldest housing in the Twin Cities — Victorian and early-1900s homes along Summit Avenue, in Highland Park and across the West Side — and electrical inspection requests follow that age. Buyers and insurers ask about knob-and-tube wiring, fuse panels and ungrounded outlets, while owners call after a winter of space heaters, heat cables and a furnace blower all leaning on circuits installed when a house had a dozen lights and no appliances. Xcel Energy's responsibility ends at the meter; the century of wiring behind it is the homeowner's.",
+          "Winter is Saint Paul's stress test. Ice-dam heat cables plugged into exterior outlets, engine block heaters, space heaters in cold bedrooms and holiday loads all land on the oldest circuits at the same time. Marginal connections that behave in July overheat in January. An inspection done before heating season, or after a winter of tripped breakers and warm outlet covers, documents which circuits are genuinely overloaded and which are simply old.",
+        ],
+      },
+      {
+        heading: "What the inspection should document",
+        body: [
+          "The work itself: wiring types identified, including any knob-and-tube still carrying current; the panel opened and scanned for heat and wrong-brand breakers; grounding and bonding confirmed; GFCI protection tested in kitchens, baths, basements and garages. In Saint Paul it should pay attention to attic wiring buried in added insulation — knob-and-tube under insulation is a specific hazard — and to exterior outlets and heat-cable circuits that work hardest in winter.",
+          "The report should rank findings in writing with photos: immediate hazards, insurer items such as fuse panels or active knob-and-tube, and planned improvements like phased rewiring that can be sequenced over budget years. Older Saint Paul homes rarely need everything at once, but they benefit from an honest map before the next renovation or the next January. Before booking, photograph the panel, note rooms with ungrounded outlets or flicker, and mention any heat cables or space-heater circuits you rely on.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does active knob-and-tube wiring block insurance in Saint Paul?",
+        a: "Many carriers decline or surcharge homes with active knob-and-tube, especially where it is buried in insulation. An inspection establishes how much remains energized so replacement can be priced and phased rather than guessed at during a transaction.",
+      },
+      {
+        q: "Our breakers trip every winter. Will an inspection find why?",
+        a: "Usually, yes. Winter trips typically trace to overloaded circuits, failing breakers or deteriorated connections, and an inspection with load review can separate those causes and rank the fixes — which may be targeted circuit work rather than a full rewire.",
       },
     ],
   },
