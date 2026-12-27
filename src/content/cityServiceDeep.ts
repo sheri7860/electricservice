@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for indexable city x service money pages (batches 3-10, 2026-12-14 to 2026-12-25).
+ * Deep local content for indexable city x service money pages (batches 3-11, 2026-12-14 to 2026-12-27).
  * Keyed "ST/city/service-slug". Rendered by CityServiceView when present: extra
  * sections after "What's different", plus FAQs appended to the page FAQ list.
  * Real local material only — housing era, utility, permit jurisdiction and the
@@ -2698,6 +2698,342 @@ export const cityServiceDeep: Record<string, CityServiceDeep> = {
       {
         q: "Our breakers trip every winter. Will an inspection find why?",
         a: "Usually, yes. Winter trips typically trace to overloaded circuits, failing breakers or deteriorated connections, and an inspection with load review can separate those causes and rank the fixes — which may be targeted circuit work rather than a full rewire.",
+      },
+    ],
+  },
+  "GA/atlanta/electricians": {
+    sections: [
+      {
+        heading: "What Atlanta homeowners actually call an electrician for",
+        body: [
+          "Atlanta's housing tells the story of its electrical work. Inside the Perimeter, neighborhoods like Grant Park, Inman Park and Virginia-Highland hold Craftsman bungalows and 1920s–40s houses where original panels, cloth-insulated wiring and too few outlets meet modern loads — home offices, EV chargers, finished basements. Outside it, 1970s–90s subdivisions across DeKalb, Cobb and Gwinnett are hitting the age where builder-grade panels, backstabbed receptacles and failed GFCI devices start showing up as flickering lights and dead outlets.",
+          "Storm season adds the second wave of calls. Georgia Power territory around Atlanta sees frequent summer thunderstorms and falling limbs on overhead lines; after restoration, homeowners discover tripped or damaged equipment, and many start asking about whole-home surge protection and generator hookups. Add the steady demand for ceiling fans, recessed lighting, hot tub circuits and panel upgrades ahead of a heat-pump or EV purchase, and most Atlanta electrician searches come down to one question: is my panel and wiring ready for what I want to add?",
+        ],
+      },
+      {
+        heading: "Licensing, permits and what to have ready before you call",
+        body: [
+          "Georgia licenses electricians at the state level through the State Construction Industry Licensing Board, and electrical work beyond minor repairs generally needs a permit from the city or county where the home sits — Atlanta, Decatur, Sandy Springs and unincorporated Fulton or DeKalb each run their own permitting. A licensed electrician should be able to explain which permit applies and arrange the inspection; work done without one can surface later during a home sale or insurance claim.",
+          "Before calling, photograph your panel with the door open so the breaker layout and panel brand are visible, and note when the problem happens — only when the AC starts, only in one room, only after rain. If lights dim across the whole house or you smell burning at the panel, treat it as urgent and avoid resetting breakers repeatedly. For planned work like an EV charger or basement finish, a short list of everything you intend to power helps the electrician size circuits honestly instead of guessing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a permit for electrical work in Atlanta?",
+        a: "For panel changes, new circuits and most additions, yes — the permit comes from your city or county and includes an inspection. Simple like-for-like replacements such as a light fixture or outlet are usually treated differently, but a licensed Georgia electrician can confirm what your jurisdiction requires before work starts.",
+      },
+      {
+        q: "Why do my lights flicker when the AC starts in my Atlanta home?",
+        a: "A brief dip when a large motor starts can be normal, but noticeable flickering, especially with a humming panel or warm breakers, often points to loose connections, an overloaded or aging panel, or a utility-side issue. Because Atlanta summers run air conditioning hard for months, an electrician will usually check panel connections and load first.",
+      },
+    ],
+  },
+  "IL/chicago/electricians": {
+    sections: [
+      {
+        heading: "Conduit, two-flats and why Chicago electrical work is different",
+        body: [
+          "Chicago is unlike almost any other American city electrically: the city code requires wiring in conduit rather than the Romex cable common elsewhere, which changes how every job is done — adding an outlet means running pipe, not fishing cable through a wall. That is why quotes from outside the city can mislead, and why Chicago electricians plan routes through basements, closets and exterior walls before they open anything.",
+          "The building stock drives the rest. Two-flats and three-flats in Logan Square, Pilsen and Rogers Park, brick bungalows on the Northwest and Southwest sides, and vintage condos near the lake often carry a mix of original wiring, fuse-era remnants and decades of partial updates. Common calls involve adding grounded outlets where only two-prong receptacles exist, separating shared circuits between units, upgrading service for central AC or EV charging in a garage, and fixing the mystery dead outlets that come with layered renovations.",
+        ],
+      },
+      {
+        heading: "City licensing, winter loads and preparing for a visit",
+        body: [
+          "Chicago licenses electrical contractors through the city, and permits are part of most panel, service and new-circuit work; buildings with multiple units can involve additional requirements, and condo associations often have their own rules about work hours and common areas. A Chicago electrician should know the conduit code, the permit path for your building type, and whether ComEd needs to be involved for service work.",
+          "Winter is when weak systems announce themselves: space heaters on old circuits, heat cables, and furnaces cycling through cold snaps trip breakers that behaved all summer. Before calling, note which breaker trips and what was running, and check whether neighbors lost power too — that separates a building problem from a ComEd outage. Photograph the panel and any fuse box still in service; in a multi-unit building, knowing which panel feeds which unit saves real time on the visit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does Chicago require conduit instead of Romex?",
+        a: "Chicago's electrical code has long required metal conduit for wiring in most buildings, a stricter standard than the national code allows elsewhere. It protects conductors and provides a grounding path, but it also means adding circuits takes more planning and labor — a key reason Chicago electrical work is priced and scheduled differently.",
+      },
+      {
+        q: "Can an electrician add grounded outlets in an old Chicago two-flat?",
+        a: "Usually yes. Depending on the existing conduit and panel capacity, an electrician may extend conduit to new locations, add GFCI protection where a ground is absent, or recommend a panel upgrade first if the service is full. The right approach depends on the building's wiring history, which an on-site look establishes.",
+      },
+    ],
+  },
+  "TX/dallas/electricians": {
+    sections: [
+      {
+        heading: "Heat, hail season and the loads Dallas homes carry",
+        body: [
+          "Dallas electrical work follows the weather. Long, hot summers mean air conditioners running most of the day, and spring storm season brings hail, high wind and lightning across the metroplex. Oncor serves most of Dallas, and after major storms homeowners call about damaged service masts, lost power to part of the house, and equipment that failed when power came back. Surge protection and generator interlocks are perennial Dallas searches for exactly that reason.",
+          "The housing spans 1950s ranch homes in Lake Highlands and Casa Linda with original panels, to newer subdivisions in Far North Dallas and beyond where pools, outdoor kitchens and EV chargers stack loads the builder never planned for. Recurring jobs include panel upgrades ahead of a second AC system, dedicated circuits for home offices and workshops, ceiling fan and lighting installs, and troubleshooting breakers that trip only on the hottest afternoons — a classic sign of a circuit or panel at its limit.",
+        ],
+      },
+      {
+        heading: "Texas licensing and getting a straight answer on capacity",
+        body: [
+          "Texas licenses electricians through the Texas Department of Licensing and Regulation (TDLR), and Dallas requires permits and inspections for panel and service work and most new circuits. A licensed electrician should show a TDLR license number and pull the permit in their name; be cautious with anyone who asks you to pull it for them.",
+          "Before calling, photograph the panel schedule and note the big loads: AC tonnage if you know it, pool equipment, EV plans, electric dryer or range. If a breaker trips, write down what was running and whether the breaker felt hot. That short list lets an electrician judge whether you need a repair, a dedicated circuit, or a genuine service upgrade — three very different jobs that are often confused in a first phone call.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I know if my Dallas home needs a panel upgrade?",
+        a: "Common signs are a full panel with no room for new circuits, breakers tripping under normal summer AC load, a panel brand insurers flag, or plans to add an EV charger, pool or second AC system. An electrician performs a load calculation rather than guessing from the panel's amp rating alone.",
+      },
+      {
+        q: "What should I do if only part of my Dallas house lost power after a storm?",
+        a: "Check whether neighbors are affected and look — from the ground — for damage to the service mast or meter base, without touching anything. Partial power can mean a lost utility leg or storm damage at the service entrance, which is urgent because motors and AC equipment can be harmed by low voltage.",
+      },
+    ],
+  },
+  "TX/houston/electricians": {
+    sections: [
+      {
+        heading: "Humidity, hurricanes and electrical work on the Gulf Coast",
+        body: [
+          "Houston electricians work in one of the hardest environments in the country: Gulf humidity that corrodes outdoor connections year-round, hurricane season from June through November, and CenterPoint Energy outages that can follow major storms. After events like Hurricane Beryl, the calls stack up in a pattern — damaged service entrances, flooded or corroded panels, dead AC circuits, and homeowners asking about standby generators and surge protection before the next storm.",
+          "Inside the Loop, older homes in the Heights, Montrose and Third Ward carry aging panels and wiring that has survived decades of heat and moisture; in the suburbs from Katy to Pearland, newer homes add pools, EV chargers and whole-home generators to builder panels. Flood history matters here more than almost anywhere: any panel, outlet or junction that took water needs professional evaluation, because corrosion keeps working long after surfaces dry.",
+        ],
+      },
+      {
+        heading: "Licensing, flood questions and what to tell the electrician",
+        body: [
+          "Texas electricians are licensed by TDLR, and the City of Houston requires permits and inspections for panel, service and most circuit work. Generator installations also involve gas and placement rules, and transfer equipment must prevent backfeeding CenterPoint lines — a safety and legal requirement, not an optional extra.",
+          "Before calling, be ready to say whether the home has ever flooded and how high water reached, since that changes what an electrician inspects first. Photograph the panel and meter area, and note any outlets or breakers that behave differently since a storm. If you smell burning, see sparking, or a panel took water, do not keep resetting breakers — switch off what you safely can and treat the call as urgent.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a standby generator worth it in Houston?",
+        a: "For many Houston homeowners the deciding factors are outage length during hurricane season, medical equipment, and how the home handles heat without AC. A properly sized generator with an automatic transfer switch keeps essentials running, but sizing, gas supply and flood-safe placement all need an on-site assessment.",
+      },
+      {
+        q: "My panel got wet during flooding — can it still be used?",
+        a: "Do not assume so. Floodwater leaves conductive residue and corrosion inside breakers and bus bars that can fail later or overheat. An electrician should inspect and test the equipment, and replacement of submerged components is commonly required before the system is trusted again.",
+      },
+    ],
+  },
+  "MA/boston/electricians": {
+    sections: [
+      {
+        heading: "Triple-deckers, brownstones and old wiring in Boston",
+        body: [
+          "Boston's electrical work starts with its buildings: triple-deckers in Dorchester, Jamaica Plain and Somerville, brownstones in the Back Bay and South End, and century-old single-family homes whose wiring has been updated in layers. Knob-and-tube remnants, fuse panels, two-prong outlets and shared circuits between units are everyday findings, and condo conversions add the question of what belongs to which unit's panel.",
+          "New England winters load these systems hard — electric heat in additions, space heaters, heat pumps increasingly replacing oil boilers — while summer brings window AC units onto circuits never meant for them. Common Boston calls include panel upgrades for heat-pump or EV installations, adding grounded outlets and lighting in renovated kitchens, separating unit circuits in multi-family homes, and the safety inspections buyers and insurers ask for in older properties. Eversource serves most of the city, and service upgrades are coordinated with the utility.",
+        ],
+      },
+      {
+        heading: "Massachusetts licensing and historic-home realities",
+        body: [
+          "Massachusetts licenses electricians through the Board of State Examiners of Electricians, and Boston requires permits for most electrical work beyond minor repairs; multi-family and condo buildings can add association or fire-alarm requirements. In historic districts, exterior work like service masts and meter locations may need additional review, which a local electrician should flag before scheduling.",
+          "Before calling, photograph every panel and fuse box you can find — older Boston homes often have more than one — and note which unit or floor each seems to feed. If you are planning a heat pump, EV charger or kitchen renovation, say so early, because panel capacity decides the sequence of the whole project. Flickering lights in one unit only, versus the whole building, is another detail that helps an electrician aim the first visit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Boston home still have knob-and-tube wiring, and is it a problem?",
+        a: "Many pre-1940 Boston homes retain some knob-and-tube, sometimes only in ceilings or walls. It lacks a ground and its insulation ages, and insurers often ask about it. An electrician can identify where it remains active and plan replacement in stages, starting with the highest-load areas.",
+      },
+      {
+        q: "Can I add an EV charger or heat pump to an older Boston panel?",
+        a: "Often yes, but capacity decides. Many older services are 100 amps or less and already carry heavy winter loads, so a load calculation comes first. Sometimes load management avoids a full service upgrade; sometimes the upgrade is the honest answer, coordinated with Eversource.",
+      },
+    ],
+  },
+  "NC/charlotte/electricians": {
+    sections: [
+      {
+        heading: "Fast growth, summer storms and Charlotte's electrical demand",
+        body: [
+          "Charlotte has grown faster than almost any large American city, and its electrical work shows both ends of that growth. In neighborhoods like Plaza Midwood, NoDa and Dilworth, early-1900s mill houses and bungalows carry aging panels and limited outlets; in the subdivisions spreading through south Charlotte, Ballantyne and the Lake Norman corridor, newer homes add EV chargers, pools, outdoor living spaces and home offices to builder-grade panels.",
+          "Duke Energy serves the Charlotte area, and Carolina summer thunderstorms — plus the occasional tropical system pushing inland — make surge protection and generator hookups steady searches. Winter ice storms are the other outage pattern Charlotte homeowners remember. Day to day, the common calls are panel upgrades, dedicated circuits, ceiling fans and recessed lighting, troubleshooting dead outlets, and pre-purchase electrical checks in a market where homes change hands quickly.",
+        ],
+      },
+      {
+        heading: "North Carolina licensing and planning bigger projects",
+        body: [
+          "North Carolina licenses electrical contractors through the State Board of Examiners of Electrical Contractors, and Mecklenburg County handles permits and inspections for most work in Charlotte. Panel changes, service upgrades and generator installations all sit in permit territory, and a licensed contractor should handle that paperwork rather than leaving it to the homeowner.",
+          "When you phone, have a panel photo handy and mention anything on your wish list — a charger, a hot tub, a finished bonus room — so the capacity conversation covers the whole plan instead of one project at a time. Note whether problems affect one room or the whole house, and whether they started after a storm. If you are buying or selling, an electrical inspection report that names panel brand, service size and any safety issues is worth asking for explicitly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much capacity does a Charlotte home need for an EV charger?",
+        a: "Most home chargers draw 32 to 48 amps continuously, so the question is whether your panel and service have that headroom alongside AC and other loads. An electrician runs a load calculation; many newer Charlotte homes pass easily, while older 100-amp services may need load management or an upgrade.",
+      },
+      {
+        q: "Are whole-home surge protectors worthwhile in Charlotte?",
+        a: "Given frequent summer lightning and storm-related restoration surges, many Charlotte homeowners choose panel-level protection, especially with modern HVAC controls, pool equipment and home offices. It reduces risk from indirect surges and works best layered with point-of-use protection for sensitive electronics.",
+      },
+    ],
+  },
+  "CO/denver/electricians": {
+    sections: [
+      {
+        heading: "Altitude, hail and Denver's mix of old and new housing",
+        body: [
+          "Denver electrical work spans Victorian and Craftsman homes in Capitol Hill, Washington Park and the Highlands — some with knob-and-tube or early panels still in service — and waves of newer construction toward Green Valley Ranch, Central Park and the southern suburbs. Xcel Energy serves most of the metro, and the Front Range weather pattern shapes demand: summer hail and lightning, dry air that makes static and dust part of life, and winter cold snaps that push furnace and heat-cable loads.",
+          "Colorado's push toward electrification shows up in the call list: heat pumps replacing furnaces, induction ranges, EV chargers in garages, and panel upgrades to support them, sometimes with utility rebate paperwork attached. Hot tubs are a Denver staple and need dedicated GFCI-protected circuits. Basement finishes — common in a market where space is valuable — bring lighting, egress and outlet-spacing requirements that an electrician plans around the framing, not after it.",
+        ],
+      },
+      {
+        heading: "Colorado licensing, permits and planning electrification",
+        body: [
+          "Colorado licenses electricians at the state level through the State Electrical Board, and the City and County of Denver requires permits and inspections for panel, service and most circuit work. If Xcel rebates or a service upgrade are part of the plan, sequencing matters: the utility's timeline for meter and service work can be the longest pole in the project.",
+          "Before calling, photograph the panel and note your heating type, since gas-versus-electric heat changes the load math more than anything else. List planned additions honestly — EV, heat pump, hot tub, basement finish — so capacity is judged once, for the whole plan. If breakers trip during cold snaps, note what was running; space heaters on shared circuits are a frequent and fixable culprit in older Denver homes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a panel upgrade for a heat pump in Denver?",
+        a: "Not always. It depends on your service size, existing loads and whether auxiliary heat strips are part of the system, which draw heavily during cold snaps. A load calculation tells you whether the current panel works, whether load management helps, or whether an upgrade is genuinely needed.",
+      },
+      {
+        q: "Why do breakers trip more in winter in my Denver home?",
+        a: "Winter adds furnace blowers, heat cables, space heaters and holiday loads to circuits that coasted through summer. In older homes, shared circuits serving several rooms are often the issue. An electrician can identify the overloaded circuit and separate or dedicate loads where it matters.",
+      },
+    ],
+  },
+  "TX/austin/electricians": {
+    sections: [
+      {
+        heading: "Tech households, extreme heat and Austin's grid awareness",
+        body: [
+          "Austin homeowners think about electricity more than most. After Winter Storm Uri in 2021, generator hookups, transfer switches and backup power became standard searches across the metro, and Austin Energy's municipal grid is part of local conversation in a way utilities rarely are elsewhere. Summer heat that regularly tops 100 degrees loads AC systems for months, and the tech workforce means home offices, EV chargers and rooftop solar with battery storage are common electrical projects.",
+          "Housing ranges from 1940s–60s homes in Hyde Park, Travis Heights and East Austin — where panels and wiring may be original — to fast-growing suburbs in Round Rock, Cedar Park and Pflugerville. Common calls include panel upgrades ahead of solar or EV work, dedicated office circuits, ceiling fans and lighting, and troubleshooting heat-stressed breakers. Solar and battery systems add a wrinkle: the main panel's busbar rating and backfeed rules decide what can be added, which is why electricians ask about existing solar before quoting.",
+        ],
+      },
+      {
+        heading: "Texas licensing, Austin Energy coordination and permits",
+        body: [
+          "Texas electricians are licensed through TDLR, and the City of Austin requires permits and inspections for panel, service and most circuit work; Austin Energy coordinates service changes and solar interconnection. Work in surrounding suburbs falls under those cities' permitting, which a local electrician should navigate without the homeowner chasing paperwork.",
+          "Before calling, photograph the panel and any solar or battery equipment labels, and be ready to describe your backup-power goals plainly — keeping AC running is a very different project from keeping a refrigerator and lights on. If breakers trip on hot afternoons, note the time and what was running. For EV charging, knowing where the car parks relative to the panel helps an electrician judge the run honestly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What backup power options do Austin homeowners usually choose?",
+        a: "The range runs from a generator inlet with an interlock for a portable generator, to whole-home standby generators, to battery systems paired with solar. The right choice depends on whether air conditioning must run, how long outages you plan for, and gas availability — an on-site load discussion settles it.",
+      },
+      {
+        q: "Can I add an EV charger if I already have solar in Austin?",
+        a: "Usually, but the panel's busbar and backfeed calculations have to include both the solar breaker and the new charger load. An electrician checks those limits and Austin Energy requirements first; sometimes a panel upgrade or load management is the clean path.",
+      },
+    ],
+  },
+  "MD/baltimore/electricians": {
+    sections: [
+      {
+        heading: "Rowhouses, harbor humidity and Baltimore's older wiring",
+        body: [
+          "Baltimore's signature housing — brick rowhouses in Federal Hill, Canton, Fells Point and Hampden — comes with electrical realities of its own: narrow walls, finished and unfinished basements, panels sometimes tucked in closets or under stairs, and wiring updated in layers over a century. Two-prong outlets, shared circuits and undersized services are common, and renovations that open walls often reveal work that was never permitted.",
+          "BGE serves Baltimore, and the city's weather mixes humid summers, coastal storms and occasional ice. Homeowners call about panel upgrades for central AC and EV charging in rear parking pads, adding grounded outlets and lighting in rowhouse kitchens, separating circuits in homes converted to apartments, and safety checks before buying in neighborhoods where housing stock is old and disclosures vary. In the suburbs of Baltimore County and Howard County, the work shifts toward newer panels, generators and additions.",
+        ],
+      },
+      {
+        heading: "Maryland licensing and rowhouse-specific planning",
+        body: [
+          "Maryland licenses electricians at the state level, with local jurisdictions including Baltimore City issuing permits and inspections for panel, service and most circuit work. Rowhouse projects can involve party-wall considerations and limited access for service equipment, and historic districts may review exterior changes — a Baltimore electrician should raise those constraints before quoting, not after.",
+          "Before calling, photograph the panel wherever it lives and note whether the home has ever been split into units, since shared or crossed circuits are a classic rowhouse finding. If you plan AC, an EV charger or a kitchen renovation, mention all of it at once so capacity is judged for the whole plan. Flickering confined to one floor, or outlets that died after a renovation, are details worth passing along.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How hard is it to upgrade a panel in a Baltimore rowhouse?",
+        a: "It is routine work for a local electrician, but access decides the details: panel location, service entry route, and whether BGE needs to coordinate a service change. Narrow basements and finished walls can add planning, which is why an in-person look beats a phone quote.",
+      },
+      {
+        q: "Should I get an electrical inspection before buying a Baltimore rowhouse?",
+        a: "For older rowhouses, often yes. An electrician can report service size, panel condition, grounding, and visible unpermitted work, which informs both safety planning and negotiation. It complements rather than replaces a general home inspection.",
+      },
+    ],
+  },
+  "OH/columbus/electricians": {
+    sections: [
+      {
+        heading: "Growth, winter ice and Columbus electrical demand",
+        body: [
+          "Columbus is one of the Midwest's growth stories — Intel's development to the east, expanding suburbs in Dublin, New Albany and Grove City, and steady renovation in German Village, Clintonville and the Short North. AEP Ohio serves most of the metro. The electrical work splits accordingly: older homes with fuse boxes, knob-and-tube remnants and 100-amp services on one side; new subdivisions adding EV chargers, finished basements, hot tubs and home offices on the other.",
+          "Ohio weather drives its share of calls: summer thunderstorms, winter ice that brings down limbs and lines, and cold snaps that load furnace circuits. After outages, homeowners ask about generator interlocks and surge protection; during renovations, they ask whether the panel can carry a kitchen, a basement finish or a heat pump. Breakers tripping under space heaters in older homes are a winter staple, and pre-purchase electrical checks are common in a competitive housing market.",
+        ],
+      },
+      {
+        heading: "Ohio licensing, permits and what to prepare",
+        body: [
+          "Ohio licenses electrical contractors through the Ohio Construction Industry Licensing Board for commercial work, while residential licensing and permitting run through local jurisdictions — Columbus and its suburbs each have their own requirements for panel, service and circuit work. A reputable electrician will explain which permit applies and arrange inspection.",
+          "A photo of the panel (and any fuse box still in service) plus a short list of future projects lets the electrician judge capacity for everything you have in mind, not just today's job. Note whether problems affect one room or the whole house and whether they coincide with storms or cold weather. If you are finishing a basement, involving the electrician before framing is closed saves reopening walls later.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a 100-amp panel enough for a Columbus home?",
+        a: "For a smaller home with gas heat and no EV, often yes. Add central AC, electric heat, an EV charger or a finished basement and the math tightens. An electrician's load calculation, based on your actual appliances, gives a defensible answer instead of a rule of thumb.",
+      },
+      {
+        q: "What generator setup makes sense for Columbus ice storms?",
+        a: "Many homeowners choose a portable generator with an inlet box and interlock to run furnace, refrigerator and lights, while whole-home standby systems suit those who need AC or medical equipment backed up. Either way, transfer equipment that prevents backfeeding AEP lines is required.",
+      },
+    ],
+  },
+  "IN/indianapolis/electricians": {
+    sections: [
+      {
+        heading: "Bungalows, suburbs and Indianapolis electrical work",
+        body: [
+          "Indianapolis housing gives electricians two distinct worlds. Inside the old city — Irvington, Broad Ripple, Fountain Square, Meridian-Kessler — early-1900s bungalows and American Foursquares carry aging panels, some knob-and-tube, and outlets too few for modern life. In Carmel, Fishers, Greenwood and the township suburbs, newer homes add EV chargers, pools, finished basements and outdoor living spaces to builder panels.",
+          "AES Indiana serves most of the city, with Duke Energy and co-ops in parts of the metro. Indiana weather — summer thunderstorms and tornado season, winter ice and cold — keeps surge protection and generator hookups on the search list, while day-to-day calls center on panel upgrades, dedicated circuits, lighting and ceiling fans, and troubleshooting dead outlets and tripping breakers. The city's large stock of rental and flipped homes also drives safety-inspection requests from buyers who want an electrician's eyes, not just a general inspection.",
+        ],
+      },
+      {
+        heading: "Local licensing, permits and planning ahead",
+        body: [
+          "Indiana does not license electricians at the state level for most residential work; Indianapolis and surrounding counties license and permit locally, so requirements differ between Marion County and the suburban counties. A local electrician should state clearly which license and permit cover your address and arrange the inspection for panel and service work.",
+          "Before calling, photograph the panel and note the home's heating type and any planned additions — EV, hot tub, basement finish — so capacity is judged for the whole plan at once. If breakers trip, record what was running and whether it happens in storms, cold snaps or neither. For flipped or older homes, asking for a written summary of panel condition and safety items is a reasonable, common request.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How can I tell if an Indianapolis home's wiring is outdated?",
+        a: "Signs include a fuse box or small panel, two-prong outlets throughout, cloth-insulated or knob-and-tube wiring visible in the attic or basement, and breakers that trip under ordinary loads. An electrician can confirm what is active and prioritize updates by safety and load.",
+      },
+      {
+        q: "Do I need a permit to upgrade my panel in Indianapolis?",
+        a: "Panel and service changes require permits and inspection in Indianapolis and most surrounding counties, coordinated with AES Indiana for the service side. Your electrician should pull the permit and schedule inspection; unpermitted panel work tends to surface at resale.",
+      },
+    ],
+  },
+  "FL/jacksonville/electricians": {
+    sections: [
+      {
+        heading: "River city storms and Jacksonville's electrical profile",
+        body: [
+          "Jacksonville sprawls across Duval County along the St. Johns River, and its electrical work reflects that spread: historic homes in Riverside, Avondale and Springfield with aging panels and mature tree canopy over lines; beach communities from Atlantic Beach to Ponte Vedra with salt-air corrosion on outdoor equipment; and fast-growing suburbs toward Nocatee and the west side adding pools, EV chargers and outdoor kitchens.",
+          "JEA provides electric service, and Florida weather sets the agenda — near-daily summer thunderstorms, hurricane season from June through November, and restoration surges after storm outages. Homeowners call about surge protection, generator hookups, corroded or storm-damaged service equipment, and panels that insurers question during policy renewals. Well pumps and septic systems in outlying areas add circuits that matter during outages, and pool equipment is a year-round load most northern cities never think about.",
+        ],
+      },
+      {
+        heading: "Florida licensing, insurance questions and preparation",
+        body: [
+          "Florida licenses electrical contractors through the Department of Business and Professional Regulation, with local permitting in Jacksonville and Duval County for panel, service and most circuit work. Insurance-driven panel replacements are common in Florida, and an electrician familiar with carrier requirements can document the work in the form insurers expect.",
+          "Before calling, photograph the panel — including any rust or water staining — and note whether the home has a well, septic, pool or generator plans, since those loads shape capacity decisions. Mention any equipment lost in past storms; that history informs surge-protection sizing. If part of the house lost power after a storm while neighbors are fine, treat it as urgent and avoid running AC on unstable voltage.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my insurer asking about my electrical panel in Jacksonville?",
+        a: "Florida insurers scrutinize panel age and brand because certain older panels are associated with failure risk, and storm exposure raises the stakes. An electrician can inspect the panel, confirm whether replacement is warranted, and provide documentation for your carrier.",
+      },
+      {
+        q: "What surge protection does a Jacksonville home need?",
+        a: "Panel-level protection against lightning-related and restoration surges is the foundation, layered with point-of-use protection for electronics. Homes with pool equipment, well pumps or long overhead service runs benefit most, and grounding condition should be checked as part of the install.",
       },
     ],
   },
