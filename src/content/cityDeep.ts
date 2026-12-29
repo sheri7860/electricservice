@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for major-metro city hubs (content batches 1-2 and 11, 2026-12-12/13 and 2026-12-27).
+ * Deep local content for major-metro city hubs (content batches 1-2, 11 and 12, 2026-12-12/13, 2026-12-27 and 2026-12-29).
  * Rendered by CityView when present: extra sections after "Local issues",
  * plus city-specific FAQs appended to the hub FAQ list.
  * Write real local material only — housing era, climate, utility and permit
@@ -1102,6 +1102,342 @@ export const cityDeep: Record<string, CityDeep> = {
       {
         q: "Do I need a permit to upgrade my panel in Indianapolis?",
         a: "Panel and service changes require permits and inspection in Indianapolis and most surrounding counties, coordinated with AES Indiana for the service side. Your electrician should pull the permit and schedule inspection; unpermitted panel work tends to surface at resale.",
+      },
+    ],
+  },
+  "WI/milwaukee": {
+    sections: [
+      {
+        heading: "Lake Michigan cold, duplexes and Milwaukee's older wiring",
+        body: [
+          "Milwaukee electrical work is shaped by cold winters off Lake Michigan and a housing stock full of early-1900s duplexes, bungalows and Cream City brick homes in Bay View, Riverwest, Washington Heights and on the south side. Many of those buildings still run on 100-amp or smaller services, with fuse-era panels, knob-and-tube remnants in ceilings, and two-prong outlets that were never meant for a modern kitchen or a home office.",
+          "We Energies serves the city. Winter loads tell the story: furnace blowers running for months, space heaters in finished basements and upper duplex units, heat tape on exposed pipes and engine-block heaters in detached garages. Summer flips the pattern to window air conditioners straining old circuits, plus thunderstorm surge questions. Homeowners call about panel upgrades for central AC or a heat pump, separating circuits between duplex units, adding grounded outlets, garage circuits, and breakers that trip only during a cold snap.",
+        ],
+      },
+      {
+        heading: "Wisconsin licensing, city permits and preparing for the visit",
+        body: [
+          "Wisconsin credentials electrical contractors through the Department of Safety and Professional Services, and Milwaukee requires permits and inspections for panel, service and most circuit work, coordinated with We Energies when the service itself changes. In a duplex, who owns which panel and which circuits cross between units matters before any quote is meaningful.",
+          "Before calling, photograph the panel and meter area and note whether the building is a single home or a duplex with shared equipment. List what you want to add together — central AC, an EV charger in a rear garage, a finished basement — so capacity is judged once. If a breaker trips in cold weather, write down what was running; that winter-load pattern is exactly what an electrician needs to size the fix.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Milwaukee duplex need separate panels for each unit?",
+        a: "Not always, but each unit's loads should be clearly separated and safely supplied. Older Milwaukee duplexes often share circuits in ways that no longer make sense. An electrician can map the panels, check service size, and explain whether separation or a service upgrade is the right step.",
+      },
+      {
+        q: "Why do breakers trip more during a Milwaukee cold snap?",
+        a: "Because winter adds loads the wiring was not built for: space heaters, heat tape, furnace blowers and block heaters running at once. If trips cluster in cold weather, tell the electrician what was running — it usually points to overloaded circuits rather than a faulty breaker.",
+      },
+    ],
+  },
+  "OK/oklahoma-city": {
+    sections: [
+      {
+        heading: "Storms, summer heat and generator questions in Oklahoma City",
+        body: [
+          "Oklahoma City sits where severe weather is a planning fact, not a surprise: spring tornado season, hail, ice storms that load lines and trees, and long hot summers that keep air conditioning running hard. The housing ranges from historic homes in Mesta Park and Heritage Hills to ranch houses and newer suburbs spreading toward Edmond, Moore and Yukon, and the electrical calls follow that spread — aging panels in older neighborhoods, capacity questions in homes adding pools, workshops and EV chargers.",
+          "OG&E is the electric utility. After every major storm the same questions surge: whole-home generators and transfer switches, surge protection for electronics and HVAC equipment, and safe power for storm shelters and safe rooms. Homeowners also call about panel upgrades for larger AC systems, dedicated circuits for home offices, lighting, and troubleshooting flicker that can come from storm-damaged service equipment as easily as from house wiring.",
+        ],
+      },
+      {
+        heading: "Oklahoma licensing, permits and storm-season preparation",
+        body: [
+          "Oklahoma licenses electrical contractors through the Construction Industries Board, and Oklahoma City requires permits and inspections for panel, service and most circuit work, with OG&E coordinating service changes. Generator work needs a proper transfer arrangement so power cannot backfeed utility lines — that is both a safety and a code issue, and it is where cheap shortcuts become dangerous.",
+          "Before calling, photograph the panel and note your heating and cooling type, whether you have a storm shelter, and what you would actually need powered during an outage — refrigeration, medical equipment, a well or sump pump, heating. That list decides generator sizing far better than square footage alone. If lights flicker after storms, say when it started; a damaged service drop is a utility-side repair an electrician can identify.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator does an Oklahoma City home need?",
+        a: "It depends on the loads you choose to back up, not just the size of the house. Air conditioning, electric heat and well pumps change the answer quickly. An electrician can do a load calculation and explain whole-home versus essential-circuit setups before you buy equipment.",
+      },
+      {
+        q: "Is surge protection worth it in Oklahoma City?",
+        a: "Given the storm exposure, many homeowners consider it. A panel-mounted surge protector guards against surges arriving on the service, and point-of-use protection adds a layer for sensitive electronics. An electrician can check panel space and grounding, which decide how well any device performs.",
+      },
+    ],
+  },
+  "VA/richmond": {
+    sections: [
+      {
+        heading: "Rowhouses, humidity and heat pumps in Richmond",
+        body: [
+          "Richmond's electrical demand runs through brick rowhouses in the Fan and Museum District, historic homes on Church Hill and in Jackson Ward, and detached houses and suburbs across the James River. Century-old wiring, small panels, ungrounded outlets and circuits shared between floors or converted units are routine findings in the older stock, while newer areas ask about EV charging, home offices and outdoor living circuits.",
+          "Dominion Energy serves the city. Hot, humid summers load air conditioning and heat pumps hard, and the remains of coastal storms periodically bring flooding rain and outages, especially near the river and in low-lying basements. Homeowners call about panel upgrades for heat-pump conversions, adding grounded outlets and lighting in dark rowhouse interiors, basement moisture damage to equipment, generator connections, and pre-purchase electrical checks in neighborhoods where old houses sell fast.",
+        ],
+      },
+      {
+        heading: "Virginia licensing, city permits and historic districts",
+        body: [
+          "Virginia licenses electrical contractors through the Department of Professional and Occupational Regulation, and Richmond requires permits and inspections for panel, service and most circuit work, coordinated with Dominion Energy for service changes. Historic and conservation districts cover much of the older housing, so exterior equipment placement can need extra review — a local electrician should flag that before quoting.",
+          "Before calling, photograph the panel and meter and note whether the house was ever split into units or has a basement apartment. If water has reached electrical equipment, say so plainly and do not use affected circuits until they are checked. Planning a heat pump, EV charger or induction range? List them together so panel capacity is judged for the whole plan at once.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can an older Richmond rowhouse support a heat pump and EV charger?",
+        a: "Often, but capacity decides. Many older services are 100 amps or less, so a load calculation comes first; load management sometimes avoids a service upgrade, and Dominion Energy coordination is needed when an upgrade is the answer.",
+      },
+      {
+        q: "What should I do if basement water reached my Richmond panel or outlets?",
+        a: "Stay clear of wet electrical equipment and do not reset breakers standing in water. Once the area is dry and safe, have an electrician inspect affected devices and wiring — floodwater leaves corrosion and contamination that can cause failures later even if things appear to work.",
+      },
+    ],
+  },
+  "AL/birmingham": {
+    sections: [
+      {
+        heading: "Hills, humidity and storm season in Birmingham",
+        body: [
+          "Birmingham is built over ridges and valleys, and its housing reflects a century of growth: historic homes in Highland Park and Forest Park, bungalows in Avondale and Crestwood, and suburbs climbing the hills toward Homewood and Mountain Brook. Older homes frequently carry small panels, cloth-insulated or knob-and-tube remnants, ungrounded outlets and crawlspace wiring that years of humidity have not been kind to.",
+          "Alabama Power serves the city. Long, humid summers keep air conditioning and heat pumps working hard, and thunderstorm and tornado seasons bring outage and surge questions with them. Homeowners call about panel upgrades for modern HVAC, adding grounded outlets and dedicated kitchen circuits, lighting, generator connections, moisture-damaged equipment in crawlspaces and basements, and troubleshooting the dead outlets that layered remodels leave behind.",
+        ],
+      },
+      {
+        heading: "Alabama licensing, permits and getting the first visit right",
+        body: [
+          "Alabama licenses electrical contractors through the Electrical Contractors Board, and Birmingham requires permits and inspections for panel, service and most circuit work, coordinated with Alabama Power when the service changes. Hillside lots can complicate service routing and equipment placement, so an in-person look beats a phone quote for larger jobs.",
+          "Before calling, photograph the panel and note your heating type — heat pump auxiliary heat is one of the biggest winter loads a panel carries. Mention any crawlspace or basement moisture, and whether problems began after a storm. If you are planning a generator, list what truly needs backup power; that decides sizing and whether an essential-circuits panel makes more sense than whole-home coverage.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my Birmingham heat pump trip breakers in cold weather?",
+        a: "When auxiliary electric heat kicks in during cold snaps, current draw jumps sharply. If the circuit, breaker or panel capacity is marginal, trips follow. An electrician can check the circuit sizing and panel load rather than simply installing a larger breaker, which would be unsafe.",
+      },
+      {
+        q: "Is a generator connection worth it for Birmingham storms?",
+        a: "Many homeowners decide yes after a long outage. The key decisions are which loads to back up and installing a proper transfer switch or interlock so power cannot backfeed utility lines. An electrician can size the setup to your panel and priorities.",
+      },
+    ],
+  },
+  "CA/fresno": {
+    sections: [
+      {
+        heading: "Extreme heat, tule fog and AC loads in Fresno",
+        body: [
+          "Fresno summers are among the hottest in California, and air conditioning is not a luxury load — it is the load that decides whether a panel is adequate. The housing stock runs from older homes in the Tower District and Fresno High area, many with small panels and ungrounded outlets, to ranch houses and newer subdivisions toward Clovis and the northeast, where pool pumps, EV chargers and home offices stack onto the same service.",
+          "PG&E serves the city. Winter brings tule fog and cold snaps that push space heaters and heat-pump auxiliary heat, while summer heat waves expose every weak connection and undersized circuit. Homeowners call about panel upgrades for larger AC or heat-pump conversions, dedicated circuits, solar and battery connections, EV charging, and breakers that trip only on the hottest afternoons — a classic sign of a circuit or panel running at its limit.",
+        ],
+      },
+      {
+        heading: "California licensing, permits and planning around heat",
+        body: [
+          "California licenses electrical contractors through the Contractors State License Board (C-10), and Fresno requires permits and inspections for panel, service and most circuit work, with PG&E coordinating service changes. If solar, a battery or an EV charger is part of the plan, the sequence of utility approvals matters, and a local electrician should lay it out before equipment is ordered.",
+          "Before calling, photograph the panel and note your AC or heat-pump size and age, plus anything you plan to add. If breakers trip in heat waves, record what was running — pool pump, oven, dryer — because that combination is the real load picture. Mention any two-prong outlets or known aluminum branch wiring in older homes so the electrician can plan the visit properly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do breakers trip during Fresno heat waves?",
+        a: "Heat raises the load and lowers the margin: AC runs continuously while other appliances cycle on, and hot panels trip breakers sooner. Repeated trips mean a circuit or the panel is at its limit. An electrician can measure loads and check connections instead of guessing.",
+      },
+      {
+        q: "Does my Fresno home need a panel upgrade for solar and an EV charger?",
+        a: "It depends on service size, panel bus rating and existing loads. Many older Fresno services are 100 amps, which can constrain solar backfeed and charging. A load calculation gives a clear answer, and load management sometimes avoids a full service upgrade.",
+      },
+    ],
+  },
+  "NE/omaha": {
+    sections: [
+      {
+        heading: "Ice, thunderstorms and public power in Omaha",
+        body: [
+          "Omaha winters bring ice and deep cold; summers bring thunderstorms, hail and humid heat. The housing matches that range: older homes in Dundee, Benson and Midtown with small panels and aging wiring, ranch houses across the middle suburbs, and newer construction out west where EV chargers, finished basements and workshops are standard requests. Detached garages and alley access in older neighborhoods add feeder and grounding questions of their own.",
+          "The Omaha Public Power District serves the city. Cold snaps load furnace blowers, heat-pump auxiliary heat, space heaters and heat tape at once, while storm season brings outage, generator and surge questions. Homeowners call about panel upgrades, adding grounded outlets and lighting, sump-pump circuits with backup power, garage circuits, and troubleshooting breakers that trip only when the temperature drops — a signature of winter load exceeding what old circuits were built for.",
+        ],
+      },
+      {
+        heading: "Nebraska licensing, permits and winter preparation",
+        body: [
+          "Nebraska licenses electricians through the State Electrical Division, and Omaha requires permits and inspections for panel, service and most circuit work, coordinated with OPPD when the service itself changes. Generator connections need a proper transfer arrangement so power cannot backfeed utility lines during storm restoration.",
+          "Before calling, photograph the panel and note your heating system and any heat tape, space heaters or sump pump in regular use. If you are planning a heat pump or EV charger, mention both together so capacity is judged for the combined load, including auxiliary heat on the coldest nights. After ice storms, flickering lights can mean a damaged service drop — tell the electrician when the pattern started.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can my Omaha home handle a heat pump with auxiliary heat?",
+        a: "Often yes, but auxiliary heat is a large load and older 100-amp services can be tight. A load calculation that includes the coldest-night auxiliary demand gives an honest answer before you commit to equipment.",
+      },
+      {
+        q: "How do I keep my sump pump running during an Omaha outage?",
+        a: "Options range from a battery backup pump to a generator connection with a transfer switch. The right choice depends on how fast water rises in your pit and how long outages last. An electrician can set up a dedicated, protected circuit and explain the trade-offs.",
+      },
+    ],
+  },
+  "NM/albuquerque": {
+    sections: [
+      {
+        heading: "High desert, adobe walls and cooling conversions in Albuquerque",
+        body: [
+          "Albuquerque electrical work has a desert accent: flat-roofed adobe and stucco homes, older houses in Nob Hill and the North Valley, and suburbs spreading toward Rio Rancho and the Westside. Many older homes still cool with evaporative (swamp) coolers, and the conversion to refrigerated air or a heat pump is one of the most common reasons a panel suddenly looks too small. Adobe and masonry walls also make adding outlets and circuits a different job than in framed construction.",
+          "PNM serves the city. Hot, dry summers load cooling hard, monsoon storms bring lightning and surge questions, and cold high-desert nights push space heaters and auxiliary heat. Homeowners call about panel upgrades for cooling conversions, solar and battery connections under strong sun, EV charging, adding grounded outlets in older homes, and troubleshooting equipment that dust and temperature swings have worn down.",
+        ],
+      },
+      {
+        heading: "New Mexico licensing, permits and planning a conversion",
+        body: [
+          "New Mexico licenses electrical contractors through the Construction Industries Division, and Albuquerque requires permits and inspections for panel, service and most circuit work, coordinated with PNM for service changes. Solar and battery projects involve utility interconnection steps, so the order of approvals should be clear before panels go on the roof.",
+          "Before calling, photograph the panel and note how you cool the home now — swamp cooler, refrigerated AC or heat pump — and what you plan to change. Mention wall construction if you want new outlets, since adobe changes routing and labor. Planning solar, a battery or an EV charger? List them together so service capacity is judged once for the whole plan.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will converting from a swamp cooler to refrigerated AC need a panel upgrade?",
+        a: "Frequently, yes. Refrigerated air and heat pumps draw far more current than an evaporative cooler, and older Albuquerque services are often 100 amps or less. A load calculation tells you whether the panel can carry the new system before you buy it.",
+      },
+      {
+        q: "Is surge protection important in Albuquerque monsoon season?",
+        a: "Lightning-prone monsoon storms make it a reasonable consideration, especially with modern HVAC controls and electronics. A panel-mounted device plus proper grounding is the usual setup; an electrician can check panel space and grounding quality first.",
+      },
+    ],
+  },
+  "CA/bakersfield": {
+    sections: [
+      {
+        heading: "Oil-country summers, valley fog and Kern County homes",
+        body: [
+          "At the southern end of the San Joaquin Valley, Bakersfield homes are built around one fact: summer afternoons routinely push air conditioners to run for hours without cycling off. East Bakersfield and Oleander still have plenty of modest postwar houses whose original panels were never sized for central cooling plus a pool pump, while the southwest and northwest subdivisions layer EV charging, backyard workshops and home offices onto services that already work hard in July.",
+          "PG&E supplies power here. When a heat wave settles over Kern County, weak breaker connections and overloaded circuits announce themselves as afternoon trips, and the fine valley dust that coats outdoor disconnects does connections no favors. Winter flips the problem: tule fog and cold nights send owners of older homes reaching for space heaters on circuits meant for lamps. Calls cluster around service upgrades ahead of a bigger AC system, solar tie-ins, grounded receptacles in older rooms, and figuring out why one breaker gives up only when everything runs at once.",
+        ],
+      },
+      {
+        heading: "Permits, the C-10 license and sequencing valley projects",
+        body: [
+          "Electrical contractors in California hold a C-10 license from the Contractors State License Board. Panel swaps, service changes and most new circuits in Bakersfield go through city permit and inspection, and anything touching the meter or service drop is coordinated with PG&E. Rooftop solar, batteries and car chargers each carry their own utility paperwork, so bundling them with panel work in one sequence avoids paying for the same opening twice.",
+          "A photo of the panel label and breaker directory, the age and tonnage of the cooling system, and a note about pool equipment give an electrician a real starting point. So does honesty about symptoms: which breaker trips, at what time of day, and what else was running. If the garage stands apart from the house, mention it — trenching or overhead routing for a charger circuit changes both cost and scheduling.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my AC breaker trip on the hottest Bakersfield days?",
+        a: "Hours of continuous running heat up marginal connections, tired breakers and circuits that were borderline to begin with. A breaker that trips repeatedly in extreme heat is reporting a real limit or a developing fault, so have load and connections checked instead of resetting it all afternoon.",
+      },
+      {
+        q: "Can a 100-amp panel in Bakersfield support a pool, AC and EV charger?",
+        a: "It is a tight combination in valley summer. Pool pump and cooling already claim much of a 100-amp service, so charging may need load management, slower charging, or a service upgrade. A load calculation with your actual equipment gives the honest answer.",
+      },
+    ],
+  },
+  "KS/wichita": {
+    sections: [
+      {
+        heading: "Tornado season, ice and Wichita's housing stock",
+        body: [
+          "Wichita sits in Kansas storm country: spring tornadoes and hail, summer thunderstorms, winter ice that loads lines and trees. The housing runs from historic homes in Riverside and College Hill — many with small panels, knob-and-tube remnants and ungrounded outlets — to ranch houses and newer suburbs toward Derby, Maize and Andover, where finished basements, workshops and EV chargers drive capacity questions.",
+          "Evergy serves the city. When spring storms knock power out, the phone fills with questions about backup generators and protecting electronics from surges; July instead stresses cooling circuits, and January adds furnace blowers and pipe heat tape. Homeowners call about panel upgrades, adding grounded outlets and dedicated circuits, basement and storm-shelter power, lighting, and troubleshooting flicker after storms, which can trace to a damaged service drop as readily as to house wiring.",
+        ],
+      },
+      {
+        heading: "Permits, inspections and storm-season preparation",
+        body: [
+          "Wichita requires permits and inspections for panel, service and most circuit work, coordinated with Evergy when the service itself changes, and electrical work should be done by a properly licensed contractor. Any generator hookup must physically prevent electricity flowing back onto Evergy lines while line crews work — a transfer switch or breaker interlock is how that isolation is achieved.",
+          "Before calling, photograph the panel and note your heating type and what you would need powered in an outage: refrigeration, medical equipment, a sump pump, heating, a storm shelter. That priority list, not house size, determines generator capacity. Flicker that began with a storm, especially if neighbors report it too, often traces to the service drop rather than interior wiring.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator does a Wichita home need for storm outages?",
+        a: "Cooling and electric heating dominate the math, so two similar houses can need very different machines. Comparing a whole-home unit against backing up only essential circuits usually shows where the money actually buys comfort.",
+      },
+      {
+        q: "Is surge protection worth it in Wichita?",
+        a: "Kansas thunderstorms make it a sensible layer of protection, particularly for furnace and AC control boards. Effectiveness depends on a short, solid ground path, so panel space and grounding get checked before a device is chosen.",
+      },
+    ],
+  },
+  "MN/saint-paul": {
+    sections: [
+      {
+        heading: "Deep cold, old duplexes and Saint Paul's alley garages",
+        body: [
+          "Saint Paul winters are a genuine electrical stress test: furnace blowers running for months, roof heat cables against ice dams, space heaters in finished basements and engine-block heaters in detached alley garages. The housing — grand old homes on Summit Avenue, duplexes and early-1900s houses in Macalester-Groveland, Payne-Phalen and the West Side — often carries 100-amp or smaller services, some knob-and-tube, and panels sized for a time before central AC, home offices and EVs.",
+          "Xcel Energy serves Saint Paul. Summer thunderstorms bring surge and outage questions, while interest in heat pumps and EV charging keeps panel capacity at the center of the conversation. Homeowners call about panel upgrades, separating duplex circuits, garage feeders, adding grounded outlets and lighting, heat-cable circuits, and breakers that trip only during cold snaps — the signature of winter loads outgrowing old wiring.",
+        ],
+      },
+      {
+        heading: "Minnesota licensing, permits and winter preparation",
+        body: [
+          "Minnesota licenses electricians through the Department of Labor and Industry, and Saint Paul requires permits and inspections for panel, service and most circuit work, with Xcel coordinating service changes. Detached garages on alley lots involve their own feeder, grounding and disconnect considerations, and historic districts can affect exterior equipment placement.",
+          "Before calling, photograph the panel and note your heating system, heat cables and any space heaters in regular use — winter load is the number that matters. Planning a heat pump or EV charger? Mention both together so capacity includes auxiliary heat on the coldest nights. If a breaker trips in cold weather, record what was running; that detail speeds diagnosis considerably.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a Saint Paul home with a 100-amp panel add a heat pump and EV charger?",
+        a: "Sometimes, with load management, but auxiliary heat during extreme cold makes the calculation stricter than in milder climates. A load calculation using real winter demand gives an honest answer before you commit to either project.",
+      },
+      {
+        q: "Are roof heat cables safe on older Saint Paul wiring?",
+        a: "They can be, when installed on a properly sized, protected circuit. Problems arise when cables are plugged into overloaded or ungrounded circuits. An electrician can add a dedicated circuit and check that the installation matches the roof and gutter layout.",
+      },
+    ],
+  },
+  "CA/oakland": {
+    sections: [
+      {
+        heading: "Hills, flatlands and Oakland's varied housing",
+        body: [
+          "Oakland electrical work spans two cities in one: hills neighborhoods — Montclair, Rockridge, the Oakland Hills — where fire risk, tree cover and outage planning shape decisions, and flatland neighborhoods of Victorians, bungalows and small apartment buildings in West and East Oakland, where century-old wiring, small panels and shared circuits are everyday findings. Accessory dwelling units and garage conversions add subpanel and capacity questions across both.",
+          "PG&E serves Oakland. Homeowners call about panel upgrades for heat pumps and EV charging, adding grounded outlets, separating circuits in converted units, battery backup for outages, and troubleshooting layered remodel wiring. Damp bay air corrodes outdoor equipment, and earthquake awareness matters: secured panels and equipment, and knowing how to shut power off after a quake, are part of local electrical conversations.",
+        ],
+      },
+      {
+        heading: "California licensing, permits and outage planning",
+        body: [
+          "California licenses electrical contractors through the Contractors State License Board (C-10), and Oakland requires permits and inspections for panel, service and most circuit work, with PG&E coordinating service changes. Multi-unit buildings and ADU projects can involve additional requirements, and a local electrician should flag those before quoting.",
+          "Before calling, photograph the panel and meter area and note whether other units share either. If outage backup is the goal, list what truly needs power — refrigeration, medical devices, heating, internet — because that decides battery or generator sizing. Planning a heat pump, induction range or EV charger? Name them together so panel capacity is judged once for the whole plan.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is battery backup worth it for Oakland outages?",
+        a: "It depends on outage frequency at your address and what you need to keep running. Hills areas with higher fire-risk shutoff exposure often weigh it differently from the flatlands. An electrician can size a system to essential loads and explain what it will and will not carry.",
+      },
+      {
+        q: "What electrical issues do older Oakland homes commonly have?",
+        a: "Small or aging panels, knob-and-tube remnants, ungrounded outlets and circuits shared across rooms or units are the usual findings. An inspection can map what is active, prioritize safety items and stage modernization around your plans.",
+      },
+    ],
+  },
+  "NJ/newark": {
+    sections: [
+      {
+        heading: "Dense multifamily housing and older wiring in Newark",
+        body: [
+          "Newark is one of the densest housing markets in the country: brick multifamily buildings, rowhouses and two- and three-family homes in the Ironbound, North Ward and Forest Hill, alongside newer development downtown. Older buildings frequently carry small panels, fuse-era equipment, ungrounded outlets and circuits that cross unit boundaries after decades of conversions and informal renovations — untangling who is powered by what is half the job.",
+          "PSE&G serves the city. Humid summers load window and central air conditioning onto old circuits; nor'easters and coastal storms bring outage and flooding concerns near the Passaic River. Homeowners and landlords call about panel upgrades, separating unit circuits and metering, adding grounded outlets and lighting, EV charging where parking allows, and pre-purchase or pre-renovation electrical checks in buildings where the wiring history is anyone's guess.",
+        ],
+      },
+      {
+        heading: "New Jersey licensing, permits and multi-unit realities",
+        body: [
+          "New Jersey licenses electrical contractors through the Board of Examiners of Electrical Contractors, and Newark requires permits and inspections for panel, service and most circuit work, coordinated with PSE&G for service changes. Multi-unit buildings add requirements around metering, disconnects and common-area circuits that a local contractor should spell out before work begins.",
+          "Before calling, photograph the panel and meter bank and note how many units the building holds and whether circuits are shared. If water has reached basement equipment, say so and keep clear until it is inspected. Planning EV charging or a heat-pump conversion? Mention the parking arrangement and heating type, since both decide what is practical in a dense Newark building.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can circuits be separated between units in a Newark multifamily home?",
+        a: "Usually yes, and it is often the right move for safety, metering and tenant fairness. The work starts with mapping existing circuits, then planning panels and runs. An electrician can explain what the city and PSE&G require for your building type.",
+      },
+      {
+        q: "What should landlords check electrically in older Newark buildings?",
+        a: "Panel condition and capacity, grounding, shared or mislabeled circuits, and any visible unpermitted work are the starting list. A documented inspection helps prioritize safety repairs and plan upgrades between tenancies rather than during emergencies.",
       },
     ],
   },
