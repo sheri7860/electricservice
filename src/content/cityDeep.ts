@@ -1,7 +1,7 @@
 import type { Faq } from "./types";
 
 /**
- * Deep local content for major-metro city hubs (content batches 1-2, 11 and 12, 2026-12-12/13, 2026-12-27 and 2026-12-29).
+ * Deep local content for major-metro city hubs (content batches 1-2, 11, 12 and 13, 2026-12-12/13, 2026-12-27, 2026-12-29 and 2026-12-31).
  * Rendered by CityView when present: extra sections after "Local issues",
  * plus city-specific FAQs appended to the hub FAQ list.
  * Write real local material only — housing era, climate, utility and permit
@@ -1438,6 +1438,342 @@ export const cityDeep: Record<string, CityDeep> = {
       {
         q: "What should landlords check electrically in older Newark buildings?",
         a: "Panel condition and capacity, grounding, shared or mislabeled circuits, and any visible unpermitted work are the starting list. A documented inspection helps prioritize safety repairs and plan upgrades between tenancies rather than during emergencies.",
+      },
+    ],
+  },
+  "VA/virginia-beach": {
+    sections: [
+      {
+        heading: "Coastal storms, salt air and heat pumps in Virginia Beach",
+        body: [
+          "Virginia Beach is a spread-out coastal city where the electrical picture changes by neighborhood: older beach cottages and condos near the Oceanfront and Chic's Beach, brick ranches in Kempsville and Princess Anne, and newer subdivisions pushing toward the North Carolina line. Salt air works on exterior panels, meter bases and outdoor disconnects year-round, and many older homes still carry 100-amp services that were sized before heat pumps, hot tubs and EV chargers entered the conversation.",
+          "Dominion Energy Virginia is the utility. Summer humidity keeps heat pumps and air conditioning under long load, while nor'easters and the tail of tropical systems bring outage, flooding and surge questions, especially in low-lying areas near Lynnhaven and the inlets. Homeowners call about corroded service equipment, panel upgrades for heat-pump replacements, generator connections, pool and dock circuits, and outlets or equipment that stopped working after water got in.",
+        ],
+      },
+      {
+        heading: "Virginia licensing, permits and coastal preparation",
+        body: [
+          "Virginia licenses electrical contractors through the Department of Professional and Occupational Regulation, and Virginia Beach requires permits and inspections for panel, service and most circuit work, with Dominion Energy coordinating any service change. Flood-zone and wind requirements can affect where equipment may sit, so placement is worth settling before a quote is treated as final.",
+          "Before calling, photograph the panel, meter and any rusted exterior equipment, and note whether water has ever reached outlets or the panel itself. Say what heating you have, whether a pool, hot tub or boat lift is involved, and what you would want running during an outage. If equipment has been wet, leave affected circuits off until they are inspected — saltwater corrosion keeps damaging connections long after things dry out.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my Virginia Beach outdoor panel or meter base rusting?",
+        a: "Coastal salt air corrodes exterior electrical equipment faster than inland air does. Surface rust on an enclosure can be cosmetic, but corrosion at lugs, breakers or the meter base is a safety and reliability problem. An electrician can open and inspect the equipment and tell you whether repair or replacement is the right call.",
+      },
+      {
+        q: "Can a Virginia Beach home run a heat pump, pool pump and EV charger together?",
+        a: "Often yes, but the service size decides. Many older 100-amp services need a load calculation first, and load management sometimes avoids a full upgrade. List everything you plan to add so capacity is judged once, for the whole plan.",
+      },
+    ],
+  },
+  "NJ/jersey-city": {
+    sections: [
+      {
+        heading: "Brownstones, high-rises and shared wiring in Jersey City",
+        body: [
+          "Jersey City packs several housing eras into a small footprint: brownstones and row houses in Downtown, Paulus Hook and Hamilton Park, two- and three-family homes in the Heights and Journal Square, converted industrial buildings, and waterfront high-rises along the Hudson. The older stock frequently has small panels, ungrounded outlets, circuits shared between floors or units, and layers of renovation wiring that nobody documented.",
+          "PSE&G provides electric service. Dense living shapes the calls: separating circuits between rental units, adding grounded outlets and lighting in dark interiors, kitchen and laundry circuits, panel capacity for mini-split heat pumps, and troubleshooting that traces back to shared or mislabeled circuits. Flooding from heavy rain and coastal storms also reaches basements and ground-floor equipment in lower-lying parts of the city, which turns a routine visit into a water-damage inspection.",
+        ],
+      },
+      {
+        heading: "New Jersey licensing, permits and multi-unit realities",
+        body: [
+          "New Jersey licenses electrical contractors through the Board of Examiners of Electrical Contractors, and Jersey City requires permits and inspections for panel, service and most circuit work, coordinated with PSE&G when the service changes. In multi-family buildings, meter and panel ownership, common-area circuits and landlord-tenant responsibilities should be clear before work is scoped.",
+          "Before calling, photograph every panel and meter you can access and note how many units the building holds and whether circuits cross between them. Mention any basement water history and what you want to add — mini-splits, in-unit laundry, a finished basement. In a condo or co-op, check building rules on work hours and approvals early so the electrician's visit is not wasted.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do outlets in one Jersey City unit lose power when a breaker trips in another?",
+        a: "Older multi-family buildings often have circuits that cross unit boundaries from decades of undocumented changes. An electrician can map the panels circuit by circuit and separate the wiring so each unit is supplied and controlled independently, which is safer and fairer for metering.",
+      },
+      {
+        q: "Can a Jersey City brownstone support mini-split heat pumps?",
+        a: "Usually, but capacity comes first. Brownstone services are often 100 amps or less, so a load calculation decides whether load management or a service upgrade is needed, and PSE&G coordination applies when the service itself changes.",
+      },
+    ],
+  },
+  "LA/baton-rouge": {
+    sections: [
+      {
+        heading: "Heat, humidity, flooding and generator demand in Baton Rouge",
+        body: [
+          "Baton Rouge electrical work is dominated by Gulf Coast conditions: long hot humid summers, intense rain that floods streets and yards, and hurricane-season outages that can last days. Housing runs from historic homes in Spanish Town and Beauregard Town to ranch houses in Broadmoor and Sherwood Forest and newer subdivisions toward Prairieville and Central. Older homes often have small panels, ungrounded outlets and equipment that has survived more moisture than it should have.",
+          "Entergy Louisiana serves the city. Air conditioning is the defining load, and after every major storm the same questions return: whole-home generators and transfer switches, surge protection, and whether flood-touched panels, outlets or AC disconnects are safe to keep using. Homeowners also call about panel upgrades for larger HVAC systems, pool equipment circuits, lighting, and troubleshooting in homes where humidity and corrosion have worked on connections for years.",
+        ],
+      },
+      {
+        heading: "Louisiana licensing, permits and storm-season decisions",
+        body: [
+          "Louisiana contractor licensing runs through the State Licensing Board for Contractors, and Baton Rouge permits and inspections apply to panel, service and most circuit work, with Entergy coordinating service changes. Generator installations need a proper transfer arrangement so power cannot backfeed utility lines — after a hurricane, that backfeed risk is exactly what endangers line crews restoring service.",
+          "Before calling, photograph the panel and note your heating type, whether floodwater has ever entered the house or reached equipment, and what must stay powered in an outage — refrigeration, medical equipment, a sump pump, cooling for someone heat-sensitive. That priority list sizes a generator far better than square footage. If equipment got wet, say so and leave affected circuits off until inspected.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator does a Baton Rouge home need for hurricane outages?",
+        a: "It depends on the loads you choose to back up. Central air conditioning changes the answer more than anything else, so decide whether cooling is essential or whether refrigeration, lights and fans are enough. An electrician can run a load calculation and compare whole-home versus essential-circuit setups.",
+      },
+      {
+        q: "Is my Baton Rouge panel safe after floodwater reached it?",
+        a: "Do not assume so, even if it works. Floodwater leaves corrosion and contamination inside breakers and connections that can fail later. Keep affected circuits off, stay clear of wet equipment, and have an electrician inspect before relying on it again.",
+      },
+    ],
+  },
+  "WA/spokane": {
+    sections: [
+      {
+        heading: "Cold winters, older neighborhoods and electric heat in Spokane",
+        body: [
+          "Spokane's housing tells its history: Craftsman and Victorian homes in Browne's Addition and the South Hill, mid-century ranches across the North Side and Spokane Valley, and newer subdivisions at the edges. Older homes frequently carry 100-amp or smaller services, knob-and-tube or cloth-insulated wiring remnants, and ungrounded outlets, while plenty of homes rely on electric furnaces, baseboard heat or heat pumps with auxiliary heat for Inland Northwest winters.",
+          "Avista Utilities provides electric service. Winter is the stress test — heating loads running for months, space heaters in basements and additions, heat tape, and ice storms that bring down limbs and lines. Homeowners call about panel upgrades for heat-pump conversions, adding grounded outlets, garage and shop circuits, generator connections after ice-storm outages, and breakers that trip only on the coldest nights.",
+        ],
+      },
+      {
+        heading: "Washington licensing, permits and winter-load planning",
+        body: [
+          "Washington licenses electrical contractors through the Department of Labor and Industries, and Spokane requires permits and inspections for panel, service and most circuit work, coordinated with Avista when the service changes. If your home still has knob-and-tube wiring, say so early — insurers and electricians both treat it as a planning item, not a surprise to find mid-project.",
+          "Before calling, photograph the panel and note your heating type and whether auxiliary heat or baseboards are involved. If breakers trip in cold snaps, write down what was running at the time; that pattern tells the electrician whether the issue is circuit overload, panel capacity or a failing breaker. Planning a heat pump, hot tub or EV charger? List them together so the service is judged once.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do breakers trip during Spokane cold snaps?",
+        a: "Cold weather stacks loads: furnace or auxiliary heat, space heaters, heat tape and block heaters running together on circuits sized for milder use. If trips cluster on the coldest nights, tell the electrician what was running — it usually points to overload rather than a bad breaker.",
+      },
+      {
+        q: "Should knob-and-tube wiring in a Spokane home be replaced?",
+        a: "It depends on its condition, whether it has been disturbed or covered with insulation, and what your insurer requires. An electrician can inspect accessible runs and explain phased replacement options, starting with the circuits that carry the heaviest loads.",
+      },
+    ],
+  },
+  "WA/tacoma": {
+    sections: [
+      {
+        heading: "Historic homes, damp winters and Tacoma Power",
+        body: [
+          "Tacoma's older neighborhoods — Stadium District, North Slope, Old Town and the Hilltop — are full of early-1900s homes with small panels, knob-and-tube remnants and ungrounded outlets, while South Tacoma and the suburbs toward Puyallup hold ranch houses and newer subdivisions asking about EV charging and home offices. The damp Puget Sound climate works quietly on exterior equipment, crawlspace wiring and connections that were never sealed against moisture.",
+          "Tacoma Power, part of Tacoma Public Utilities, is the city-owned electric utility. Winters are wet rather than bitter, so the recurring themes are moisture-damaged equipment, sump and drainage pumps, heat-pump conversions as homes move away from oil or baseboard heat, and storm outages when wind brings down trees. Homeowners call about panel upgrades, grounded outlets in older homes, lighting, garage circuits, and troubleshooting that often ends at a corroded connection.",
+        ],
+      },
+      {
+        heading: "Washington licensing, city permits and utility coordination",
+        body: [
+          "Washington licenses electrical contractors through the Department of Labor and Industries, and Tacoma requires permits and inspections for panel, service and most circuit work, with Tacoma Power coordinating service changes. Because the utility is city-owned, service work follows its own scheduling, which a local electrician should factor into any timeline they quote you.",
+          "Before calling, photograph the panel and meter and note any crawlspace or basement moisture, known knob-and-tube wiring, and your heating type. Mention what you plan to add — a heat pump, EV charger, finished basement — in one list. If a pump or circuit fails when it rains, say exactly that; weather-linked failures point an electrician toward moisture entry rather than the device itself.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do electrical problems in my Tacoma home show up when it rains?",
+        a: "Moisture reaching exterior equipment, junction boxes or crawlspace wiring can cause trips, flicker or dead circuits that vanish in dry weather. Tell the electrician the pattern — which circuit, what weather — because it narrows the search considerably.",
+      },
+      {
+        q: "Can an older Tacoma home support a heat pump and EV charger?",
+        a: "Often, but service size decides. Many older services are 100 amps or less, so a load calculation comes first; load management sometimes avoids an upgrade, and Tacoma Power coordination is needed when an upgrade is the answer.",
+      },
+    ],
+  },
+  "IA/des-moines": {
+    sections: [
+      {
+        heading: "Iowa winters, Sherman Hill Victorians and storm season in Des Moines",
+        body: [
+          "Des Moines housing ranges from Victorian and Craftsman homes in Sherman Hill and the Drake neighborhood to postwar ranches in Beaverdale and newer subdivisions toward Ankeny and Waukee. Older homes commonly have 100-amp services, fuse-era remnants, ungrounded outlets and circuits added piecemeal over decades, while newer areas ask about EV charging, finished basements and outdoor living circuits.",
+          "MidAmerican Energy provides electric service. Iowa weather drives the workload in both directions: bitter winter cold loading furnaces, space heaters and heat tape, and spring and summer thunderstorms and tornadoes bringing outages, surge questions and generator interest. Basement moisture and sump pumps matter here too. Homeowners call about panel upgrades, separating circuits in converted homes, sump-pump backup power, lighting, and breakers that trip during cold snaps or storms.",
+        ],
+      },
+      {
+        heading: "Iowa licensing, permits and planning for both seasons",
+        body: [
+          "Iowa licenses electricians and electrical contractors through the Electrical Examining Board, and Des Moines requires permits and inspections for panel, service and most circuit work, coordinated with MidAmerican Energy for service changes. If a home was converted to multiple units, circuit ownership between units should be mapped before any larger work is quoted.",
+          "Before calling, photograph the panel and note your heating type, whether a sump pump protects the basement, and what you would need powered during an outage. If trips happen in extreme cold, record what was running. Planning a generator, EV charger or basement finish? Bring the whole list to one conversation so panel capacity is judged for the full plan rather than project by project.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I keep my Des Moines sump pump running during an outage?",
+        a: "Options range from a battery backup pump to a generator connection sized for the pump and other essentials. The right choice depends on how fast water rises in your pit and how long outages last. An electrician can assess the circuit and explain both routes.",
+      },
+      {
+        q: "Why do breakers trip more during Des Moines cold snaps?",
+        a: "Winter stacks furnace blowers, space heaters, heat tape and block heaters onto circuits that coast the rest of the year. Trips that cluster in extreme cold usually signal overload, and noting what was running helps the electrician size the fix.",
+      },
+    ],
+  },
+  "NC/greensboro": {
+    sections: [
+      {
+        heading: "Heat pumps, ice storms and older neighborhoods in Greensboro",
+        body: [
+          "Greensboro's housing runs from historic homes in Fisher Park and College Hill to brick ranches in Irving Park and newer subdivisions toward Summerfield and High Point. Older homes often carry small panels, ungrounded outlets and wiring layered through decades of remodels, and heat pumps are the dominant heating choice across the city, which makes auxiliary heat a central electrical load every winter.",
+          "Duke Energy serves the city. Piedmont weather brings humid summers that load air conditioning, winter ice storms that snap limbs and lines, and thunderstorm season surge questions. Homeowners call about panel upgrades for heat-pump replacements, generator connections after ice-storm outages, adding grounded outlets and kitchen circuits, lighting, and troubleshooting in homes where additions were wired onto already-full panels.",
+        ],
+      },
+      {
+        heading: "North Carolina licensing, permits and auxiliary-heat reality",
+        body: [
+          "North Carolina licenses electrical contractors through the State Board of Examiners of Electrical Contractors, and Greensboro requires permits and inspections for panel, service and most circuit work, with Duke Energy coordinating service changes. When a heat pump is replaced, the auxiliary heat size can change the electrical requirement, so HVAC and electrical planning should happen together, not sequentially.",
+          "Before calling, photograph the panel and note your heating type and the age of the heat pump, plus anything you plan to add. If breakers trip on cold mornings, say so — auxiliary heat engaging is the usual suspect and it changes what the electrician checks first. For generator planning, list what truly needs backup; heat-pump heating is a large load that reshapes sizing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my Greensboro heat pump trip breakers on cold mornings?",
+        a: "When auxiliary electric heat engages in cold weather, current draw jumps sharply. If the circuit or panel capacity is marginal, trips follow. An electrician can check circuit sizing and panel load rather than simply fitting a larger breaker, which would be unsafe.",
+      },
+      {
+        q: "Is a generator worth it for Greensboro ice storms?",
+        a: "Many homeowners decide yes after a multi-day outage. The key decisions are which loads to back up — heat-pump heating is expensive to run on a generator — and installing a proper transfer switch or interlock so power cannot backfeed utility lines.",
+      },
+    ],
+  },
+  "VA/norfolk": {
+    sections: [
+      {
+        heading: "Tidal flooding, historic districts and naval-city housing in Norfolk",
+        body: [
+          "Norfolk is a low-lying port city where water is part of the electrical conversation: tidal flooding in Larchmont, Colonial Place and Ocean View, historic homes in Ghent with century-old wiring, and a large rental and military-connected housing stock that turns over often. Older homes frequently have small panels, ungrounded outlets and exterior equipment that salt air and repeated wetting have corroded.",
+          "Dominion Energy Virginia is the utility. Hot humid summers load heat pumps and air conditioning, while coastal storms and even routine high tides can put water into streets, yards and ground-floor spaces. Homeowners and landlords call about flood-touched equipment, panel upgrades, separating circuits in converted homes, generator connections, and pre-purchase or pre-rental electrical checks where old wiring and water history both need honest answers.",
+        ],
+      },
+      {
+        heading: "Virginia licensing, permits and water-history honesty",
+        body: [
+          "Virginia licenses electrical contractors through the Department of Professional and Occupational Regulation, and Norfolk requires permits and inspections for panel, service and most circuit work, coordinated with Dominion Energy for service changes. Floodplain rules can govern equipment elevation and placement, which matters when a panel or meter base is being replaced in a flood-prone neighborhood.",
+          "Before calling, photograph the panel, meter and any corroded exterior equipment, and be specific about water: how high it has reached, how often, and whether it touched outlets or equipment. Note whether the home is rented or split into units. If equipment has been wet, leave affected circuits off until inspected — in Norfolk's salt air, corrosion after wetting progresses faster than homeowners expect.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "My Norfolk street floods at high tide — is my electrical equipment at risk?",
+        a: "If water reaches outlets, junction boxes, the panel or exterior equipment, yes. Even repeated shallow wetting corrodes connections. An electrician can assess equipment height and condition and explain options, which may include raising or relocating equipment under permit.",
+      },
+      {
+        q: "What should landlords check electrically in an older Norfolk rental?",
+        a: "Panel condition and capacity, grounded outlets, GFCI protection in wet areas, working smoke and carbon-monoxide alarms, and any sign of water damage to equipment. A documented inspection protects tenants and gives you a prioritized repair list instead of surprises between tenancies.",
+      },
+    ],
+  },
+  "FL/saint-petersburg": {
+    sections: [
+      {
+        heading: "Hurricane season, older bungalows and surge questions in Saint Petersburg",
+        body: [
+          "Saint Petersburg mixes historic bungalows in Kenwood and Old Northeast, mid-century ranch houses across the peninsula, and waterfront homes and condos along Tampa Bay and the Gulf beaches. Older homes often have small panels, ungrounded outlets and exterior equipment weathered by salt air, while storm surge and flooding threaten ground-floor equipment in the lowest neighborhoods.",
+          "Duke Energy Florida provides electric service. The defining loads are air conditioning through a long hot season and everything hurricane season raises: whole-home generators, transfer switches, surge protection, and whether equipment that took on water is safe to reuse. Homeowners also call about panel upgrades for larger AC systems and pool equipment, EV charging, lighting, and troubleshooting in homes where corrosion has quietly worked on connections for years.",
+        ],
+      },
+      {
+        heading: "Florida licensing, permits and storm preparation",
+        body: [
+          "Florida licenses electrical contractors through the Electrical Contractors Licensing Board under the Department of Business and Professional Regulation, and Saint Petersburg requires permits and inspections for panel, service and most circuit work, coordinated with Duke Energy Florida for service changes. Flood-zone and wind requirements can affect equipment placement and anchoring, especially for generators and exterior panels.",
+          "Before calling, photograph the panel and exterior equipment and note any water intrusion history, pool equipment, and what must stay powered in an outage — cooling for someone heat-sensitive changes generator sizing more than any other single load. If storm water reached equipment, leave affected circuits off until inspected, however well things seem to work afterward.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What size generator does a Saint Petersburg home need?",
+        a: "It depends on whether central air conditioning is on the backup list, because cooling is the largest load in most Florida homes. An electrician can run a load calculation and compare whole-home coverage with an essential-circuits setup before you buy equipment.",
+      },
+      {
+        q: "Is surge protection worth it in Saint Petersburg?",
+        a: "Given lightning and storm exposure, many homeowners consider it. A panel-mounted device guards against surges arriving on the service, and point-of-use protection adds a layer for sensitive electronics. Grounding and panel space decide how well any device performs.",
+      },
+    ],
+  },
+  "NV/reno": {
+    sections: [
+      {
+        heading: "High-desert cold, older homes and growth in Reno",
+        body: [
+          "Reno sits in a high-desert valley where winter nights drop well below freezing and summer afternoons run hot and dry, so heating and cooling both matter. Housing runs from historic homes near downtown and the Old Southwest to ranch houses in Sparks-adjacent neighborhoods and fast-growing subdivisions in the south and Spanish Springs. Older homes often have small panels and ungrounded outlets, while newer areas stack EV chargers, hot tubs and home offices onto their services.",
+          "NV Energy provides electric service. Winter loads include furnace blowers, heat-pump auxiliary heat and space heaters in additions, and wind events periodically bring outages that renew generator interest. Homeowners call about panel upgrades for heat-pump conversions and EV charging, adding grounded outlets, garage and workshop circuits, lighting, and troubleshooting in homes where additions were wired onto panels that were already full.",
+        ],
+      },
+      {
+        heading: "Nevada licensing, permits and planning around growth",
+        body: [
+          "Nevada licenses electrical contractors through the State Contractors Board, and Reno requires permits and inspections for panel, service and most circuit work, coordinated with NV Energy when the service changes. If you are adding a casita, ADU or large workshop, service capacity and metering questions should be settled before design goes far, because they shape cost more than fixtures do.",
+          "Before calling, photograph the panel and note your heating type, any planned EV charger, hot tub or addition, and whether breakers trip in winter cold. Bring the full list of planned loads to one conversation. In a fast-growing area, scheduling matters too — asking early about permit and utility timelines keeps a project from stalling after equipment is bought.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can my Reno home support an EV charger and a hot tub?",
+        a: "Often, but the service size and existing loads decide. A load calculation comes first; load management sometimes avoids a service upgrade, and NV Energy coordination applies when an upgrade is needed.",
+      },
+      {
+        q: "Why do breakers trip during Reno cold snaps?",
+        a: "Cold nights stack furnace or auxiliary heat, space heaters and heat tape onto circuits that coast in mild weather. Note what was running when trips happen — that pattern helps an electrician distinguish overload from a failing breaker.",
+      },
+    ],
+  },
+  "WI/madison": {
+    sections: [
+      {
+        heading: "Isthmus housing, lake-effect winters and Madison Gas and Electric",
+        body: [
+          "Madison's housing reflects a university and state-capital city: historic homes on the isthmus and in Tenney-Lapham and Marquette, postwar ranches on the west and east sides, and newer subdivisions toward Verona and Sun Prairie. Older homes frequently have small panels, knob-and-tube remnants, ungrounded outlets and circuits shared in homes converted to student or multi-unit rentals.",
+          "Madison Gas and Electric serves the city itself. Winters are long and cold, loading furnace blowers, space heaters in finished basements and rental units, heat tape and block heaters, while summer thunderstorms bring surge and outage questions. Homeowners and landlords call about panel upgrades, separating circuits between units, adding grounded outlets, garage circuits for EV charging, and breakers that trip only during deep cold.",
+        ],
+      },
+      {
+        heading: "Wisconsin licensing, city permits and rental realities",
+        body: [
+          "Wisconsin credentials electrical contractors through the Department of Safety and Professional Services, and Madison requires permits and inspections for panel, service and most circuit work, coordinated with Madison Gas and Electric for service changes. In converted or rental homes, who owns which panel and which circuits cross between units should be mapped before larger work is quoted.",
+          "Before calling, photograph the panel and meter area and note whether the building is a single home or split into units. List planned additions together — EV charging in a detached garage, a finished basement, central AC — so capacity is judged once. If trips cluster in cold weather, record what was running; winter-load patterns are exactly what an electrician needs to size the fix.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Madison rental conversion need separate panels per unit?",
+        a: "Not always, but each unit's loads should be clearly separated and safely supplied. Converted homes often share circuits in ways that no longer make sense. An electrician can map the panels and explain whether separation or a service upgrade is the right step.",
+      },
+      {
+        q: "Can an older Madison home support EV charging in a detached garage?",
+        a: "Usually, but service size and the run to the garage decide cost. Many older services are 100 amps or less, so a load calculation comes first, and trenching or overhead routing to a detached garage is part of the plan.",
+      },
+    ],
+  },
+  "TN/chattanooga": {
+    sections: [
+      {
+        heading: "River, ridges and EPB's fiber city",
+        body: [
+          "Chattanooga's neighborhoods climb from the Tennessee River up Missionary Ridge and Signal Mountain, and the housing follows the terrain: Victorian streets in St. Elmo below Lookout Mountain, early suburbs in Highland Park and Brainerd, and newer subdivisions spreading toward Ooltewah, Hixson and Apison. In the older districts, small service panels, two-prong outlets and wiring added room by room over decades are common findings.",
+          "Electric service comes from EPB, the municipally owned utility whose fiber network also made Chattanooga a work-from-home city. That combination shapes demand: dedicated circuits and surge protection for home offices, panel capacity for heat pumps and EV chargers, and backup-power questions when summer thunderstorms roll down the valley. Humid air and crawlspace moisture add their own slow damage to connections and equipment.",
+        ],
+      },
+      {
+        heading: "Permits, Tennessee licensing and ridge-lot practicalities",
+        body: [
+          "Electrical licensing in Tennessee is handled through the Department of Commerce and Insurance, while Chattanooga issues permits and inspections for service, panel and most circuit work; EPB coordinates anything touching the service itself. Steep ridge lots can complicate where a generator, meter base or new service line can physically go, so placement deserves a site look before numbers are promised.",
+          "When you call, have a photo of the panel ready and mention crawlspace dampness, any home-office equipment that cannot lose power, and planned additions such as a workshop or finished basement. If lights dim when the heat pump starts, note the time of day and what else was running — voltage sag under load points to a different fix than a tripping breaker does.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do my Chattanooga lights dim when the heat pump starts?",
+        a: "A brief dip can be normal motor inrush, but noticeable or worsening dimming suggests voltage drop from a loose connection, an undersized service or a failing component. An electrician can measure voltage under load and find whether the cause sits in the panel, the service or the equipment itself.",
+      },
+      {
+        q: "What backup power makes sense for a Chattanooga home office?",
+        a: "For short outages a quality UPS keeps a computer and EPB fiber equipment alive; for storm-length outages a generator with a transfer switch covers refrigeration and heating or cooling essentials too. Decide what truly must stay on, then size the setup to that list.",
       },
     ],
   },
